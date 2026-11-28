@@ -13,4 +13,8 @@
 0. [00_Version-Control-Concepts.md](Git-GitHub/00_Version-Control-Concepts.md): 버전 관리 시스템 개념
 1. [01_Git-Basics.md](Git-GitHub/01_Git-Basics.md): 설치, 설정, 저장소 만들기, 기본 명령어
 2. [02_GitHub-Basics.md](Git-GitHub/02_GitHub-Basics.md): 가입, 2FA, 토큰, 저장소 읽는 법, LFS, submodule
-3. [03_Using-Robot-Repos.md](Git-GitHub/03_Using-Robot-Repos.md) — URDF/MJCF/USD 로봇 모델을 Isaac Sim/Lab에서 쓰기 (예제: MicroDuck)
+3. [03_Git-Workflow.md](Git-GitHub/03_Git-Workflow.md): Git 동작 원리, add/commit/rm/mv, .gitignore
+4. [04_Git-History.md](Git-GitHub/04_Git-History.md): git log로 이력 보기·검색
+5. [05_Remote-Repository.md](Git-GitHub/05_Remote-Repository.md): remote, push/pull/fetch
+6. [06_Branch-and-Checkout.md](Git-GitHub/06_Branch-and-Checkout.md): checkout, 브랜치
+- 응용: [90_Using-Robot-Repos.md](Git-GitHub/90_Using-Robot-Repos.md): URDF/MJCF/USD 로봇 모델을 Isaac Sim/Lab에서 쓰기 (예제: MicroDuck)

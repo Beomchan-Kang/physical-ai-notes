@@ -136,7 +136,7 @@ Isaac Lab ↔ Isaac Sim처럼 **버전 짝**이 중요한 경우 README의 호�
 
 ## 연결된 개념
 - 선수 지식: [[01_Git-Basics]]
-- 다음에 볼 것: [[03_Using-Robot-Repos]]
+- 다음에 볼 것: [[90_Using-Robot-Repos]]
 
 ## 참고 자료
 - GitHub Docs (한국어): https://docs.github.com/ko

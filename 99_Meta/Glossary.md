@@ -165,8 +165,8 @@ updated: 2026-11-28
 | URDF | URDF | ROS에서 쓰는 XML 기반 로봇 구조 기술 형식. | [[Robot-Description-Formats]] | 🌱 |
 | USD | 유니버설 씬 디스크립션 | Pixar가 만든 3D 장면 기술 형식, Omniverse의 기본 포맷. | [[USD]] | 🌱 |
 | Warp | 워프 | Python으로 GPU 시뮬레이션 커널을 작성하는 NVIDIA 프레임워크. | [[NVIDIA-Warp]] | 🌱 |
-| xacro | 재커로 | 매크로로 URDF를 생성하는 ROS용 XML 형식, 사용 전에 URDF로 변환해야 한다. | [[03_Using-Robot-Repos]] | 🌿 |
-| mjlab | mjlab | MuJoCo Warp 기반 GPU 로봇 학습 프레임워크(Isaac Lab 스타일 API). | [[03_Using-Robot-Repos]] | 🌱 |
+| xacro | 재커로 | 매크로로 URDF를 생성하는 ROS용 XML 형식, 사용 전에 URDF로 변환해야 한다. | [[90_Using-Robot-Repos]] | 🌿 |
+| mjlab | mjlab | MuJoCo Warp 기반 GPU 로봇 학습 프레임워크(Isaac Lab 스타일 API). | [[90_Using-Robot-Repos]] | 🌱 |
 | Mesh (STL/OBJ/DAE) | 메시 | 로봇 모델이 참조하는 3D 형상 파일, 시각용(visual)과 충돌용(collision)으로 나뉜다. | [[Robot-Description-Formats]] | 🌱 |
 | ONNX | 오닉스 | 학습한 신경망을 프레임워크와 무관하게 배포하기 위한 모델 파일 형식. | [[Policy-Deployment]] | 🌱 |
 
@@ -175,31 +175,43 @@ updated: 2026-11-28
 | 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
 |---|---|---|---|---|
 | 2FA (Two-Factor Authentication) | 2단계 인증 | 비밀번호에 더해 앱이나 SMS 코드로 한 번 더 확인하는 로그인 방식. | [[02_GitHub-Basics]] | 🌿 |
-| Branch | 브랜치 | 이력에서 독립적으로 작업하는 갈래, 기본은 `main`. | [[01_Git-Basics]] | 🌿 |
+| Branch | 브랜치 | 이력에서 독립적으로 작업하는 갈래, 기본은 `main`. | [[06_Branch-and-Checkout]] | 🌿 |
 | Centralized VCS (CVCS) | 중앙집중식 버전 관리 | 중앙 서버 하나에 이력을 모아 관리하는 방식(CVS, SVN). | [[00_Version-Control-Concepts]] | 🌿 |
+| Checkout | 체크아웃 | 특정 commit이나 브랜치로 Working Directory와 HEAD를 옮기는 것. | [[06_Branch-and-Checkout]] | 🌿 |
 | Clone | 클론 | 원격 저장소 전체(이력 포함)를 내 컴퓨터로 복사하는 것. | [[01_Git-Basics]] | 🌿 |
-| Commit | 커밋 | 특정 시점의 파일 상태를 메시지와 함께 저장한 스냅샷. | [[01_Git-Basics]] | 🌿 |
+| Commit ID (Hash) | 커밋 해시 | commit마다 붙는 고유 식별 문자열(SHA-1, 앞 7자리로 줄여 씀). | [[04_Git-History]] | 🌿 |
+| Commit | 커밋 | 특정 시점의 파일 상태를 메시지와 함께 저장한 스냅샷. | [[03_Git-Workflow]] | 🌿 |
 | Conflict | 충돌 | 같은 부분을 서로 다르게 고쳐 Git이 자동 병합하지 못하는 상태. | [[01_Git-Basics]] | 🌿 |
 | CRLF / LF | 줄바꿈 문자 | OS마다 다른 줄바꿈 문자(Windows는 CRLF, Unix/Mac은 LF). `core.autocrlf`로 맞춘다. | [[01_Git-Basics]] | 🌿 |
+| Detached HEAD | 분리된 HEAD | HEAD가 브랜치가 아닌 commit을 직접 가리키는 상태. | [[06_Branch-and-Checkout]] | 🌿 |
 | Distributed VCS (DVCS) | 분산 버전 관리 | 모든 사용자가 전체 이력을 가진 저장소를 따로 갖는 방식(Git, Mercurial). | [[00_Version-Control-Concepts]] | 🌿 |
+| Fetch | 페치 | Remote의 새 commit을 받아오기만 하고 합치지는 않는 것. | [[05_Remote-Repository]] | 🌿 |
 | Fork | 포크 | 남의 GitHub 저장소를 내 GitHub 계정으로 복사하는 것. | [[02_GitHub-Basics]] | 🌿 |
 | git config | 깃 설정 | Git 설정 명령. 범위는 system, global, local 세 가지다. | [[01_Git-Basics]] | 🌿 |
 | git init | 깃 이닛 | 현재 폴더를 새 Git 저장소로 만드는 명령(`.git` 폴더 생성). | [[01_Git-Basics]] | 🌿 |
 | Git LFS | 깃 LFS | 메시·USD·체크포인트 같은 큰 파일을 별도로 저장하는 Git 확장. | [[02_GitHub-Basics]] | 🌿 |
+| git log | 깃 로그 | commit 이력을 최신순으로 보여주는 명령. | [[04_Git-History]] | 🌿 |
 | Git | 깃 | 파일 변경 이력을 commit 단위로 관리하는 분산 버전 관리 시스템. | [[01_Git-Basics]] | 🌿 |
 | GitHub | 깃허브 | Git 저장소를 온라인에 올려 공유·협업하는 플랫폼. | [[02_GitHub-Basics]] | 🌿 |
-| `.gitignore` | 깃이그노어 | Git이 추적하지 않을 파일·폴더 목록. | [[01_Git-Basics]] | 🌿 |
+| `.gitignore` | 깃이그노어 | Git이 추적하지 않을 파일·폴더 목록. | [[03_Git-Workflow]] | 🌿 |
 | GitLab | 깃랩 | 설치형과 클라우드형을 모두 제공하는 Git 호스팅 서비스. | [[02_GitHub-Basics]] | 🌿 |
+| HEAD | 헤드 | 지금 작업 중인 위치(보통 현재 브랜치)를 가리키는 포인터. | [[06_Branch-and-Checkout]] | 🌿 |
 | License | 라이선스 | 오픈소스를 어떤 조건으로 사용·수정·배포할 수 있는지 정한 규칙. | [[02_GitHub-Basics]] | 🌿 |
 | Merge | 머지 | 다른 브랜치의 변경을 현재 브랜치에 합치는 것. | [[01_Git-Basics]] | 🌿 |
+| Modified / Staged / Committed | 수정됨 / 스테이징됨 / 커밋됨 | Git에서 추적 중인 파일이 거치는 세 가지 상태. | [[03_Git-Workflow]] | 🌿 |
 | Personal Access Token (PAT) | 개인 액세스 토큰 | 터미널에서 GitHub에 인증할 때 비밀번호 대신 쓰는 토큰. | [[02_GitHub-Basics]] | 🌿 |
 | Pull Request (PR) | 풀 리퀘스트 | 내 브랜치의 변경을 합쳐 달라고 요청하고 리뷰받는 GitHub 기능. | [[02_GitHub-Basics]] | 🌿 |
-| Push / Pull | 푸시 / 풀 | 내 commit을 원격에 올리기 / 원격의 새 commit을 받아오기. | [[01_Git-Basics]] | 🌿 |
+| Pull | 풀 | Remote의 새 commit을 받아 현재 브랜치에 합치는 것(fetch + merge). | [[05_Remote-Repository]] | 🌿 |
+| Push | 푸시 | Local commit을 Remote 저장소에 올리는 것. | [[05_Remote-Repository]] | 🌿 |
 | Release / Tag | 릴리스 / 태그 | 특정 commit에 붙인 버전 이름(v2.3.0 등), 안정 버전을 고를 때 쓴다. | [[02_GitHub-Basics]] | 🌿 |
-| Remote (origin) | 원격 저장소 | GitHub 등 외부에 있는 저장소, 기본 이름은 `origin`. | [[01_Git-Basics]] | 🌿 |
+| Remote (origin) | 원격 저장소 | GitHub 등 외부에 있는 저장소, 기본 이름은 `origin`. | [[05_Remote-Repository]] | 🌿 |
 | Repository (repo) | 저장소 | Git이 이력을 관리하는 프로젝트 폴더. | [[01_Git-Basics]] | 🌿 |
+| Snapshot | 스냅샷 | commit 시점의 전체 파일 상태 기록. Git은 diff가 아니라 스냅샷으로 저장한다. | [[03_Git-Workflow]] | 🌿 |
+| Staging Area (Index) | 스테이징 영역 | 다음 commit에 넣을 변경을 모아 두는 중간 영역. | [[03_Git-Workflow]] | 🌿 |
 | Submodule | 서브모듈 | 저장소 안에 포함된 다른 Git 저장소. | [[02_GitHub-Basics]] | 🌿 |
+| Untracked | 추적 안 됨 | Git이 아직 관리하지 않는 새 파일 상태. | [[03_Git-Workflow]] | 🌿 |
 | Version Control System (VCS) | 버전 관리 시스템 | 소스와 변경 이력을 함께 저장해 협업·추적·복구를 가능하게 하는 시스템. | [[00_Version-Control-Concepts]] | 🌿 |
+| Working Directory | 작업 디렉터리 | 실제로 파일을 편집하는 폴더(저장소의 현재 작업본). | [[03_Git-Workflow]] | 🌿 |
 
 ---
 
