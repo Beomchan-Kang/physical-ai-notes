@@ -1,3 +1,8 @@
 # 02. Robotics Core — 로봇 기본 지식
 
 로봇 구조(링크·조인트·액추에이터·센서), 기구학(FK/IK/자코비안), 동역학, 모션 플래닝, 인지, 상태 추정·SLAM, 조작, 이동(보행).
+
+## 노트
+| 폴더 | 노트 | 상태 |
+|---|---|---|
+| Perception/ | [Vision-Sensors.md](Perception/Vision-Sensors.md): RGB·스테레오, 깊이(ToF·구조광·액티브 스테레오), LiDAR, 열화상, 이벤트 카메라, 센서 퓨전 | 🌿 |

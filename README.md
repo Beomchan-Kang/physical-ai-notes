@@ -27,12 +27,13 @@ Physical-AI/
 │   ├── Control-Theory/               #   PID, LQR, MPC, 안정성
 │   └── ML-DL-Basics/                 #   신경망, Transformer, 생성 모델
 │
-├── 02_Robotics-Core/                 # 로봇 기본 지식                          🌱
+├── 02_Robotics-Core/                 # 로봇 기본 지식                          🌿
 │   ├── Robot-Anatomy/                #   링크·조인트, DoF, 액추에이터, 센서
 │   ├── Kinematics/                   #   FK, IK, DH, 자코비안
 │   ├── Dynamics/                     #   운동방정식, 토크·임피던스 제어
 │   ├── Motion-Planning/              #   RRT, A*, 궤적 최적화
 │   ├── Perception/                   #   카메라, Depth, Point Cloud, 6D Pose
+│   │   └── Vision-Sensors.md         #   ✅ 비전 센서 종류·결과 이미지·센서 퓨전
 │   ├── State-Estimation-SLAM/
 │   ├── Manipulation/
 │   └── Locomotion/

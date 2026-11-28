@@ -75,17 +75,29 @@ updated: 2026-11-28
 
 | 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
 |---|---|---|---|---|
+| Active Stereo | 액티브 스테레오 | 스테레오 카메라에 적외선 패턴을 비춰 질감 없는 면에서도 깊이를 구하는 방식(RealSense D400). | [[Vision-Sensors]] | 🌿 |
+| BEV (Bird's-Eye View) | 조감도 | 센서 데이터를 위에서 내려다본 2D 평면 좌표로 표현한 것. 자율주행 인식·퓨전에서 널리 쓴다. | [[Vision-Sensors]] | 🌿 |
+| Bounding Box | 바운딩 박스 | 검출한 물체를 감싸는 사각형(2D) 또는 직육면체(3D). | [[Vision-Sensors]] | 🌿 |
 | Camera Intrinsics / Extrinsics | 카메라 내부 / 외부 파라미터 | 렌즈·센서 특성(초점거리 등)과 카메라의 위치·자세. | [[Camera-Model]] | 🌱 |
-| Depth Image | 깊이 영상 | 각 픽셀에 카메라로부터의 거리 값을 담은 영상. | [[Depth-Sensing]] | 🌱 |
+| 6D Pose Estimation | 6D 자세 추정 | 물체의 3D 위치와 3D 회전을 영상으로부터 추정하는 작업. | [[6D-Pose-Estimation]] | 🌱 |
+| Depth Image | 깊이 영상 | 각 픽셀에 카메라로부터의 거리 값을 담은 영상. | [[Vision-Sensors]] | 🌿 |
+| Disparity | 시차 | 스테레오 좌·우 영상에서 같은 점의 픽셀 위치 차이. 거리에 반비례한다(Z = fB/d). | [[Vision-Sensors]] | 🌿 |
+| Event Camera | 이벤트 카메라 | 밝기가 변한 픽셀만 µs 단위로 비동기 출력하는 뉴로모픽 센서. | [[Vision-Sensors]] | 🌿 |
 | IMU | 관성 측정 장치 | 가속도와 각속도를 측정하는 센서. | [[IMU]] | 🌱 |
+| Instance Segmentation | 인스턴스 분할 | 같은 클래스라도 개체마다 따로 구분해 픽셀을 나누는 작업. | [[Vision-Sensors]] | 🌿 |
 | Kalman Filter | 칼만 필터 | 노이즈가 있는 측정과 모델 예측을 결합해 상태를 추정하는 필터. | [[Kalman-Filter]] | 🌱 |
-| LiDAR | 라이다 | 레이저를 쏘아 거리를 측정하고 3D 점군을 만드는 센서. | [[LiDAR]] | 🌱 |
+| LiDAR | 라이다 | 레이저를 쏘아 거리를 측정하고 3D 점군을 만드는 센서. | [[Vision-Sensors]] | 🌿 |
 | Point Cloud | 점군 | 3D 공간상의 점들의 집합으로 표현한 형상 데이터. | [[Point-Cloud]] | 🌱 |
 | Proprioception | 고유 감각 | 관절 각도·속도·토크 등 로봇이 자기 몸 상태를 아는 감각. | [[Proprioception]] | 🌱 |
+| RGB-D Camera | RGB-D 카메라 | 컬러 영상과 픽셀별 깊이를 함께 주는 카메라. | [[Vision-Sensors]] | 🌿 |
 | Semantic Segmentation | 의미론적 분할 | 영상의 각 픽셀에 물체 클래스를 할당하는 작업. | [[Segmentation]] | 🌱 |
-| 6D Pose Estimation | 6D 자세 추정 | 물체의 3D 위치와 3D 회전을 영상으로부터 추정하는 작업. | [[6D-Pose-Estimation]] | 🌱 |
+| Sensor Fusion | 센서 퓨전 | 여러 센서 데이터를 합쳐 각 센서의 약점을 보완하는 기술. | [[Vision-Sensors]] | 🌿 |
 | SLAM | 동시적 위치 추정 및 지도 작성 | 지도를 만들면서 동시에 그 지도 안에서 자기 위치를 추정하는 기술. | [[SLAM]] | 🌱 |
+| Stereo Camera | 스테레오 카메라 | 나란히 놓인 카메라 두 대의 시차로 거리를 계산하는 카메라. | [[Vision-Sensors]] | 🌿 |
+| Structured Light | 구조광 | 알려진 적외선 패턴을 투사하고 그 왜곡으로 깊이를 계산하는 방식. | [[Vision-Sensors]] | 🌿 |
 | Tactile Sensing | 촉각 센싱 | 접촉 위치·힘·미끄러짐 등을 감지하는 센싱. | [[Tactile-Sensing]] | 🌱 |
+| Thermal Camera (LWIR) | 열화상 카메라 | 물체가 방출하는 장파장 적외선(열)을 영상화하는 카메라. | [[Vision-Sensors]] | 🌿 |
+| Time-of-Flight (ToF) | 비행시간 측정 | 빛이 왕복하는 시간(또는 위상차)으로 거리를 재는 방식. ToF 카메라·LiDAR의 원리. | [[Vision-Sensors]] | 🌿 |
 
 ## 5. 계획·조작·이동 (Planning, Manipulation, Locomotion)
 
