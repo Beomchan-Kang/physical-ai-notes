@@ -55,6 +55,7 @@ Physical-AI/
 │
 ├── 05_Tools-and-Platforms/           # 툴 사용법                               🌿
 │   ├── Git-GitHub/                   #   ✅ Git·GitHub, 오픈소스 로봇 저장소 활용
+│   │   ├── 00_Version-Control-Concepts.md
 │   │   ├── 01_Git-Basics.md
 │   │   ├── 02_GitHub-Basics.md
 │   │   └── 03_Using-Robot-Repos.md   #   URDF/MJCF → Isaac Sim/Lab (MicroDuck 예제)
@@ -67,7 +68,7 @@ Physical-AI/
 ├── 08_Projects-and-Labs/             # 실습 기록                               🌱
 │
 └── 99_Meta/
-    ├── Glossary.md                   #   ✅ 용어집 (한/영, 약 110개)             🌿
+    ├── Glossary.md                   #   ✅ 용어집 (한/영, 약 130개)             🌿
     ├── Templates/
     │   └── Concept-Note.md           #   ✅ 개념 노트 템플릿
     ├── References.md                 #   (예정) 교재·강의·논문 목록

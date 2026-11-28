@@ -4,7 +4,7 @@ aliases: [깃, Git 사용법]
 category: 05_Tools-and-Platforms
 level: 입문
 status: growing
-source: [Pro Git (git-scm.com/book), 개인 학습자료(로컬 git 폴더) — 반영 예정]
+source: [Pro Git (git-scm.com/book), 개인 학습자료 04. Git 설치+설정, 05. Git Repository]
 updated: 2026-11-28
 ---
 
@@ -40,17 +40,110 @@ Git은 파일의 변경 이력을 **스냅샷(commit)** 단위로 저장·관리
 | HEAD | 지금 내가 보고 있는 commit 위치. | |
 | `.gitignore` | Git이 무시할 파일 목록(로그, 체크포인트, 가상환경 등). | |
 
-## 설치와 첫 설정 (Windows)
-1. https://git-scm.com 에서 **Git for Windows** 설치 → 기본 옵션 그대로 진행해도 된다. (Git Bash가 함께 설치됨)
-2. 터미널(Git Bash 또는 PowerShell)에서 이름·이메일 등록 (한 번만):
-   ```bash
-   git config --global user.name "내 이름"
-   git config --global user.email "GitHub에 등록한 이메일"
-   git config --global init.defaultBranch main
-   ```
-3. 확인: `git --version`, `git config --list`
+## 설치
 
-> 명령어가 부담스러우면 **GitHub Desktop**(GUI) 또는 **VS Code의 Source Control 탭**으로 시작해도 된다. 개념은 똑같다.
+| OS | 방법 |
+|---|---|
+| **Ubuntu** (ROS 2·Isaac 작업 환경) | `sudo apt update && sudo apt upgrade` → `sudo apt install git` |
+| **Windows** | https://git-scm.com 에서 **Git for Windows** 설치. 기본 옵션으로 진행해도 되고, Git Bash가 함께 설치된다. |
+
+설치 확인: `git --version`
+
+> 명령어가 부담스러우면 **GitHub Desktop**(GUI)이나 **VS Code의 Source Control 탭**으로 시작해도 된다. 개념은 똑같다.
+
+## 설정 (git config)
+
+### 설정 범위 3가지
+좁은 범위의 설정이 넓은 범위의 설정을 덮어쓴다 (local > global > system).
+
+| 범위 | 옵션 | 적용 대상 | 저장 위치 (Linux 기준) |
+|---|---|---|---|
+| System | `--system` | 이 컴퓨터의 **모든 사용자, 모든 저장소** | `/etc/gitconfig` |
+| Global | `--global` | **나(현재 사용자)**의 모든 저장소 | `~/.gitconfig` |
+| Local | `--local` (기본값) | **특정 저장소 하나** | `<저장소>/.git/config` |
+
+### 처음에 한 번 해 둘 설정
+```bash
+# 1. 이름·이메일 (commit에 기록됨 → GitHub 계정 이메일과 같게)
+git config --global user.name "내 이름"
+git config --global user.email "GitHub에 등록한 이메일"
+
+# 2. 기본 브랜치 이름을 main으로
+git config --global init.defaultBranch main
+
+# 3. commit 메시지 등을 쓸 에디터 (VS Code)
+git config --global core.editor "code --wait"
+
+# 4. 줄바꿈(CRLF) 설정 — OS에 맞게 하나만
+git config --global core.autocrlf true     # Windows
+git config --global core.autocrlf input    # Ubuntu / Mac
+```
+
+> 💡 **CRLF가 뭔가?** 줄바꿈 문자는 OS마다 다르다. Windows는 `CR(\r) + LF(\n)`, Unix/Mac은 `LF(\n)`만 쓴다.
+> 설정을 안 하면 Windows 사용자와 Mac/Linux 사용자가 같은 저장소에서 일할 때, **내용은 그대로인데 줄바꿈 차이만으로 변경이 생긴 것처럼** 보일 수 있다.
+> - `true` (Windows): 받을 때 LF → CRLF, 올릴 때 CRLF → LF로 바꿈
+> - `input` (Linux/Mac): 올릴 때만 CRLF → LF로 바꿈
+>
+> 학습자료는 `--system`으로 설정하지만, 개인 PC에서는 `--global`로도 충분하다. (`--system`은 Linux에서 `sudo`가 필요)
+
+> 💡 에디터를 VS Code로 할 때 `--wait`을 붙이면, Git이 VS Code 창이 닫힐 때까지 기다린다. 이게 없으면 commit 메시지 입력이 바로 끝나 버릴 수 있다.
+
+### 설정 확인
+| 하고 싶은 것 | 명령어 |
+|---|---|
+| 전체 설정 보기 | `git config -l` (= `git config --list`) |
+| 어느 파일(범위)에서 온 설정인지 함께 보기 | `git config --list --show-origin` |
+| 설정 하나만 보기 | `git config user.name` |
+
+```text
+$ git config --list --show-origin
+file:/home/<user>/.gitconfig   user.name=...
+file:/home/<user>/.gitconfig   user.email=...
+file:/etc/gitconfig            core.autocrlf=input
+```
+
+## 저장소(Repository) 만들기
+
+**저장소** = 버전 관리를 하는 폴더. 파일과 하위 폴더를 담을 수 있고, 이력은 숨김 폴더 `.git`에 저장된다.
+- **Local 저장소**: 내 컴퓨터에 있는 저장소
+- **Remote 저장소**: GitHub 같은 서버에 있는 저장소
+
+### 만드는 방법 2가지
+
+| 방법 | 명령어 | 언제 |
+|---|---|---|
+| **git init** | `git init` | 아직 버전 관리를 안 하던 **내 폴더**를 Git 저장소로 만들 때 |
+| **git clone** | `git clone https://github.com/<owner>/<repo>.git` | GitHub 등 **Remote 저장소를 내 컴퓨터로 복사**할 때 |
+
+### 실습 1: git init
+```bash
+mkdir -p ~/dev_ws/git_ws/test_project   # 연습용 작업 폴더
+cd ~/dev_ws/git_ws/test_project
+git init
+# Initialized empty Git repository in .../test_project/.git/
+ls -a          # .git 폴더가 생겼는지 확인
+```
+`.git` 폴더 안 주요 항목:
+
+| 항목 | 역할 |
+|---|---|
+| `HEAD` | 지금 작업 중인 브랜치를 가리킴 |
+| `config` | 이 저장소의 local 설정 |
+| `hooks/` | commit 전후 등에 자동 실행할 스크립트 |
+| `objects/`, `refs/` | 실제 commit 데이터와 브랜치 정보 |
+
+> ⚠️ `.git` 폴더를 지우면 **이력이 전부 사라진다.** 직접 손대지 않는다.
+
+### 실습 2: git clone
+1. GitHub에서 **New repository**로 저장소를 만든다 (README, .gitignore 포함 가능).
+2. 저장소 페이지의 `Code` 버튼에서 HTTPS 주소를 복사한다: `https://github.com/<owner>/<repo>.git`
+3. 내 컴퓨터에서 clone:
+   ```bash
+   cd ~/dev_ws/git_ws
+   git clone https://github.com/<owner>/<repo>.git
+   cd <repo> && ls -a    # .git, README.md 등이 보이면 성공
+   ```
+4. **Private 저장소**를 받거나 push하려면 인증이 필요하다 → [[02_GitHub-Basics]]의 "Personal Access Token" 참고.
 
 ## 가장 자주 쓰는 흐름
 

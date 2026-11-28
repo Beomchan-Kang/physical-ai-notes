@@ -10,6 +10,7 @@
 | Other-Simulators/ | MuJoCo, mjlab, Genesis, Gazebo, PyBullet | 예정 |
 
 ## Git-GitHub 읽는 순서
-1. [01_Git-Basics.md](Git-GitHub/01_Git-Basics.md) — Git 개념과 기본 명령어
-2. [02_GitHub-Basics.md](Git-GitHub/02_GitHub-Basics.md) — 저장소 읽는 법, clone/fork, LFS, submodule
+0. [00_Version-Control-Concepts.md](Git-GitHub/00_Version-Control-Concepts.md): 버전 관리 시스템 개념
+1. [01_Git-Basics.md](Git-GitHub/01_Git-Basics.md): 설치, 설정, 저장소 만들기, 기본 명령어
+2. [02_GitHub-Basics.md](Git-GitHub/02_GitHub-Basics.md): 가입, 2FA, 토큰, 저장소 읽는 법, LFS, submodule
 3. [03_Using-Robot-Repos.md](Git-GitHub/03_Using-Robot-Repos.md) — URDF/MJCF/USD 로봇 모델을 Isaac Sim/Lab에서 쓰기 (예제: MicroDuck)

@@ -174,23 +174,32 @@ updated: 2026-11-28
 
 | 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
 |---|---|---|---|---|
+| 2FA (Two-Factor Authentication) | 2단계 인증 | 비밀번호에 더해 앱이나 SMS 코드로 한 번 더 확인하는 로그인 방식. | [[02_GitHub-Basics]] | 🌿 |
 | Branch | 브랜치 | 이력에서 독립적으로 작업하는 갈래, 기본은 `main`. | [[01_Git-Basics]] | 🌿 |
+| Centralized VCS (CVCS) | 중앙집중식 버전 관리 | 중앙 서버 하나에 이력을 모아 관리하는 방식(CVS, SVN). | [[00_Version-Control-Concepts]] | 🌿 |
 | Clone | 클론 | 원격 저장소 전체(이력 포함)를 내 컴퓨터로 복사하는 것. | [[01_Git-Basics]] | 🌿 |
 | Commit | 커밋 | 특정 시점의 파일 상태를 메시지와 함께 저장한 스냅샷. | [[01_Git-Basics]] | 🌿 |
 | Conflict | 충돌 | 같은 부분을 서로 다르게 고쳐 Git이 자동 병합하지 못하는 상태. | [[01_Git-Basics]] | 🌿 |
+| CRLF / LF | 줄바꿈 문자 | OS마다 다른 줄바꿈 문자(Windows는 CRLF, Unix/Mac은 LF). `core.autocrlf`로 맞춘다. | [[01_Git-Basics]] | 🌿 |
+| Distributed VCS (DVCS) | 분산 버전 관리 | 모든 사용자가 전체 이력을 가진 저장소를 따로 갖는 방식(Git, Mercurial). | [[00_Version-Control-Concepts]] | 🌿 |
 | Fork | 포크 | 남의 GitHub 저장소를 내 GitHub 계정으로 복사하는 것. | [[02_GitHub-Basics]] | 🌿 |
-| Git | 깃 | 파일 변경 이력을 commit 단위로 관리하는 분산 버전 관리 시스템. | [[01_Git-Basics]] | 🌿 |
+| git config | 깃 설정 | Git 설정 명령. 범위는 system, global, local 세 가지다. | [[01_Git-Basics]] | 🌿 |
+| git init | 깃 이닛 | 현재 폴더를 새 Git 저장소로 만드는 명령(`.git` 폴더 생성). | [[01_Git-Basics]] | 🌿 |
 | Git LFS | 깃 LFS | 메시·USD·체크포인트 같은 큰 파일을 별도로 저장하는 Git 확장. | [[02_GitHub-Basics]] | 🌿 |
+| Git | 깃 | 파일 변경 이력을 commit 단위로 관리하는 분산 버전 관리 시스템. | [[01_Git-Basics]] | 🌿 |
 | GitHub | 깃허브 | Git 저장소를 온라인에 올려 공유·협업하는 플랫폼. | [[02_GitHub-Basics]] | 🌿 |
 | `.gitignore` | 깃이그노어 | Git이 추적하지 않을 파일·폴더 목록. | [[01_Git-Basics]] | 🌿 |
+| GitLab | 깃랩 | 설치형과 클라우드형을 모두 제공하는 Git 호스팅 서비스. | [[02_GitHub-Basics]] | 🌿 |
 | License | 라이선스 | 오픈소스를 어떤 조건으로 사용·수정·배포할 수 있는지 정한 규칙. | [[02_GitHub-Basics]] | 🌿 |
 | Merge | 머지 | 다른 브랜치의 변경을 현재 브랜치에 합치는 것. | [[01_Git-Basics]] | 🌿 |
+| Personal Access Token (PAT) | 개인 액세스 토큰 | 터미널에서 GitHub에 인증할 때 비밀번호 대신 쓰는 토큰. | [[02_GitHub-Basics]] | 🌿 |
 | Pull Request (PR) | 풀 리퀘스트 | 내 브랜치의 변경을 합쳐 달라고 요청하고 리뷰받는 GitHub 기능. | [[02_GitHub-Basics]] | 🌿 |
 | Push / Pull | 푸시 / 풀 | 내 commit을 원격에 올리기 / 원격의 새 commit을 받아오기. | [[01_Git-Basics]] | 🌿 |
 | Release / Tag | 릴리스 / 태그 | 특정 commit에 붙인 버전 이름(v2.3.0 등), 안정 버전을 고를 때 쓴다. | [[02_GitHub-Basics]] | 🌿 |
 | Remote (origin) | 원격 저장소 | GitHub 등 외부에 있는 저장소, 기본 이름은 `origin`. | [[01_Git-Basics]] | 🌿 |
 | Repository (repo) | 저장소 | Git이 이력을 관리하는 프로젝트 폴더. | [[01_Git-Basics]] | 🌿 |
 | Submodule | 서브모듈 | 저장소 안에 포함된 다른 Git 저장소. | [[02_GitHub-Basics]] | 🌿 |
+| Version Control System (VCS) | 버전 관리 시스템 | 소스와 변경 이력을 함께 저장해 협업·추적·복구를 가능하게 하는 시스템. | [[00_Version-Control-Concepts]] | 🌿 |
 
 ---
 
