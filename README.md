@@ -31,7 +31,9 @@ Physical-AI/
 │
 ├── 02_Robotics-Core/                 # 로봇 기본 지식                          🌿
 │   ├── Robot-Anatomy/                #   링크·조인트, DoF, 액추에이터, 센서
-│   ├── Kinematics/                   #   FK, IK, DH, 자코비안
+│   ├── Kinematics/                   #   ✅ 좌표계·회전, FK(DH), 자코비안, IK, 이동 로봇
+│   │   ├── 01_Frames-and-Rotations.md … 05_Mobile-Robot-Kinematics.md  # (그림 6장)
+│   │   └── 90_Isaac-Kinematics.md    #   ✅ FK 검증·자코비안·IK 원 그리기·FrameTransformer
 │   ├── Dynamics/                     #   운동방정식, 토크·임피던스 제어
 │   ├── Motion-Planning/              #   RRT, A*, 궤적 최적화
 │   ├── Perception/                   #   카메라, Depth, Point Cloud, 6D Pose
@@ -73,7 +75,7 @@ Physical-AI/
 │   │   └── 90_Using-Robot-Repos.md   #   URDF/MJCF → Isaac Sim/Lab (MicroDuck 예제)
 │   ├── NVIDIA-Stack/                 #   Omniverse, Isaac Sim/Lab/ROS, Newton, GR00T, Cosmos
 │   │   ├── Isaac-Sensor-Setup.md     #   ✅ Isaac Lab 3.0 설치·센서 설정 (Ubuntu 24.04)
-│   │   └── examples/                 #   run_isaaclab.sh + humanoid/amr 센서, PD 게인, 카트-폴 LQR
+│   │   └── examples/                 #   run_isaaclab.sh + 센서(humanoid/amr), 제어(PD/LQR), 기구학(FK/IK)
 │   ├── ROS2/
 │   └── Other-Simulators/             #   MuJoCo, mjlab, Genesis, Gazebo
 │
