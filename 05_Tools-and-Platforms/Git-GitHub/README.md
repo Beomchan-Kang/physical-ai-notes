@@ -10,6 +10,9 @@
 | 4 | [04_Git-History.md](04_Git-History.md) | git log 옵션 (-N, --skip, -p, --oneline, --author, -S, --grep) |
 | 5 | [05_Remote-Repository.md](05_Remote-Repository.md) | remote 관리, push/pull/fetch, Local→Remote, Remote→Local 실습 |
 | 6 | [06_Branch-and-Checkout.md](06_Branch-and-Checkout.md) | checkout, HEAD, 브랜치 생성·이동·배포·삭제, 삭제 에러 2가지 |
+| 7 | [07_Merge-and-Conflict.md](07_Merge-and-Conflict.md) | merge 4가지 경우(Merge Commit, Fast-forward), conflict 읽고 해결하기 |
+| 8 | [08_Tag.md](08_Tag.md) | 태그 생성·배포·삭제, annotated tag, Isaac Lab 버전 고정 |
+| 9 | [09_README-and-Markdown.md](09_README-and-Markdown.md) | 좋은 README 구성, Markdown 문법, 이미지 넣기 |
 | 응용 | [90_Using-Robot-Repos.md](90_Using-Robot-Repos.md) | 오픈소스 로봇 모델(URDF/MJCF/USD)을 Isaac Sim/Lab에서 쓰기, MicroDuck 예제 |
 
 ## 학습자료 반영 현황
@@ -27,4 +30,8 @@
 | 08 | Git History | 04_Git-History | ✅ |
 | 09 | Remote 저장소 | 05_Remote-Repository | ✅ |
 | 10 | Checkout and Git Branch | 06_Branch-and-Checkout | ✅ |
-| 11~13 | (추가 예정) | | ⏳ |
+| 11 | Merge and Conflict | 07_Merge-and-Conflict | ✅ |
+| 12 | Tag | 08_Tag | ✅ |
+| 13 | README | 09_README-and-Markdown | ✅ |
+
+> 학습자료 01~13 반영 완료 (2026-11-29)

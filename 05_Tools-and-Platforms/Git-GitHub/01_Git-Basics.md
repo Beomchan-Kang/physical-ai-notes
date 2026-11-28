@@ -210,7 +210,7 @@ Thumbs.db
 ```
 
 ## 연결된 개념
-- 다음에 볼 것: [[02_GitHub-Basics]], [[03_Git-Workflow]], [[04_Git-History]], [[05_Remote-Repository]], [[06_Branch-and-Checkout]], [[90_Using-Robot-Repos]]
+- 다음에 볼 것: [[02_GitHub-Basics]], [[03_Git-Workflow]], [[04_Git-History]], [[05_Remote-Repository]], [[06_Branch-and-Checkout]], [[07_Merge-and-Conflict]], [[08_Tag]], [[09_README-and-Markdown]], [[90_Using-Robot-Repos]]
 
 ## 참고 자료
 - Pro Git (무료, 한국어판 있음): https://git-scm.com/book/ko/v2

@@ -17,4 +17,7 @@
 4. [04_Git-History.md](Git-GitHub/04_Git-History.md): git log로 이력 보기·검색
 5. [05_Remote-Repository.md](Git-GitHub/05_Remote-Repository.md): remote, push/pull/fetch
 6. [06_Branch-and-Checkout.md](Git-GitHub/06_Branch-and-Checkout.md): checkout, 브랜치
+7. [07_Merge-and-Conflict.md](Git-GitHub/07_Merge-and-Conflict.md): merge, conflict 해결
+8. [08_Tag.md](Git-GitHub/08_Tag.md): 태그, 버전 고정
+9. [09_README-and-Markdown.md](Git-GitHub/09_README-and-Markdown.md): README, Markdown 문법
 - 응용: [90_Using-Robot-Repos.md](Git-GitHub/90_Using-Robot-Repos.md): URDF/MJCF/USD 로봇 모델을 Isaac Sim/Lab에서 쓰기 (예제: MicroDuck)

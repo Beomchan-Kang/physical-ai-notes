@@ -175,16 +175,18 @@ updated: 2026-11-28
 | 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
 |---|---|---|---|---|
 | 2FA (Two-Factor Authentication) | 2단계 인증 | 비밀번호에 더해 앱이나 SMS 코드로 한 번 더 확인하는 로그인 방식. | [[02_GitHub-Basics]] | 🌿 |
+| Annotated Tag | 주석 태그 | 작성자·날짜·메시지를 함께 저장하는 태그(`git tag -a`), 정식 릴리스에 쓴다. | [[08_Tag]] | 🌿 |
 | Branch | 브랜치 | 이력에서 독립적으로 작업하는 갈래, 기본은 `main`. | [[06_Branch-and-Checkout]] | 🌿 |
 | Centralized VCS (CVCS) | 중앙집중식 버전 관리 | 중앙 서버 하나에 이력을 모아 관리하는 방식(CVS, SVN). | [[00_Version-Control-Concepts]] | 🌿 |
 | Checkout | 체크아웃 | 특정 commit이나 브랜치로 Working Directory와 HEAD를 옮기는 것. | [[06_Branch-and-Checkout]] | 🌿 |
 | Clone | 클론 | 원격 저장소 전체(이력 포함)를 내 컴퓨터로 복사하는 것. | [[01_Git-Basics]] | 🌿 |
 | Commit ID (Hash) | 커밋 해시 | commit마다 붙는 고유 식별 문자열(SHA-1, 앞 7자리로 줄여 씀). | [[04_Git-History]] | 🌿 |
 | Commit | 커밋 | 특정 시점의 파일 상태를 메시지와 함께 저장한 스냅샷. | [[03_Git-Workflow]] | 🌿 |
-| Conflict | 충돌 | 같은 부분을 서로 다르게 고쳐 Git이 자동 병합하지 못하는 상태. | [[01_Git-Basics]] | 🌿 |
+| Conflict | 충돌 | 같은 부분을 서로 다르게 고쳐 Git이 자동 병합하지 못하는 상태. | [[07_Merge-and-Conflict]] | 🌿 |
 | CRLF / LF | 줄바꿈 문자 | OS마다 다른 줄바꿈 문자(Windows는 CRLF, Unix/Mac은 LF). `core.autocrlf`로 맞춘다. | [[01_Git-Basics]] | 🌿 |
 | Detached HEAD | 분리된 HEAD | HEAD가 브랜치가 아닌 commit을 직접 가리키는 상태. | [[06_Branch-and-Checkout]] | 🌿 |
 | Distributed VCS (DVCS) | 분산 버전 관리 | 모든 사용자가 전체 이력을 가진 저장소를 따로 갖는 방식(Git, Mercurial). | [[00_Version-Control-Concepts]] | 🌿 |
+| Fast-forward | 빨리 감기 병합 | 받는 브랜치에 새 commit이 없을 때 merge commit 없이 포인터만 앞으로 옮기는 병합. | [[07_Merge-and-Conflict]] | 🌿 |
 | Fetch | 페치 | Remote의 새 commit을 받아오기만 하고 합치지는 않는 것. | [[05_Remote-Repository]] | 🌿 |
 | Fork | 포크 | 남의 GitHub 저장소를 내 GitHub 계정으로 복사하는 것. | [[02_GitHub-Basics]] | 🌿 |
 | git config | 깃 설정 | Git 설정 명령. 범위는 system, global, local 세 가지다. | [[01_Git-Basics]] | 🌿 |
@@ -197,13 +199,16 @@ updated: 2026-11-28
 | GitLab | 깃랩 | 설치형과 클라우드형을 모두 제공하는 Git 호스팅 서비스. | [[02_GitHub-Basics]] | 🌿 |
 | HEAD | 헤드 | 지금 작업 중인 위치(보통 현재 브랜치)를 가리키는 포인터. | [[06_Branch-and-Checkout]] | 🌿 |
 | License | 라이선스 | 오픈소스를 어떤 조건으로 사용·수정·배포할 수 있는지 정한 규칙. | [[02_GitHub-Basics]] | 🌿 |
-| Merge | 머지 | 다른 브랜치의 변경을 현재 브랜치에 합치는 것. | [[01_Git-Basics]] | 🌿 |
+| Markdown | 마크다운 | `#`, `-`, `**` 같은 간단한 기호로 서식을 표현하는 텍스트 문법. | [[09_README-and-Markdown]] | 🌿 |
+| Merge Commit | 병합 커밋 | 두 갈래를 합칠 때 생기는, 부모가 둘인 commit. | [[07_Merge-and-Conflict]] | 🌿 |
+| Merge | 머지 | 다른 브랜치의 변경을 현재 브랜치에 합치는 것. | [[07_Merge-and-Conflict]] | 🌿 |
 | Modified / Staged / Committed | 수정됨 / 스테이징됨 / 커밋됨 | Git에서 추적 중인 파일이 거치는 세 가지 상태. | [[03_Git-Workflow]] | 🌿 |
 | Personal Access Token (PAT) | 개인 액세스 토큰 | 터미널에서 GitHub에 인증할 때 비밀번호 대신 쓰는 토큰. | [[02_GitHub-Basics]] | 🌿 |
 | Pull Request (PR) | 풀 리퀘스트 | 내 브랜치의 변경을 합쳐 달라고 요청하고 리뷰받는 GitHub 기능. | [[02_GitHub-Basics]] | 🌿 |
 | Pull | 풀 | Remote의 새 commit을 받아 현재 브랜치에 합치는 것(fetch + merge). | [[05_Remote-Repository]] | 🌿 |
 | Push | 푸시 | Local commit을 Remote 저장소에 올리는 것. | [[05_Remote-Repository]] | 🌿 |
-| Release / Tag | 릴리스 / 태그 | 특정 commit에 붙인 버전 이름(v2.3.0 등), 안정 버전을 고를 때 쓴다. | [[02_GitHub-Basics]] | 🌿 |
+| README | 리드미 | 프로젝트 설명·설치·사용법·라이선스를 적는 파일, GitHub 첫 화면에 표시된다. | [[09_README-and-Markdown]] | 🌿 |
+| Release / Tag | 릴리스 / 태그 | 특정 commit에 붙인 버전 이름(v2.3.0 등), 안정 버전을 고를 때 쓴다. | [[08_Tag]] | 🌿 |
 | Remote (origin) | 원격 저장소 | GitHub 등 외부에 있는 저장소, 기본 이름은 `origin`. | [[05_Remote-Repository]] | 🌿 |
 | Repository (repo) | 저장소 | Git이 이력을 관리하는 프로젝트 폴더. | [[01_Git-Basics]] | 🌿 |
 | Snapshot | 스냅샷 | commit 시점의 전체 파일 상태 기록. Git은 diff가 아니라 스냅샷으로 저장한다. | [[03_Git-Workflow]] | 🌿 |

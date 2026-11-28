@@ -62,6 +62,9 @@ Physical-AI/
 │   │   ├── 04_Git-History.md         #   git log
 │   │   ├── 05_Remote-Repository.md   #   push/pull/fetch
 │   │   ├── 06_Branch-and-Checkout.md
+│   │   ├── 07_Merge-and-Conflict.md
+│   │   ├── 08_Tag.md
+│   │   ├── 09_README-and-Markdown.md
 │   │   └── 90_Using-Robot-Repos.md   #   URDF/MJCF → Isaac Sim/Lab (MicroDuck 예제)
 │   ├── NVIDIA-Stack/                 #   Omniverse, Isaac Sim/Lab/ROS, Newton, GR00T, Cosmos
 │   ├── ROS2/
@@ -72,7 +75,7 @@ Physical-AI/
 ├── 08_Projects-and-Labs/             # 실습 기록                               🌱
 │
 └── 99_Meta/
-    ├── Glossary.md                   #   ✅ 용어집 (한/영, 약 140개)             🌿
+    ├── Glossary.md                   #   ✅ 용어집 (한/영, 약 150개)             🌿
     ├── Templates/
     │   └── Concept-Note.md           #   ✅ 개념 노트 템플릿
     ├── References.md                 #   (예정) 교재·강의·논문 목록

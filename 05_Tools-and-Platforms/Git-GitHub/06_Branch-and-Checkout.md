@@ -114,4 +114,4 @@ git push origin --delete dev2          # Remote에서도 삭제
 
 ## 연결된 개념
 - 선수 지식: [[04_Git-History]], [[05_Remote-Repository]]
-- 다음에 볼 것: Merge와 Conflict (자료 11~13 예정)
+- 다음에 볼 것: [[07_Merge-and-Conflict]], [[08_Tag]]
