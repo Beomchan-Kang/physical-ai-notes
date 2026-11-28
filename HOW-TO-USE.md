@@ -87,9 +87,17 @@ deactivate                                 # 가상환경 끄기
 |---|---|---|
 | `tools/setup_linux.sh` | 파이썬 가상환경 준비 | `./tools/setup_linux.sh` |
 | `02_Robotics-Core/Perception/scripts/render_vision_sensors.py` | 센서별 예시 이미지 생성 | `.venv/bin/python <경로>` |
-| `05_Tools-and-Platforms/NVIDIA-Stack/examples/run_humanoid_sensors.sh` | Isaac Lab 3.0에서 G1 센서 예제 실행 | `./run_humanoid_sensors.sh` (Isaac Lab 필요) |
+| `02_Robotics-Core/Perception/scripts/render_amr_sensors.py` | AMR 센서·안전 필드·지도 그림 생성 | `.venv/bin/python <경로>` |
+| `01_Foundations/Control-Theory/scripts/control_demos.py` | PID·안정성·LQR·MPC 그림 생성 | `.venv/bin/python <경로>` |
+| `05_Tools-and-Platforms/NVIDIA-Stack/examples/run_isaaclab.sh` | Isaac Lab 3.0 예제 실행기 (아래 4개) | `./run_isaaclab.sh <예제>.py [--headless]` |
+| ↳ `humanoid_sensors.py` · `amr_sensors.py` · `pd_gain_sweep.py` · `cartpole_lqr.py` | G1 센서 · AMR 센서+안전 필드 · PD 게인 비교 · 카트-폴 LQR | 결과는 `examples/outputs/` |
 
 > 앞으로 추가하는 코드에는 **Ubuntu 24.04 터미널 실행 방법을 기본으로** 같이 적는다. Windows 방법은 필요할 때만 보충한다.
+
+## 5-2. 노트 작성 원칙: 이론 + Isaac 적용 + 예제
+- 이론 노트마다 맨 아래에 **"Isaac Sim/Lab에서 해 보기"** 절을 둔다. 내용이 길면 `90_Isaac-*.md` 별도 페이지로 뺀다 (예: [Control-Theory/90_Isaac-Control.md](01_Foundations/Control-Theory/90_Isaac-Control.md)).
+- 본문에도 **손으로 계산하는 숫자 예제, 코드 예제, 시뮬레이션 그림**을 넣는다.
+- 실행 코드는 `05_Tools-and-Platforms/NVIDIA-Stack/examples/`에 두고 `run_isaaclab.sh`로 실행한다.
 
 ## 6. Claude에게 맡기기
 새 세션에서 이 저장소를 열고 이렇게 요청하면 된다:

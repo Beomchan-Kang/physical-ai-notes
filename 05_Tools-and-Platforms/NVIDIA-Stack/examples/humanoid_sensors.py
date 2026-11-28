@@ -13,7 +13,7 @@
 # Run (Ubuntu, from the Isaac Lab repository root):
 #   uv run python /path/to/humanoid_sensors.py --viz kit
 # or use the helper script next to this file:
-#   ./run_humanoid_sensors.sh
+#   ./run_isaaclab.sh humanoid_sensors.py      (or ./run_humanoid_sensors.sh)
 #
 # NOTE: The head offsets below are approximate. Check the link frames of your robot USD
 #       (Isaac Sim > Stage panel) and adjust `pos` / `rot` for your robot model.
@@ -132,11 +132,12 @@ def save_camera_images(scene: "InteractiveScene", step: int):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
-    os.makedirs("outputs", exist_ok=True)
-    rgb = scene["head_camera"].data.output["rgb"][0].detach().cpu().numpy()
-    depth = scene["head_camera"].data.output["distance_to_image_plane"][0, ..., 0].detach().cpu().numpy()
-    plt.imsave(f"outputs/head_rgb_{step:05d}.png", rgb[..., :3].astype("uint8"))
-    plt.imsave(f"outputs/head_depth_{step:05d}.png", depth, cmap="turbo_r", vmin=0.0, vmax=10.0)
+    out = os.environ.get("EXAMPLES_OUTDIR", "outputs")
+    os.makedirs(out, exist_ok=True)
+    rgb = scene["head_camera"].data.output["rgb"].torch[0].detach().cpu().numpy()
+    depth = scene["head_camera"].data.output["distance_to_image_plane"].torch[0, ..., 0].detach().cpu().numpy()
+    plt.imsave(f"{out}/head_rgb_{step:05d}.png", rgb[..., :3].astype("uint8"))
+    plt.imsave(f"{out}/head_depth_{step:05d}.png", depth, cmap="turbo_r", vmin=0.0, vmax=10.0)
 
 
 def run_simulator(sim: sim_utils.SimulationContext, scene: "InteractiveScene"):

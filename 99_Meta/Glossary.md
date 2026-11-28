@@ -61,14 +61,26 @@ updated: 2026-11-28
 
 | 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
 |---|---|---|---|---|
+| Actuator Model (Isaac Lab) | 액추에이터 모델 | 관절 목표를 토크로 바꾸는 시뮬레이션 모델(Implicit/IdealPD/DCMotor/Delayed/ActuatorNet). | [[90_Isaac-Control]] | 🌿 |
 | Admittance Control | 어드미턴스 제어 | 측정한 힘에 따라 움직임을 조절하는 제어(임피던스 제어의 반대 방향). | [[Impedance-Admittance-Control]] | 🌱 |
-| Feedback Control | 피드백 제어 | 측정값과 목표값의 오차를 이용해 제어 입력을 계산하는 방식. | [[Feedback-Control]] | 🌱 |
+| Anti-windup | 와인드업 방지 | 액추에이터 포화 중 적분항이 과도하게 쌓이지 않게 막는 기법. | [[02_PID]] | 🌿 |
+| Damping Ratio (ζ) | 감쇠비 | 2차 시스템의 출렁임 정도. ζ=1이면 오버슈트 없이 가장 빠르다(임계 감쇠). | [[02_PID]] | 🌿 |
+| Decimation | 데시메이션 | 상위 제어기(정책)가 몇 물리 스텝마다 한 번 명령을 내는지 나타내는 값. | [[90_Isaac-Control]] | 🌿 |
+| Feedback Control | 피드백 제어 | 측정값과 목표값의 오차를 이용해 제어 입력을 계산하는 방식. | [[01_Control-Basics]] | 🌿 |
 | Impedance Control | 임피던스 제어 | 로봇이 가상의 스프링·댐퍼처럼 행동하도록 힘과 위치의 관계를 제어하는 방식. | [[Impedance-Admittance-Control]] | 🌱 |
-| LQR | 선형 2차 레귤레이터 | 선형 시스템에서 2차 비용을 최소화하는 최적 피드백 제어기. | [[LQR]] | 🌱 |
-| MPC | 모델 예측 제어 | 모델로 미래를 예측하며 매 순간 최적 제어 입력을 다시 계산하는 방식. | [[MPC]] | 🌱 |
+| LQR | 선형 2차 레귤레이터 | 선형 시스템에서 2차 비용을 최소화하는 최적 피드백 제어기. | [[04_LQR]] | 🌿 |
+| MPC | 모델 예측 제어 | 모델로 미래를 예측하며 매 순간 최적 제어 입력을 다시 계산하는 방식. | [[05_MPC]] | 🌿 |
+| Open / Closed Loop | 개루프 / 폐루프 | 측정 없이 미리 정한 입력을 내는 방식 / 출력을 측정해 입력을 고치는 방식. | [[01_Control-Basics]] | 🌿 |
 | Operational Space Control (OSC) | 작업 공간 제어 | 관절 공간이 아닌 엔드 이펙터 공간에서 직접 힘·운동을 제어하는 방식. | [[Operational-Space-Control]] | 🌱 |
-| PD / PID Control | PD / PID 제어 | 비례(P)·적분(I)·미분(D) 항으로 오차를 줄이는 가장 기본적인 제어기. | [[PID-Control]] | 🌱 |
-| Stiffness / Damping | 강성 / 감쇠 | PD 제어의 P 게인(스프링)과 D 게인(댐퍼)에 해당하는 값. | [[PID-Control]] | 🌱 |
+| Overshoot | 오버슈트 | 응답이 목표값을 넘어서는 정도. | [[01_Control-Basics]] | 🌿 |
+| PD / PID Control | PD / PID 제어 | 비례(P)·적분(I)·미분(D) 항으로 오차를 줄이는 가장 기본적인 제어기. | [[02_PID]] | 🌿 |
+| Pole | 극점 | 시스템 행렬 A의 고유값. 실수부가 모두 음수면 선형 시스템은 안정하다. | [[03_Stability]] | 🌿 |
+| Receding Horizon | 이동 구간 | 미래 N스텝을 최적화하고 첫 입력만 실행한 뒤 다시 계산하는 MPC 방식. | [[05_MPC]] | 🌿 |
+| Riccati Equation | 리카티 방정식 | LQR의 최적 게인을 구할 때 푸는 행렬 방정식. | [[04_LQR]] | 🌿 |
+| Stability (Lyapunov) | 안정성 (리아푸노프) | 교란 후 평형으로 돌아오는 성질. 에너지 같은 함수가 줄어드는지로 판단한다. | [[03_Stability]] | 🌿 |
+| State Space | 상태공간 | 시스템을 상태 벡터와 ẋ = Ax + Bu 꼴의 식으로 표현하는 방법. | [[01_Control-Basics]] | 🌿 |
+| Steady-state Error | 정상상태 오차 | 충분히 시간이 지나도 남는 목표와 출력의 차이. I 항으로 없앤다. | [[02_PID]] | 🌿 |
+| Stiffness / Damping | 강성 / 감쇠 | PD 제어의 P 게인(스프링)과 D 게인(댐퍼)에 해당하는 값. | [[02_PID]] | 🌿 |
 | Whole-Body Control (WBC) | 전신 제어 | 휴머노이드처럼 자유도가 많은 로봇의 여러 작업·제약을 동시에 만족시키는 제어. | [[Whole-Body-Control]] | 🌱 |
 
 ## 4. 인지·상태 추정 (Perception & Estimation)
@@ -106,14 +118,20 @@ updated: 2026-11-28
 
 | 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
 |---|---|---|---|---|
+| AGV / AMR | 무인 운반차 / 자율 이동 로봇 | 정해진 경로를 따라가는 운반차 / 지도를 만들고 스스로 경로를 계획하는 이동 로봇. | [[AMR-Sensors]] | 🌿 |
+| AMCL | 적응형 몬테카를로 위치추정 | 파티클 필터로 LiDAR 스캔을 지도에 맞춰 위치를 추정하는 방법(ROS 2 Nav2). | [[AMR-Sensors]] | 🌿 |
 | Collision Checking | 충돌 검사 | 주어진 자세·경로에서 로봇이 장애물과 부딪히는지 판별하는 것. | [[Collision-Checking]] | 🌱 |
 | Configuration Space (C-space) | 형상 공간 | 로봇의 모든 관절 값 조합으로 이루어진 공간. | [[Configuration-Space]] | 🌱 |
 | Dexterous Manipulation | 정밀 조작 | 다지 로봇 손 등으로 물체를 섬세하게 다루는 작업. | [[Dexterous-Manipulation]] | 🌱 |
 | Gait | 보행 패턴 | 다리를 움직이는 순서와 타이밍(trot, walk 등). | [[Legged-Locomotion]] | 🌱 |
 | Grasping | 파지 | 물체를 안정적으로 잡는 것과 그 자세를 찾는 문제. | [[Grasping]] | 🌱 |
-| Motion Planning | 모션 플래닝 | 충돌 없이 시작 상태에서 목표 상태로 가는 경로를 찾는 문제. | [[Motion-Planning]] | 🌱 |
 | Loco-manipulation | 이동 조작 | 이동(보행·주행)과 조작을 동시에 수행하는 작업. | [[Loco-manipulation]] | 🌱 |
+| Motion Planning | 모션 플래닝 | 충돌 없이 시작 상태에서 목표 상태로 가는 경로를 찾는 문제. | [[Motion-Planning]] | 🌱 |
+| Occupancy Grid | 점유 격자 지도 | 공간을 격자로 나눠 칸마다 장애물이 있을 확률을 저장한 지도. | [[AMR-Sensors]] | 🌿 |
+| Odometry | 오도메트리 | 바퀴 회전·IMU를 적분해 이동량을 추정하는 것. 오차가 누적된다. | [[AMR-Sensors]] | 🌿 |
+| Protective / Warning Field | 보호 / 경고 필드 | 안전 LiDAR에 설정한 정지 영역 / 감속 영역. 속도에 따라 크기를 바꾼다. | [[AMR-Sensors]] | 🌿 |
 | RRT | 급속 탐색 랜덤 트리 | 무작위 샘플링으로 트리를 확장해 경로를 찾는 샘플링 기반 플래너. | [[Sampling-Based-Planning]] | 🌱 |
+| Safety Laser Scanner | 안전 레이저 스캐너 | 보호 필드 침입 시 인증된 정지 신호를 내는 2D LiDAR (IEC 61496-3). | [[AMR-Sensors]] | 🌿 |
 | Trajectory | 궤적 | 시간에 따른 위치·속도·가속도가 정해진 경로. | [[Trajectory-Optimization]] | 🌱 |
 | ZMP | 영 모멘트 점 | 보행 로봇의 동적 균형을 판단하는 지면 위의 기준점. | [[Legged-Locomotion]] | 🌱 |
 

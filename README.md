@@ -21,10 +21,12 @@ Physical-AI/
 │   ├── Landscape-Map.md              #   전체 지도 (MOC)
 │   └── Why-Simulation-Matters.md
 │
-├── 01_Foundations/                   # 기초 체력                               🌱
+├── 01_Foundations/                   # 기초 체력                               🌿
 │   ├── Math/                         #   선형대수, 회전 표현, 확률, 최적화
 │   ├── Physics/                      #   강체 역학, 접촉·마찰, 수치 적분
 │   ├── Control-Theory/               #   PID, LQR, MPC, 안정성
+│   │   ├── 01_Control-Basics.md … 05_MPC.md   # ✅ 제어 기초·PID·안정성·LQR·MPC (그림 8장)
+│   │   └── 90_Isaac-Control.md       #   ✅ Isaac Lab 액추에이터·IK·OSC·LQR·RL 적용
 │   └── ML-DL-Basics/                 #   신경망, Transformer, 생성 모델
 │
 ├── 02_Robotics-Core/                 # 로봇 기본 지식                          🌿
@@ -34,7 +36,8 @@ Physical-AI/
 │   ├── Motion-Planning/              #   RRT, A*, 궤적 최적화
 │   ├── Perception/                   #   카메라, Depth, Point Cloud, 6D Pose
 │   │   ├── Vision-Sensors.md         #   ✅ 비전 센서 종류·결과 이미지·센서 퓨전
-│   │   └── Humanoid-Sensors.md       #   ✅ 휴머노이드 센서 구성
+│   │   ├── Humanoid-Sensors.md       #   ✅ 휴머노이드 센서 구성
+│   │   └── AMR-Sensors.md            #   ✅ 물류 AMR 센서·안전 필드·위치 추정
 │   ├── State-Estimation-SLAM/
 │   ├── Manipulation/
 │   └── Locomotion/
@@ -70,7 +73,7 @@ Physical-AI/
 │   │   └── 90_Using-Robot-Repos.md   #   URDF/MJCF → Isaac Sim/Lab (MicroDuck 예제)
 │   ├── NVIDIA-Stack/                 #   Omniverse, Isaac Sim/Lab/ROS, Newton, GR00T, Cosmos
 │   │   ├── Isaac-Sensor-Setup.md     #   ✅ Isaac Lab 3.0 설치·센서 설정 (Ubuntu 24.04)
-│   │   └── examples/                 #   humanoid_sensors.py + run_humanoid_sensors.sh
+│   │   └── examples/                 #   run_isaaclab.sh + humanoid/amr 센서, PD 게인, 카트-폴 LQR
 │   ├── ROS2/
 │   └── Other-Simulators/             #   MuJoCo, mjlab, Genesis, Gazebo
 │

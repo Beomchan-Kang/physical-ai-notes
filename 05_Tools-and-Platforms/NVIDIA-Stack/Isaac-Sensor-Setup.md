@@ -103,7 +103,8 @@ uv run isaaclab train --task Isaac-Cartpole --num_envs 16 --viz newton_gl physic
 | `JointWrenchSensorCfg` | 관절 힘·토크 |
 
 ### 예제: G1 휴머노이드에 센서 5종 달기
-📄 코드: [examples/humanoid_sensors.py](examples/humanoid_sensors.py) · 실행 스크립트: [examples/run_humanoid_sensors.sh](examples/run_humanoid_sensors.sh)
+📄 코드: [examples/humanoid_sensors.py](examples/humanoid_sensors.py) · 실행: `./run_isaaclab.sh humanoid_sensors.py` (범용 실행기 [examples/run_isaaclab.sh](examples/run_isaaclab.sh), 단축 스크립트 `run_humanoid_sensors.sh`도 동작)
+> 같은 폴더의 다른 예제: `amr_sensors.py`(물류 AMR, [[AMR-Sensors]]), `pd_gain_sweep.py`·`cartpole_lqr.py`(제어, [[90_Isaac-Control]])
 Isaac Lab 공식 튜토리얼 `scripts/tutorials/04_sensors/add_sensors_on_robot.py`(ANYmal-C 사족보행)를 **Unitree G1 휴머노이드**용으로 바꾼 것이다.
 
 | 센서 | 설정 | 실제 G1 대응 |
