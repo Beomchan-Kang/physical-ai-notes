@@ -29,15 +29,15 @@ updated: 2026-11-28
 
 | 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
 |---|---|---|---|---|
-| Coordinate Frame | 좌표계 | 위치·자세를 표현하는 기준 축의 집합(world, base, end-effector 등). | [[Coordinate-Frame]] | 🌱 |
-| Euler Angles | 오일러 각 | 세 번의 축 회전(roll, pitch, yaw)으로 자세를 표현하는 방식, 짐벌 락 문제가 있다. | [[Rotation-Representations]] | 🌱 |
-| Homogeneous Transform | 동차 변환 행렬 | 회전과 이동을 하나의 4×4 행렬로 표현한 것. | [[Homogeneous-Transform]] | 🌱 |
+| Coordinate Frame | 좌표계 | 위치·자세를 표현하는 기준 축의 집합(world, base, end-effector 등). | [[01_Frames-and-Rotations]] | 🌿 |
+| Euler Angles | 오일러 각 | 세 번의 축 회전(roll, pitch, yaw)으로 자세를 표현하는 방식, 짐벌 락 문제가 있다. | [[01_Frames-and-Rotations]] | 🌿 |
+| Friction | 마찰 | 접촉면에서 상대 운동을 방해하는 힘, 정지/운동 마찰 계수로 모델링한다. | [[Contact-and-Friction]] | 🌱 |
+| Homogeneous Transform | 동차 변환 행렬 | 회전과 이동을 하나의 4×4 행렬로 표현한 것. | [[01_Frames-and-Rotations]] | 🌿 |
 | Numerical Integration | 수치 적분 | 운동방정식을 작은 시간 간격(dt)으로 나눠 다음 상태를 계산하는 방법(Euler, RK4 등). | [[Numerical-Integration]] | 🌱 |
-| Pose | 포즈 | 위치(position) + 자세(orientation)를 합친 6자유도 상태. | [[Pose]] | 🌱 |
-| Quaternion | 쿼터니언 | 4개 수(w, x, y, z)로 3D 회전을 표현하는 방식, 짐벌 락이 없고 보간이 쉽다. | [[Rotation-Representations]] | 🌱 |
+| Pose | 포즈 | 위치(position) + 자세(orientation)를 합친 6자유도 상태. | [[01_Frames-and-Rotations]] | 🌿 |
+| Quaternion | 쿼터니언 | 4개 수(w, x, y, z)로 3D 회전을 표현하는 방식, 짐벌 락이 없고 보간이 쉽다. | [[01_Frames-and-Rotations]] | 🌿 |
 | Rigid Body | 강체 | 힘을 받아도 형태가 변하지 않는다고 가정한 물체. | [[Rigid-Body-Dynamics]] | 🌱 |
 | SE(3) / SO(3) | 특수 유클리드군 / 특수 직교군 | 3D 강체 변환(SE3)과 3D 회전(SO3)을 나타내는 수학적 군. | [[Lie-Groups-for-Robotics]] | 🌱 |
-| Friction | 마찰 | 접촉면에서 상대 운동을 방해하는 힘, 정지/운동 마찰 계수로 모델링한다. | [[Contact-and-Friction]] | 🌱 |
 
 ## 2. 로봇 구조·기구학·동역학 (Robotics Core)
 
@@ -45,17 +45,24 @@ updated: 2026-11-28
 |---|---|---|---|---|
 | Actuator | 액추에이터 | 전기·유압 등의 에너지를 움직임(힘·토크)으로 바꾸는 장치(모터 등). | [[Actuator]] | 🌱 |
 | Articulation | 관절체 | 링크와 조인트로 연결된 다관절 구조(로봇 팔, 휴머노이드 등). | [[Articulation]] | 🌱 |
+| Damped Least Squares (DLS) | 감쇠 최소제곱 | 자코비안 역행렬에 감쇠 λ²I를 더해 특이점 근처에서도 안정적인 수치 IK 방법. | [[04_Inverse-Kinematics]] | 🌿 |
 | Degrees of Freedom (DoF) | 자유도 | 시스템이 독립적으로 움직일 수 있는 방향의 수. | [[DoF]] | 🌱 |
-| Denavit–Hartenberg (DH) | DH 파라미터 | 4개의 파라미터로 인접 링크 간 좌표 관계를 표현하는 규칙. | [[DH-Parameters]] | 🌱 |
+| Denavit–Hartenberg (DH) | DH 파라미터 | 4개의 파라미터로 인접 링크 간 좌표 관계를 표현하는 규칙. | [[02_Forward-Kinematics]] | 🌿 |
+| Differential Drive | 차동 구동 | 좌우 바퀴 속도 차로 전진·회전하는 이동 로봇 구동 방식(옆으로 이동 불가). | [[05_Mobile-Robot-Kinematics]] | 🌿 |
 | End-Effector | 엔드 이펙터 | 로봇 팔 끝에 달려 작업을 수행하는 부분(그리퍼, 툴 등). | [[End-Effector]] | 🌱 |
-| Forward Kinematics (FK) | 정기구학 | 관절 각도로부터 엔드 이펙터의 포즈를 계산하는 것. | [[Forward-Kinematics]] | 🌱 |
-| Inverse Kinematics (IK) | 역기구학 | 원하는 엔드 이펙터 포즈를 만들기 위한 관절 각도를 구하는 것. | [[Inverse-Kinematics]] | 🌱 |
+| Forward Kinematics (FK) | 정기구학 | 관절 각도로부터 엔드 이펙터의 포즈를 계산하는 것. | [[02_Forward-Kinematics]] | 🌿 |
 | Inverse Dynamics | 역동역학 | 원하는 운동(가속도)을 내기 위해 필요한 관절 토크를 계산하는 것. | [[Robot-Dynamics]] | 🌱 |
-| Jacobian | 자코비안 | 관절 속도와 엔드 이펙터 속도 사이의 선형 관계를 나타내는 행렬. | [[Jacobian]] | 🌱 |
+| Inverse Kinematics (IK) | 역기구학 | 원하는 엔드 이펙터 포즈를 만들기 위한 관절 각도를 구하는 것. | [[04_Inverse-Kinematics]] | 🌿 |
+| Jacobian | 자코비안 | 관절 속도와 엔드 이펙터 속도 사이의 선형 관계를 나타내는 행렬. | [[03_Jacobian]] | 🌿 |
 | Joint | 조인트 / 관절 | 링크를 연결하며 상대 운동을 허용하는 요소(revolute, prismatic 등). | [[Joint-Types]] | 🌱 |
 | Link | 링크 | 조인트 사이를 잇는 로봇의 강체 부품. | [[Articulation]] | 🌱 |
-| Singularity | 특이점 | 자코비안이 특이(역행렬 불가)해져 특정 방향으로 움직일 수 없는 자세. | [[Singularity]] | 🌱 |
-| Workspace | 작업 공간 | 엔드 이펙터가 도달할 수 있는 공간의 범위. | [[Workspace]] | 🌱 |
+| Manipulability | 조작성 | 자세별로 손끝을 얼마나 자유롭게 움직일 수 있는지 나타내는 지수 √det(JJᵀ). | [[03_Jacobian]] | 🌿 |
+| Nonholonomic Constraint | 비홀로노믹 제약 | 속도에 걸리는 제약(예: 차동 구동 로봇은 옆으로 미끄러질 수 없음). | [[05_Mobile-Robot-Kinematics]] | 🌿 |
+| Null Space | 영공간 | 손끝은 움직이지 않는 관절 움직임의 집합. 여유 자유도를 부가 목표에 쓸 때 사용. | [[04_Inverse-Kinematics]] | 🌿 |
+| Pseudo-inverse | 의사역행렬 | 정사각이 아니거나 역행렬이 없는 행렬의 일반화된 역행렬 J⁺. | [[04_Inverse-Kinematics]] | 🌿 |
+| Redundancy | 여유 자유도 | 작업에 필요한 자유도보다 관절이 많은 상태(7축 팔, 휴머노이드). | [[04_Inverse-Kinematics]] | 🌿 |
+| Singularity | 특이점 | 자코비안이 특이(역행렬 불가)해져 특정 방향으로 움직일 수 없는 자세. | [[03_Jacobian]] | 🌿 |
+| Workspace | 작업 공간 | 엔드 이펙터가 도달할 수 있는 공간의 범위. | [[02_Forward-Kinematics]] | 🌿 |
 
 ## 3. 제어 (Control)
 
