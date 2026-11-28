@@ -1,0 +1,5 @@
+# Python packages used by the scripts in this repository (not Isaac Sim / Isaac Lab).
+# Install with: ./tools/setup_linux.sh
+numpy>=1.26
+matplotlib>=3.8
+pillow>=10.0

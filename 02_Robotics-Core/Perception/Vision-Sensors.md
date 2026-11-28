@@ -21,7 +21,8 @@ updated: 2026-11-29
 ![같은 장면을 8가지 방식으로 본 결과](images/00_overview.png)
 
 > ⚠️ 이 노트의 그림은 **실제 센서 촬영본이 아니다.** 원리를 보여 주려고 하나의 3D 장면(자동차, 보행자, 콘, 상자, 벽, 건물)을 직접 시뮬레이션해서 만든 **예시 이미지**다.
-> 생성 코드: [scripts/render_vision_sensors.py](scripts/render_vision_sensors.py) · 실제 시뮬레이터(Isaac Sim/Lab) 출력은 [7장](#7-시뮬레이터에서는-어떻게-보이나-isaac-simlab) 참고
+> 생성 코드: [scripts/render_vision_sensors.py](scripts/render_vision_sensors.py)
+> 다시 그리기 (Ubuntu): 저장소 최상위에서 `./tools/setup_linux.sh` 한 번 → `.venv/bin/python 02_Robotics-Core/Perception/scripts/render_vision_sensors.py` · 실제 시뮬레이터(Isaac Sim/Lab) 출력은 [7장](#7-시뮬레이터에서는-어떻게-보이나-isaac-simlab) 참고
 
 ---
 
@@ -260,6 +261,7 @@ Isaac Sim/Lab은 위 센서들을 시뮬레이션하고, AI 학습용 **정답 �
 - 자율주행에서 빠질 수 없는 **레이더**를 보충 센서로 추가했다.
 
 ## 더 공부할 것 (꼬리 물기)
+- [[Humanoid-Sensors]]: 휴머노이드의 센서 구성 → [[Isaac-Sensor-Setup]]: Isaac Sim/Lab 센서 설정
 - [[Camera-Model]]: 핀홀 모델, Intrinsics/Extrinsics, 왜곡 보정
 - [[Point-Cloud]]: 포인트 클라우드 처리(다운샘플링, 지면 제거, 클러스터링)
 - [[6D-Pose-Estimation]]: 로봇 팔 파지용

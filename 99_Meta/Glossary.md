@@ -83,8 +83,11 @@ updated: 2026-11-28
 | Depth Image | 깊이 영상 | 각 픽셀에 카메라로부터의 거리 값을 담은 영상. | [[Vision-Sensors]] | 🌿 |
 | Disparity | 시차 | 스테레오 좌·우 영상에서 같은 점의 픽셀 위치 차이. 거리에 반비례한다(Z = fB/d). | [[Vision-Sensors]] | 🌿 |
 | Event Camera | 이벤트 카메라 | 밝기가 변한 픽셀만 µs 단위로 비동기 출력하는 뉴로모픽 센서. | [[Vision-Sensors]] | 🌿 |
+| Force/Torque Sensor (F/T) | 힘/토크 센서 | 3축 힘과 3축 토크를 재는 6축 센서. 로봇 손목·발목에 단다. | [[Humanoid-Sensors]] | 🌿 |
+| Height Scan | 높이 스캔 | 로봇 주변 지면의 높이를 격자로 측정한 값. 지형을 보며 걷는 정책의 입력. | [[Isaac-Sensor-Setup]] | 🌿 |
 | IMU | 관성 측정 장치 | 가속도와 각속도를 측정하는 센서. | [[IMU]] | 🌱 |
 | Instance Segmentation | 인스턴스 분할 | 같은 클래스라도 개체마다 따로 구분해 픽셀을 나누는 작업. | [[Vision-Sensors]] | 🌿 |
+| Joint Encoder | 관절 엔코더 | 관절(모터)의 회전 각도를 재는 센서. 속도는 미분으로 구한다. | [[Humanoid-Sensors]] | 🌿 |
 | Kalman Filter | 칼만 필터 | 노이즈가 있는 측정과 모델 예측을 결합해 상태를 추정하는 필터. | [[Kalman-Filter]] | 🌱 |
 | LiDAR | 라이다 | 레이저를 쏘아 거리를 측정하고 3D 점군을 만드는 센서. | [[Vision-Sensors]] | 🌿 |
 | Point Cloud | 점군 | 3D 공간상의 점들의 집합으로 표현한 형상 데이터. | [[Point-Cloud]] | 🌱 |
@@ -176,6 +179,9 @@ updated: 2026-11-28
 | TF (Transform) | TF | ROS에서 좌표계 간 변환 관계를 관리하는 시스템. | [[ROS2-TF]] | 🌱 |
 | URDF | URDF | ROS에서 쓰는 XML 기반 로봇 구조 기술 형식. | [[Robot-Description-Formats]] | 🌱 |
 | USD | 유니버설 씬 디스크립션 | Pixar가 만든 3D 장면 기술 형식, Omniverse의 기본 포맷. | [[USD]] | 🌱 |
+| RayCaster | 레이캐스터 | 광선을 쏴서 맞는 지점을 계산하는 Isaac Lab 센서. LiDAR·높이 스캐너를 흉내 낸다. | [[Isaac-Sensor-Setup]] | 🌿 |
+| TiledCamera | 타일드 카메라 | 수천 개 병렬 환경의 카메라를 한 번에 렌더링하는 Isaac Lab 카메라. | [[Isaac-Sensor-Setup]] | 🌿 |
+| uv | uv | 빠른 파이썬 패키지·가상환경 관리 도구. Isaac Lab 3.0의 기본 실행 방식(`uv run`). | [[Isaac-Sensor-Setup]] | 🌿 |
 | Warp | 워프 | Python으로 GPU 시뮬레이션 커널을 작성하는 NVIDIA 프레임워크. | [[NVIDIA-Warp]] | 🌱 |
 | xacro | 재커로 | 매크로로 URDF를 생성하는 ROS용 XML 형식, 사용 전에 URDF로 변환해야 한다. | [[90_Using-Robot-Repos]] | 🌿 |
 | mjlab | mjlab | MuJoCo Warp 기반 GPU 로봇 학습 프레임워크(Isaac Lab 스타일 API). | [[90_Using-Robot-Repos]] | 🌱 |

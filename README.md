@@ -3,7 +3,7 @@
 Physical AI를 공부하면서 **이론 · 용어 · 로봇 기초 · 툴 사용법 · 트렌드**를 함께 정리하는 지식 저장소입니다.
 나중에 교육 자료나 책으로 엮는 것을 목표로, 작은 개념 노트를 링크로 연결해 가며 키워 나갑니다.
 
-- 📖 **처음이라면** → [HOW-TO-USE.md](HOW-TO-USE.md) (키워드 추가·정리 방법)
+- 📖 **처음이라면** → [HOW-TO-USE.md](HOW-TO-USE.md) (키워드 추가·정리 방법, Ubuntu 24.04 터미널 사용법)
 - 📚 **용어집** → [99_Meta/Glossary.md](99_Meta/Glossary.md)
 - 📥 **정리 전 키워드** → [00_Inbox/Keyword-Backlog.md](00_Inbox/Keyword-Backlog.md)
 
@@ -33,7 +33,8 @@ Physical-AI/
 │   ├── Dynamics/                     #   운동방정식, 토크·임피던스 제어
 │   ├── Motion-Planning/              #   RRT, A*, 궤적 최적화
 │   ├── Perception/                   #   카메라, Depth, Point Cloud, 6D Pose
-│   │   └── Vision-Sensors.md         #   ✅ 비전 센서 종류·결과 이미지·센서 퓨전
+│   │   ├── Vision-Sensors.md         #   ✅ 비전 센서 종류·결과 이미지·센서 퓨전
+│   │   └── Humanoid-Sensors.md       #   ✅ 휴머노이드 센서 구성
 │   ├── State-Estimation-SLAM/
 │   ├── Manipulation/
 │   └── Locomotion/
@@ -68,6 +69,8 @@ Physical-AI/
 │   │   ├── 09_README-and-Markdown.md
 │   │   └── 90_Using-Robot-Repos.md   #   URDF/MJCF → Isaac Sim/Lab (MicroDuck 예제)
 │   ├── NVIDIA-Stack/                 #   Omniverse, Isaac Sim/Lab/ROS, Newton, GR00T, Cosmos
+│   │   ├── Isaac-Sensor-Setup.md     #   ✅ Isaac Lab 3.0 설치·센서 설정 (Ubuntu 24.04)
+│   │   └── examples/                 #   humanoid_sensors.py + run_humanoid_sensors.sh
 │   ├── ROS2/
 │   └── Other-Simulators/             #   MuJoCo, mjlab, Genesis, Gazebo
 │
@@ -75,6 +78,8 @@ Physical-AI/
 ├── 07_Trends-and-Industry/           # 기업, 논문 로그, 학회, 트렌드 리포트      🌱
 ├── 08_Projects-and-Labs/             # 실습 기록                               🌱
 │
+├── tools/setup_linux.sh             # Ubuntu 24.04 파이썬 환경 준비
+├── requirements.txt
 └── 99_Meta/
     ├── Glossary.md                   #   ✅ 용어집 (한/영, 약 150개)             🌿
     ├── Templates/

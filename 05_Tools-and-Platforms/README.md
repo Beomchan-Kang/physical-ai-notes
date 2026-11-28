@@ -5,7 +5,7 @@
 | 폴더 | 내용 | 상태 |
 |---|---|---|
 | [Git-GitHub/](Git-GitHub/) | Git·GitHub 사용법, 오픈소스 로봇 저장소 활용법 | 🌿 |
-| NVIDIA-Stack/ | Omniverse, Isaac Sim, Isaac Lab, Newton, Isaac ROS, GR00T, Cosmos, Jetson | 예정 |
+| [NVIDIA-Stack/](NVIDIA-Stack/) | [Isaac-Sensor-Setup.md](NVIDIA-Stack/Isaac-Sensor-Setup.md): Isaac Lab 3.0 설치(Ubuntu 24.04), 센서 설정 GUI·코드, G1 예제 / (예정) Omniverse, Newton, Isaac ROS, GR00T, Cosmos, Jetson | 🌿 |
 | ROS2/ | 노드, 토픽, TF, MoveIt, Nav2 | 예정 |
 | Other-Simulators/ | MuJoCo, mjlab, Genesis, Gazebo, PyBullet | 예정 |
 

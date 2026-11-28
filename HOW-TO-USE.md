@@ -59,6 +59,38 @@ git push                              # 끝나고: 올리기
 commit 메시지 머리말 예: `Add:` 새 노트 · `Update:` 내용 보강 · `Fix:` 오류 수정 · `Move:` 위치 변경
 → 자세한 내용: [05_Tools-and-Platforms/Git-GitHub/01_Git-Basics.md](05_Tools-and-Platforms/Git-GitHub/01_Git-Basics.md)
 
+## 5-1. 리눅스(Ubuntu 24.04) 터미널에서 쓰기 ⭐ 기본 작업 환경
+
+### 처음 한 번
+```bash
+sudo apt update && sudo apt install -y git python3-venv
+cd ~
+git clone https://github.com/Beomchan-Kang/physical-ai-notes.git
+cd physical-ai-notes
+./tools/setup_linux.sh          # .venv 가상환경 생성 + requirements.txt 설치
+```
+> Ubuntu 24.04에서는 시스템 Python에 `pip install`을 하면 `externally-managed-environment` 에러가 난다(PEP 668). 그래서 이 저장소는 항상 `.venv` 가상환경을 쓴다.
+
+### 매일
+```bash
+cd ~/physical-ai-notes
+git pull                                   # 최신 받기
+source .venv/bin/activate                  # 가상환경 켜기 (프롬프트 앞에 (.venv) 표시)
+python 02_Robotics-Core/Perception/scripts/render_vision_sensors.py   # 예: 센서 예시 이미지 다시 그리기
+deactivate                                 # 가상환경 끄기
+```
+- 가상환경을 켜지 않고 바로 실행: `.venv/bin/python <스크립트>`
+- `.sh` 파일이 실행되지 않으면 실행 권한을 준다: `chmod +x <파일>.sh`
+
+### 저장소 안의 실행 파일 정리
+| 파일 | 하는 일 | 실행 |
+|---|---|---|
+| `tools/setup_linux.sh` | 파이썬 가상환경 준비 | `./tools/setup_linux.sh` |
+| `02_Robotics-Core/Perception/scripts/render_vision_sensors.py` | 센서별 예시 이미지 생성 | `.venv/bin/python <경로>` |
+| `05_Tools-and-Platforms/NVIDIA-Stack/examples/run_humanoid_sensors.sh` | Isaac Lab 3.0에서 G1 센서 예제 실행 | `./run_humanoid_sensors.sh` (Isaac Lab 필요) |
+
+> 앞으로 추가하는 코드에는 **Ubuntu 24.04 터미널 실행 방법을 기본으로** 같이 적는다. Windows 방법은 필요할 때만 보충한다.
+
 ## 6. Claude에게 맡기기
 새 세션에서 이 저장소를 열고 이렇게 요청하면 된다:
 - "Backlog 정리해줘" → 정의 작성, Glossary 반영, Backlog 정리, commit

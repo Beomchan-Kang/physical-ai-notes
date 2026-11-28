@@ -6,3 +6,4 @@
 | 폴더 | 노트 | 상태 |
 |---|---|---|
 | Perception/ | [Vision-Sensors.md](Perception/Vision-Sensors.md): RGB·스테레오, 깊이(ToF·구조광·액티브 스테레오), LiDAR, 열화상, 이벤트 카메라, 센서 퓨전 | 🌿 |
+| Perception/ | [Humanoid-Sensors.md](Perception/Humanoid-Sensors.md): 휴머노이드 센서 배치·기능별 센서·실제 로봇 예·시뮬레이션 대응 | 🌿 |
