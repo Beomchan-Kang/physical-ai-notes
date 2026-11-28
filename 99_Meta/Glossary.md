@@ -1,0 +1,201 @@
+---
+title: Physical AI 용어집 (Glossary)
+status: growing
+updated: 2026-11-28
+---
+
+# Physical AI 용어집
+
+> 사용 규칙
+> - 한 용어 = 한 줄. 정의는 **한 문장**으로만 쓰고, 자세한 설명은 `[[개념 노트]]`로 보낸다.
+> - `노트` 칸의 `[[링크]]`가 아직 없는 노트면 → 앞으로 공부할 목록이다.
+> - 상태: 🌱 정의만 있음 · 🌿 개념 노트 작성 중 · 🌳 노트 완성
+> - 카테고리 안에서는 영문 알파벳 순으로 정렬한다.
+> - 새 용어는 바로 여기 넣지 말고 [[Keyword-Backlog]]에 먼저 적어도 된다.
+
+---
+
+## 0. 큰 그림 (Overview)
+
+| 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
+|---|---|---|---|---|
+| Embodied AI | 체화된 AI | 몸(로봇·에이전트)을 가지고 환경과 상호작용하며 배우고 행동하는 AI. | [[Embodied-AI]] | 🌱 |
+| Embodiment | 체화 / 신체 형태 | 에이전트가 가진 물리적 몸의 형태와 능력(팔, 다리, 센서 구성 등). | [[Embodiment]] | 🌱 |
+| Generalist Robot | 범용 로봇 | 하나의 정책으로 여러 작업·환경을 수행하도록 목표하는 로봇. | [[Generalist-Robot]] | 🌱 |
+| Physical AI | 피지컬 AI | 물리 세계를 인지·이해하고, 그 안에서 실제로 행동하는 AI 시스템의 총칭. | [[What-is-Physical-AI]] | 🌱 |
+| Sense–Plan–Act | 인지-계획-행동 | 센서로 인지하고, 계획을 세우고, 액추에이터로 실행하는 고전적 로봇 제어 구조. | [[Sense-Plan-Act]] | 🌱 |
+
+## 1. 기초 수학·물리 (Foundations)
+
+| 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
+|---|---|---|---|---|
+| Coordinate Frame | 좌표계 | 위치·자세를 표현하는 기준 축의 집합(world, base, end-effector 등). | [[Coordinate-Frame]] | 🌱 |
+| Euler Angles | 오일러 각 | 세 번의 축 회전(roll, pitch, yaw)으로 자세를 표현하는 방식, 짐벌 락 문제가 있다. | [[Rotation-Representations]] | 🌱 |
+| Homogeneous Transform | 동차 변환 행렬 | 회전과 이동을 하나의 4×4 행렬로 표현한 것. | [[Homogeneous-Transform]] | 🌱 |
+| Numerical Integration | 수치 적분 | 운동방정식을 작은 시간 간격(dt)으로 나눠 다음 상태를 계산하는 방법(Euler, RK4 등). | [[Numerical-Integration]] | 🌱 |
+| Pose | 포즈 | 위치(position) + 자세(orientation)를 합친 6자유도 상태. | [[Pose]] | 🌱 |
+| Quaternion | 쿼터니언 | 4개 수(w, x, y, z)로 3D 회전을 표현하는 방식, 짐벌 락이 없고 보간이 쉽다. | [[Rotation-Representations]] | 🌱 |
+| Rigid Body | 강체 | 힘을 받아도 형태가 변하지 않는다고 가정한 물체. | [[Rigid-Body-Dynamics]] | 🌱 |
+| SE(3) / SO(3) | 특수 유클리드군 / 특수 직교군 | 3D 강체 변환(SE3)과 3D 회전(SO3)을 나타내는 수학적 군. | [[Lie-Groups-for-Robotics]] | 🌱 |
+| Friction | 마찰 | 접촉면에서 상대 운동을 방해하는 힘, 정지/운동 마찰 계수로 모델링한다. | [[Contact-and-Friction]] | 🌱 |
+
+## 2. 로봇 구조·기구학·동역학 (Robotics Core)
+
+| 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
+|---|---|---|---|---|
+| Actuator | 액추에이터 | 전기·유압 등의 에너지를 움직임(힘·토크)으로 바꾸는 장치(모터 등). | [[Actuator]] | 🌱 |
+| Articulation | 관절체 | 링크와 조인트로 연결된 다관절 구조(로봇 팔, 휴머노이드 등). | [[Articulation]] | 🌱 |
+| Degrees of Freedom (DoF) | 자유도 | 시스템이 독립적으로 움직일 수 있는 방향의 수. | [[DoF]] | 🌱 |
+| Denavit–Hartenberg (DH) | DH 파라미터 | 4개의 파라미터로 인접 링크 간 좌표 관계를 표현하는 규칙. | [[DH-Parameters]] | 🌱 |
+| End-Effector | 엔드 이펙터 | 로봇 팔 끝에 달려 작업을 수행하는 부분(그리퍼, 툴 등). | [[End-Effector]] | 🌱 |
+| Forward Kinematics (FK) | 정기구학 | 관절 각도로부터 엔드 이펙터의 포즈를 계산하는 것. | [[Forward-Kinematics]] | 🌱 |
+| Inverse Kinematics (IK) | 역기구학 | 원하는 엔드 이펙터 포즈를 만들기 위한 관절 각도를 구하는 것. | [[Inverse-Kinematics]] | 🌱 |
+| Inverse Dynamics | 역동역학 | 원하는 운동(가속도)을 내기 위해 필요한 관절 토크를 계산하는 것. | [[Robot-Dynamics]] | 🌱 |
+| Jacobian | 자코비안 | 관절 속도와 엔드 이펙터 속도 사이의 선형 관계를 나타내는 행렬. | [[Jacobian]] | 🌱 |
+| Joint | 조인트 / 관절 | 링크를 연결하며 상대 운동을 허용하는 요소(revolute, prismatic 등). | [[Joint-Types]] | 🌱 |
+| Link | 링크 | 조인트 사이를 잇는 로봇의 강체 부품. | [[Articulation]] | 🌱 |
+| Singularity | 특이점 | 자코비안이 특이(역행렬 불가)해져 특정 방향으로 움직일 수 없는 자세. | [[Singularity]] | 🌱 |
+| Workspace | 작업 공간 | 엔드 이펙터가 도달할 수 있는 공간의 범위. | [[Workspace]] | 🌱 |
+
+## 3. 제어 (Control)
+
+| 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
+|---|---|---|---|---|
+| Admittance Control | 어드미턴스 제어 | 측정한 힘에 따라 움직임을 조절하는 제어(임피던스 제어의 반대 방향). | [[Impedance-Admittance-Control]] | 🌱 |
+| Feedback Control | 피드백 제어 | 측정값과 목표값의 오차를 이용해 제어 입력을 계산하는 방식. | [[Feedback-Control]] | 🌱 |
+| Impedance Control | 임피던스 제어 | 로봇이 가상의 스프링·댐퍼처럼 행동하도록 힘과 위치의 관계를 제어하는 방식. | [[Impedance-Admittance-Control]] | 🌱 |
+| LQR | 선형 2차 레귤레이터 | 선형 시스템에서 2차 비용을 최소화하는 최적 피드백 제어기. | [[LQR]] | 🌱 |
+| MPC | 모델 예측 제어 | 모델로 미래를 예측하며 매 순간 최적 제어 입력을 다시 계산하는 방식. | [[MPC]] | 🌱 |
+| Operational Space Control (OSC) | 작업 공간 제어 | 관절 공간이 아닌 엔드 이펙터 공간에서 직접 힘·운동을 제어하는 방식. | [[Operational-Space-Control]] | 🌱 |
+| PD / PID Control | PD / PID 제어 | 비례(P)·적분(I)·미분(D) 항으로 오차를 줄이는 가장 기본적인 제어기. | [[PID-Control]] | 🌱 |
+| Stiffness / Damping | 강성 / 감쇠 | PD 제어의 P 게인(스프링)과 D 게인(댐퍼)에 해당하는 값. | [[PID-Control]] | 🌱 |
+| Whole-Body Control (WBC) | 전신 제어 | 휴머노이드처럼 자유도가 많은 로봇의 여러 작업·제약을 동시에 만족시키는 제어. | [[Whole-Body-Control]] | 🌱 |
+
+## 4. 인지·상태 추정 (Perception & Estimation)
+
+| 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
+|---|---|---|---|---|
+| Camera Intrinsics / Extrinsics | 카메라 내부 / 외부 파라미터 | 렌즈·센서 특성(초점거리 등)과 카메라의 위치·자세. | [[Camera-Model]] | 🌱 |
+| Depth Image | 깊이 영상 | 각 픽셀에 카메라로부터의 거리 값을 담은 영상. | [[Depth-Sensing]] | 🌱 |
+| IMU | 관성 측정 장치 | 가속도와 각속도를 측정하는 센서. | [[IMU]] | 🌱 |
+| Kalman Filter | 칼만 필터 | 노이즈가 있는 측정과 모델 예측을 결합해 상태를 추정하는 필터. | [[Kalman-Filter]] | 🌱 |
+| LiDAR | 라이다 | 레이저를 쏘아 거리를 측정하고 3D 점군을 만드는 센서. | [[LiDAR]] | 🌱 |
+| Point Cloud | 점군 | 3D 공간상의 점들의 집합으로 표현한 형상 데이터. | [[Point-Cloud]] | 🌱 |
+| Proprioception | 고유 감각 | 관절 각도·속도·토크 등 로봇이 자기 몸 상태를 아는 감각. | [[Proprioception]] | 🌱 |
+| Semantic Segmentation | 의미론적 분할 | 영상의 각 픽셀에 물체 클래스를 할당하는 작업. | [[Segmentation]] | 🌱 |
+| 6D Pose Estimation | 6D 자세 추정 | 물체의 3D 위치와 3D 회전을 영상으로부터 추정하는 작업. | [[6D-Pose-Estimation]] | 🌱 |
+| SLAM | 동시적 위치 추정 및 지도 작성 | 지도를 만들면서 동시에 그 지도 안에서 자기 위치를 추정하는 기술. | [[SLAM]] | 🌱 |
+| Tactile Sensing | 촉각 센싱 | 접촉 위치·힘·미끄러짐 등을 감지하는 센싱. | [[Tactile-Sensing]] | 🌱 |
+
+## 5. 계획·조작·이동 (Planning, Manipulation, Locomotion)
+
+| 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
+|---|---|---|---|---|
+| Collision Checking | 충돌 검사 | 주어진 자세·경로에서 로봇이 장애물과 부딪히는지 판별하는 것. | [[Collision-Checking]] | 🌱 |
+| Configuration Space (C-space) | 형상 공간 | 로봇의 모든 관절 값 조합으로 이루어진 공간. | [[Configuration-Space]] | 🌱 |
+| Dexterous Manipulation | 정밀 조작 | 다지 로봇 손 등으로 물체를 섬세하게 다루는 작업. | [[Dexterous-Manipulation]] | 🌱 |
+| Gait | 보행 패턴 | 다리를 움직이는 순서와 타이밍(trot, walk 등). | [[Legged-Locomotion]] | 🌱 |
+| Grasping | 파지 | 물체를 안정적으로 잡는 것과 그 자세를 찾는 문제. | [[Grasping]] | 🌱 |
+| Motion Planning | 모션 플래닝 | 충돌 없이 시작 상태에서 목표 상태로 가는 경로를 찾는 문제. | [[Motion-Planning]] | 🌱 |
+| Loco-manipulation | 이동 조작 | 이동(보행·주행)과 조작을 동시에 수행하는 작업. | [[Loco-manipulation]] | 🌱 |
+| RRT | 급속 탐색 랜덤 트리 | 무작위 샘플링으로 트리를 확장해 경로를 찾는 샘플링 기반 플래너. | [[Sampling-Based-Planning]] | 🌱 |
+| Trajectory | 궤적 | 시간에 따른 위치·속도·가속도가 정해진 경로. | [[Trajectory-Optimization]] | 🌱 |
+| ZMP | 영 모멘트 점 | 보행 로봇의 동적 균형을 판단하는 지면 위의 기준점. | [[Legged-Locomotion]] | 🌱 |
+
+## 6. 로봇 학습 (Robot Learning)
+
+| 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
+|---|---|---|---|---|
+| Action Chunking | 행동 청킹 | 한 번에 여러 스텝의 행동을 묶어 예측하는 기법(ACT 등). | [[ACT]] | 🌱 |
+| Behavior Cloning (BC) | 행동 복제 | 전문가 시연 데이터를 지도학습으로 그대로 따라 하도록 학습하는 방법. | [[Imitation-Learning]] | 🌱 |
+| Curriculum Learning | 커리큘럼 학습 | 쉬운 과제부터 어려운 과제로 점진적으로 학습시키는 방법. | [[Curriculum-Learning]] | 🌱 |
+| DAgger | 데이터 집계 | 학습 정책이 방문한 상태에 전문가 라벨을 추가하며 반복 학습하는 모방학습 기법. | [[Imitation-Learning]] | 🌱 |
+| Diffusion Policy | 확산 정책 | 확산 모델로 행동 분포를 생성하는 정책. | [[Diffusion-Policy]] | 🌱 |
+| Imitation Learning (IL) | 모방 학습 | 시연 데이터로부터 행동을 배우는 학습 방법의 총칭. | [[Imitation-Learning]] | 🌱 |
+| MDP | 마르코프 결정 과정 | 상태·행동·보상·전이확률로 의사결정 문제를 정의하는 수학적 틀. | [[MDP]] | 🌱 |
+| Observation / Action Space | 관측 / 행동 공간 | 정책이 입력으로 받는 정보와 출력하는 행동의 형태·범위. | [[MDP]] | 🌱 |
+| Policy | 정책 | 관측을 받아 행동을 내는 함수(보통 신경망). | [[Policy]] | 🌱 |
+| PPO | 근접 정책 최적화 | 업데이트 폭을 제한해 안정적으로 학습하는 대표적 on-policy 강화학습 알고리즘. | [[PPO]] | 🌱 |
+| Reinforcement Learning (RL) | 강화 학습 | 보상을 최대화하도록 시행착오를 통해 정책을 학습하는 방법. | [[Reinforcement-Learning]] | 🌱 |
+| Reward Shaping | 보상 설계 | 학습이 잘 되도록 보상 함수를 설계·조정하는 일. | [[Reward-Design]] | 🌱 |
+| SAC | 소프트 액터-크리틱 | 엔트로피 최대화를 함께 고려하는 off-policy 강화학습 알고리즘. | [[SAC]] | 🌱 |
+| Teacher–Student (Privileged Learning) | 교사-학생 학습 | 시뮬레이션의 특권 정보로 학습한 교사 정책을 실제 센서만 쓰는 학생 정책으로 증류하는 방법. | [[Teacher-Student]] | 🌱 |
+
+## 7. Sim-to-Real & 데이터
+
+| 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
+|---|---|---|---|---|
+| Digital Twin | 디지털 트윈 | 실제 시스템·공간을 가상에 똑같이 재현한 모델. | [[Digital-Twin]] | 🌱 |
+| Domain Randomization (DR) | 도메인 랜덤화 | 시뮬레이션의 물리·시각 파라미터를 무작위로 바꿔 실제 환경에 강건하게 만드는 기법. | [[Domain-Randomization]] | 🌱 |
+| Reality Gap | 현실 격차 | 시뮬레이션과 실제 세계 사이의 차이로 인한 성능 저하. | [[Sim-to-Real]] | 🌱 |
+| Sim-to-Real | 시뮬레이션→실제 전이 | 시뮬레이션에서 학습한 정책을 실제 로봇에 옮기는 것. | [[Sim-to-Real]] | 🌱 |
+| Synthetic Data | 합성 데이터 | 시뮬레이션·생성 모델로 만든 학습용 데이터. | [[Synthetic-Data]] | 🌱 |
+| System Identification | 시스템 식별 | 실제 데이터로 시뮬레이션 모델의 물리 파라미터를 추정하는 것. | [[System-Identification]] | 🌱 |
+| Teleoperation | 원격 조종 | 사람이 원격으로 로봇을 조종하는 것, 시연 데이터 수집에 많이 쓴다. | [[Teleoperation]] | 🌱 |
+
+## 8. 파운데이션 모델·최신 트렌드 (Foundation Models)
+
+| 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
+|---|---|---|---|---|
+| Cross-Embodiment | 교차 체화 | 서로 다른 형태의 로봇 데이터로 함께 학습해 여러 로봇에 쓰는 것. | [[Cross-Embodiment]] | 🌱 |
+| Foundation Model | 파운데이션 모델 | 대규모 데이터로 사전학습되어 다양한 작업에 적응할 수 있는 범용 모델. | [[Foundation-Models]] | 🌱 |
+| System 1 / System 2 | 시스템 1 / 시스템 2 | 빠른 반응형 제어(1)와 느린 추론·계획(2)을 나눈 이중 구조 설계. | [[Dual-System-Architecture]] | 🌱 |
+| VLA (Vision-Language-Action) | 시각-언어-행동 모델 | 영상과 언어 지시를 입력받아 로봇 행동을 직접 출력하는 모델. | [[VLA]] | 🌱 |
+| VLM (Vision-Language Model) | 시각-언어 모델 | 영상과 텍스트를 함께 이해하는 모델. | [[VLM]] | 🌱 |
+| World Model | 월드 모델 | 현재 상태와 행동으로부터 미래 상태(영상 등)를 예측하는 모델. | [[World-Models]] | 🌱 |
+| World Foundation Model (WFM) | 월드 파운데이션 모델 | 물리 세계 영상을 대규모로 학습한 범용 월드 모델(NVIDIA Cosmos 등). | [[World-Models]] | 🌱 |
+
+## 9. 시뮬레이션·툴·플랫폼 (Tools)
+
+| 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
+|---|---|---|---|---|
+| Cosmos | 코스모스 | NVIDIA의 월드 파운데이션 모델 플랫폼. | [[NVIDIA-Cosmos]] | 🌱 |
+| GR00T | 그루트 | NVIDIA의 휴머노이드용 로봇 파운데이션 모델·개발 플랫폼. | [[NVIDIA-GR00T]] | 🌱 |
+| Isaac Lab | 아이작 랩 | Isaac Sim 위에서 돌아가는 로봇 학습(RL/IL) 프레임워크. | [[Isaac-Lab]] | 🌱 |
+| Isaac ROS | 아이작 ROS | GPU 가속 ROS 2 패키지 모음. | [[Isaac-ROS]] | 🌱 |
+| Isaac Sim | 아이작 심 | Omniverse 기반 NVIDIA 로봇 시뮬레이터. | [[Isaac-Sim]] | 🌱 |
+| Jetson | 젯슨 | 로봇·엣지 기기에 탑재하는 NVIDIA 임베디드 컴퓨팅 보드. | [[Jetson]] | 🌱 |
+| MJCF | MJCF | MuJoCo의 XML 기반 모델 기술 형식. | [[Robot-Description-Formats]] | 🌱 |
+| MuJoCo | 무조코 | 접촉 동역학에 강한 물리 시뮬레이터, 연구에서 널리 쓴다. | [[MuJoCo]] | 🌱 |
+| Newton | 뉴턴 | NVIDIA·Google DeepMind·Disney Research가 함께 개발한, Warp 기반 오픈소스 GPU 물리 엔진. | [[Newton]] | 🌱 |
+| Omniverse | 옴니버스 | USD 기반 NVIDIA 3D 시뮬레이션·협업 플랫폼. | [[Omniverse]] | 🌱 |
+| PhysX | 피직스 | NVIDIA의 물리 엔진, Isaac Sim의 기본 물리 백엔드. | [[PhysX]] | 🌱 |
+| ROS 2 | 로스 2 | 로봇 소프트웨어용 미들웨어 및 도구 모음(노드, 토픽, 서비스). | [[ROS2]] | 🌱 |
+| TF (Transform) | TF | ROS에서 좌표계 간 변환 관계를 관리하는 시스템. | [[ROS2-TF]] | 🌱 |
+| URDF | URDF | ROS에서 쓰는 XML 기반 로봇 구조 기술 형식. | [[Robot-Description-Formats]] | 🌱 |
+| USD | 유니버설 씬 디스크립션 | Pixar가 만든 3D 장면 기술 형식, Omniverse의 기본 포맷. | [[USD]] | 🌱 |
+| Warp | 워프 | Python으로 GPU 시뮬레이션 커널을 작성하는 NVIDIA 프레임워크. | [[NVIDIA-Warp]] | 🌱 |
+| xacro | 재커로 | 매크로로 URDF를 생성하는 ROS용 XML 형식, 사용 전에 URDF로 변환해야 한다. | [[03_Using-Robot-Repos]] | 🌿 |
+| mjlab | mjlab | MuJoCo Warp 기반 GPU 로봇 학습 프레임워크(Isaac Lab 스타일 API). | [[03_Using-Robot-Repos]] | 🌱 |
+| Mesh (STL/OBJ/DAE) | 메시 | 로봇 모델이 참조하는 3D 형상 파일, 시각용(visual)과 충돌용(collision)으로 나뉜다. | [[Robot-Description-Formats]] | 🌱 |
+| ONNX | 오닉스 | 학습한 신경망을 프레임워크와 무관하게 배포하기 위한 모델 파일 형식. | [[Policy-Deployment]] | 🌱 |
+
+## 10. 개발 도구: Git & GitHub
+
+| 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
+|---|---|---|---|---|
+| Branch | 브랜치 | 이력에서 독립적으로 작업하는 갈래, 기본은 `main`. | [[01_Git-Basics]] | 🌿 |
+| Clone | 클론 | 원격 저장소 전체(이력 포함)를 내 컴퓨터로 복사하는 것. | [[01_Git-Basics]] | 🌿 |
+| Commit | 커밋 | 특정 시점의 파일 상태를 메시지와 함께 저장한 스냅샷. | [[01_Git-Basics]] | 🌿 |
+| Conflict | 충돌 | 같은 부분을 서로 다르게 고쳐 Git이 자동 병합하지 못하는 상태. | [[01_Git-Basics]] | 🌿 |
+| Fork | 포크 | 남의 GitHub 저장소를 내 GitHub 계정으로 복사하는 것. | [[02_GitHub-Basics]] | 🌿 |
+| Git | 깃 | 파일 변경 이력을 commit 단위로 관리하는 분산 버전 관리 시스템. | [[01_Git-Basics]] | 🌿 |
+| Git LFS | 깃 LFS | 메시·USD·체크포인트 같은 큰 파일을 별도로 저장하는 Git 확장. | [[02_GitHub-Basics]] | 🌿 |
+| GitHub | 깃허브 | Git 저장소를 온라인에 올려 공유·협업하는 플랫폼. | [[02_GitHub-Basics]] | 🌿 |
+| `.gitignore` | 깃이그노어 | Git이 추적하지 않을 파일·폴더 목록. | [[01_Git-Basics]] | 🌿 |
+| License | 라이선스 | 오픈소스를 어떤 조건으로 사용·수정·배포할 수 있는지 정한 규칙. | [[02_GitHub-Basics]] | 🌿 |
+| Merge | 머지 | 다른 브랜치의 변경을 현재 브랜치에 합치는 것. | [[01_Git-Basics]] | 🌿 |
+| Pull Request (PR) | 풀 리퀘스트 | 내 브랜치의 변경을 합쳐 달라고 요청하고 리뷰받는 GitHub 기능. | [[02_GitHub-Basics]] | 🌿 |
+| Push / Pull | 푸시 / 풀 | 내 commit을 원격에 올리기 / 원격의 새 commit을 받아오기. | [[01_Git-Basics]] | 🌿 |
+| Release / Tag | 릴리스 / 태그 | 특정 commit에 붙인 버전 이름(v2.3.0 등), 안정 버전을 고를 때 쓴다. | [[02_GitHub-Basics]] | 🌿 |
+| Remote (origin) | 원격 저장소 | GitHub 등 외부에 있는 저장소, 기본 이름은 `origin`. | [[01_Git-Basics]] | 🌿 |
+| Repository (repo) | 저장소 | Git이 이력을 관리하는 프로젝트 폴더. | [[01_Git-Basics]] | 🌿 |
+| Submodule | 서브모듈 | 저장소 안에 포함된 다른 Git 저장소. | [[02_GitHub-Basics]] | 🌿 |
+
+---
+
+## 새 용어 추가 템플릿
+
+```markdown
+| English Term (약어) | 한글 | 한 문장 정의. | [[Note-Name]] | 🌱 |
+```

@@ -1,0 +1,85 @@
+# Physical AI Notes
+
+Physical AI를 공부하면서 **이론 · 용어 · 로봇 기초 · 툴 사용법 · 트렌드**를 함께 정리하는 지식 저장소입니다.
+나중에 교육 자료나 책으로 엮는 것을 목표로, 작은 개념 노트를 링크로 연결해 가며 키워 나갑니다.
+
+- 📖 **처음이라면** → [HOW-TO-USE.md](HOW-TO-USE.md) (키워드 추가·정리 방법)
+- 📚 **용어집** → [99_Meta/Glossary.md](99_Meta/Glossary.md)
+- 📥 **정리 전 키워드** → [00_Inbox/Keyword-Backlog.md](00_Inbox/Keyword-Backlog.md)
+
+## 전체 구조 (Tree)
+
+상태: 🌱 시작 전 · 🌿 작성 중 · 🌳 완성
+
+```
+Physical-AI/
+├── 00_Inbox/                         # 빠른 메모, 정리 전 키워드               🌿
+│   └── Keyword-Backlog.md
+├── 00_Overview/                      # ★ 루트: Physical AI란?                  🌱
+│   ├── What-is-Physical-AI.md        #   정의, Embodied AI / Generative AI와 차이
+│   ├── History-and-Timeline.md
+│   ├── Landscape-Map.md              #   전체 지도 (MOC)
+│   └── Why-Simulation-Matters.md
+│
+├── 01_Foundations/                   # 기초 체력                               🌱
+│   ├── Math/                         #   선형대수, 회전 표현, 확률, 최적화
+│   ├── Physics/                      #   강체 역학, 접촉·마찰, 수치 적분
+│   ├── Control-Theory/               #   PID, LQR, MPC, 안정성
+│   └── ML-DL-Basics/                 #   신경망, Transformer, 생성 모델
+│
+├── 02_Robotics-Core/                 # 로봇 기본 지식                          🌱
+│   ├── Robot-Anatomy/                #   링크·조인트, DoF, 액추에이터, 센서
+│   ├── Kinematics/                   #   FK, IK, DH, 자코비안
+│   ├── Dynamics/                     #   운동방정식, 토크·임피던스 제어
+│   ├── Motion-Planning/              #   RRT, A*, 궤적 최적화
+│   ├── Perception/                   #   카메라, Depth, Point Cloud, 6D Pose
+│   ├── State-Estimation-SLAM/
+│   ├── Manipulation/
+│   └── Locomotion/
+│
+├── 03_Robot-Learning/                # AI × 로봇                               🌱
+│   ├── Reinforcement-Learning/       #   MDP, PPO, SAC, 보상 설계
+│   ├── Imitation-Learning/           #   BC, DAgger, Diffusion Policy, ACT
+│   ├── Sim-to-Real/                  #   Domain Randomization, System ID
+│   ├── World-Models/
+│   ├── Foundation-Models-VLA/        #   RT-2, OpenVLA, π0, GR00T
+│   └── LLM-for-Robotics/
+│
+├── 04_Simulation-and-Data/           #                                          🌱
+│   ├── Physics-Engines/              #   PhysX, MuJoCo, Newton, Warp
+│   ├── Rendering-Sensors-Sim/
+│   ├── Scene-Description/            #   USD, URDF, MJCF
+│   ├── Synthetic-Data/
+│   ├── Digital-Twin/
+│   └── Data-Collection/              #   텔레오퍼레이션, 데이터셋
+│
+├── 05_Tools-and-Platforms/           # 툴 사용법                               🌿
+│   ├── Git-GitHub/                   #   ✅ Git·GitHub, 오픈소스 로봇 저장소 활용
+│   │   ├── 01_Git-Basics.md
+│   │   ├── 02_GitHub-Basics.md
+│   │   └── 03_Using-Robot-Repos.md   #   URDF/MJCF → Isaac Sim/Lab (MicroDuck 예제)
+│   ├── NVIDIA-Stack/                 #   Omniverse, Isaac Sim/Lab/ROS, Newton, GR00T, Cosmos
+│   ├── ROS2/
+│   └── Other-Simulators/             #   MuJoCo, mjlab, Genesis, Gazebo
+│
+├── 06_Applications/                  # 휴머노이드, 매니퓰레이터, AMR, 자율주행   🌱
+├── 07_Trends-and-Industry/           # 기업, 논문 로그, 학회, 트렌드 리포트      🌱
+├── 08_Projects-and-Labs/             # 실습 기록                               🌱
+│
+└── 99_Meta/
+    ├── Glossary.md                   #   ✅ 용어집 (한/영, 약 110개)             🌿
+    ├── Templates/
+    │   └── Concept-Note.md           #   ✅ 개념 노트 템플릿
+    ├── References.md                 #   (예정) 교재·강의·논문 목록
+    └── Book-Outline.md               #   (예정) 책·강의 목차 초안
+```
+
+> 폴더 안의 하위 폴더는 노트가 생길 때 만듭니다. (Git은 빈 폴더를 저장하지 않습니다.)
+
+## 학습 순서 제안
+`00_Overview` → `01_Foundations` → `02_Robotics-Core` → `03_Robot-Learning` → `04_Simulation-and-Data`
+툴(`05`)은 처음부터 병행: **Git-GitHub → Isaac Sim → Isaac Lab → ROS 2**
+
+## 추천 도구
+- 편집: [Obsidian](https://obsidian.md) — 이 폴더를 vault로 열면 `[[링크]]`와 그래프 뷰를 쓸 수 있습니다.
+- 나중에 책/사이트로: MkDocs, Quarto
