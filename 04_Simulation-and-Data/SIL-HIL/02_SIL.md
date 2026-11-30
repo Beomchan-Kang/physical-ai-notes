@@ -27,6 +27,8 @@ updated: 2026-11-30
            └───────────────────────────────────────────────┘
 ```
 
+![architecture](images/sil_00_architecture.png)
+
 ## 2. 핵심 아이디어: "상대가 누구인지 모르게 만든다"
 학습자료의 핵심 문장이다.
 > `teleop_twist_keyboard`(키보드로 속도 명령을 내는 ROS 2 노드) → `/cmd_vel` → Isaac Sim의 Nova Carter.

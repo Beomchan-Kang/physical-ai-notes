@@ -183,6 +183,8 @@ ros2 topic delay /some_topic                           # 메시지 header.stamp 
 | 진짜 바닥, 진짜 조명, 진짜 센서 잡음에서도 되나? | **실제 시험** |
 
 ## 다음 읽을 것
+- [[05_Step-by-Step]]: 단계별로 따라 하기 (HIL은 단계 5)
+- [[06_FAQ]]: 자주 묻는 질문과 퀴즈
 - [[04_Code-Explained]]: 코드 한 줄씩 설명
 - [[90_Isaac-SIL-HIL]]: Isaac Sim에서 실제로 해 보기
 

@@ -10,6 +10,8 @@
  실제  진짜                실제 로봇 컴퓨터         진짜
 ```
 
+![architecture](images/sil_00_architecture.png)
+
 ## 읽는 순서 (완전 초보자 기준)
 | # | 노트 | 내용 |
 |---|---|---|
@@ -18,6 +20,8 @@
 | 2 | [02_SIL.md](02_SIL.md) | SIL 자세히 + **같은 소프트웨어를 여러 가상 조건에서 시험하는 예제** + ROS 2 실습 |
 | 3 | [03_HIL.md](03_HIL.md) | HIL 자세히 + HIL에서만 보이는 문제 + **Jetson** + PC 두 대 연결 + 지연 측정 |
 | 4 | [04_Code-Explained.md](04_Code-Explained.md) | 실습 코드 **한 줄씩 설명** (ROS 2 파이썬 노드 뼈대부터) |
+| 5 | [05_Step-by-Step.md](05_Step-by-Step.md) | **처음부터 끝까지 따라 하기**: 단계별 명령 → 성공 화면 → 의미 (SIL → Isaac Sim → HIL) |
+| 6 | [06_FAQ.md](06_FAQ.md) | **자주 묻는 질문 10개 + 막힐 때 확인 순서 + 확인 퀴즈 10문제(정답 포함)** |
 | ⭐ | [90_Isaac-SIL-HIL.md](90_Isaac-SIL-HIL.md) | Isaac Sim에서: 키보드로 Nova Carter 운전, OmniGraph, 내 노드 연결, HIL 두 PC |
 | + | [../../05_Tools-and-Platforms/ROS2/01_ROS2-Basics.md](../../05_Tools-and-Platforms/ROS2/01_ROS2-Basics.md) | ROS 2 기초와 Jazzy 설치 |
 
@@ -28,6 +32,7 @@
 | `sil_offline_demo.py` | ROS 없이 SIL 체험 + 그림 생성 | `.venv/bin/python 04_Simulation-and-Data/SIL-HIL/code/sil_offline_demo.py` |
 | `fake_robot_sim.py` | 가짜 로봇 (ROS 2 노드) | `python3 fake_robot_sim.py` |
 | `square_driver.py` | 시험받는 소프트웨어 (ROS 2 노드) | `python3 square_driver.py` |
+| `make_diagrams.py` | 위 구조 그림 생성 | `.venv/bin/python 04_Simulation-and-Data/SIL-HIL/code/make_diagrams.py` |
 | `latency_probe.py` | 두 PC 왕복 지연 측정 (HIL) | `python3 latency_probe.py pong` / `ping` |
 > ROS 2 노드는 `source /opt/ros/jazzy/setup.bash` 후 **시스템 `python3`**로, 그림 스크립트는 `.venv`의 파이썬으로 실행한다.
 
