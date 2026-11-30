@@ -521,3 +521,9 @@ echo "source /opt/ros/jazzy/setup.bash" >> ~/.bashrc
 
 - [이동 로봇 기구학 (차동 구동)](../02_Robotics-Core/Kinematics/05_Mobile-Robot-Kinematics.md) — Differential Controller 공식의 이론
 - [AMR 센서](../02_Robotics-Core/Perception/AMR-Sensors.md)
+
+---
+## 관련 개념 노트
+- 이 실습이 왜 **SIL**인지: [04_Simulation-and-Data/SIL-HIL/02_SIL.md](../04_Simulation-and-Data/SIL-HIL/02_SIL.md)
+- 내가 만든 노드로 같은 로봇 운전하기, HIL(두 PC): [04_Simulation-and-Data/SIL-HIL/90_Isaac-SIL-HIL.md](../04_Simulation-and-Data/SIL-HIL/90_Isaac-SIL-HIL.md)
+- ROS 2 기초: [05_Tools-and-Platforms/ROS2/01_ROS2-Basics.md](../05_Tools-and-Platforms/ROS2/01_ROS2-Basics.md)

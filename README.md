@@ -52,13 +52,14 @@ Physical-AI/
 │   ├── Foundation-Models-VLA/        #   RT-2, OpenVLA, π0, GR00T
 │   └── LLM-for-Robotics/
 │
-├── 04_Simulation-and-Data/           #                                          🌱
+├── 04_Simulation-and-Data/           #                                          🌿
 │   ├── Physics-Engines/              #   PhysX, MuJoCo, Newton, Warp
 │   ├── Rendering-Sensors-Sim/
 │   ├── Scene-Description/            #   USD, URDF, MJCF
 │   ├── Synthetic-Data/
 │   ├── Digital-Twin/
-│   └── Data-Collection/              #   텔레오퍼레이션, 데이터셋
+│   ├── Data-Collection/              #   텔레오퍼레이션, 데이터셋
+│   └── SIL-HIL/                      #   ✅ MIL·SIL·HIL, Jetson, ROS 2 실습 코드, Isaac Sim 연결
 │
 ├── 05_Tools-and-Platforms/           # 툴 사용법                               🌿
 │   ├── Git-GitHub/                   #   ✅ Git·GitHub, 오픈소스 로봇 저장소 활용
@@ -77,6 +78,7 @@ Physical-AI/
 │   │   ├── Isaac-Sensor-Setup.md     #   ✅ Isaac Lab 3.0 설치·센서 설정 (Ubuntu 24.04)
 │   │   └── examples/                 #   run_isaaclab.sh + 센서(humanoid/amr), 제어(PD/LQR), 기구학(FK/IK)
 │   ├── ROS2/
+│   │   └── 01_ROS2-Basics.md         #   ✅ ROS 2 기초, Jazzy 설치
 │   └── Other-Simulators/             #   MuJoCo, mjlab, Genesis, Gazebo
 │
 ├── 06_Applications/                  # 휴머노이드, 매니퓰레이터, AMR, 자율주행   🌱

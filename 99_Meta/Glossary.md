@@ -167,11 +167,16 @@ updated: 2026-11-28
 |---|---|---|---|---|
 | Digital Twin | 디지털 트윈 | 실제 시스템·공간을 가상에 똑같이 재현한 모델. | [[Digital-Twin]] | 🌱 |
 | Domain Randomization (DR) | 도메인 랜덤화 | 시뮬레이션의 물리·시각 파라미터를 무작위로 바꿔 실제 환경에 강건하게 만드는 기법. | [[Domain-Randomization]] | 🌱 |
+| HIL (Hardware-in-the-Loop) | 하드웨어 인 더 루프 | 시뮬레이션 환경에 실제 로봇 컴퓨터(Jetson 등)를 연결해 소프트웨어를 시험하는 방법. | [[03_HIL]] | 🌿 |
+| Latency / RTT | 지연 / 왕복 시간 | 데이터가 도착·처리되기까지 걸리는 시간 / 보내고 답이 돌아오기까지의 시간. | [[03_HIL]] | 🌿 |
+| MIL / PIL | 모델·프로세서 인 더 루프 | 제어 모델만으로 시험(MIL) / 실제 칩에서 코드를 돌려 시험(PIL). | [[01_X-in-the-Loop]] | 🌿 |
 | Reality Gap | 현실 격차 | 시뮬레이션과 실제 세계 사이의 차이로 인한 성능 저하. | [[Sim-to-Real]] | 🌱 |
+| SIL (Software-in-the-Loop) | 소프트웨어 인 더 루프 | 실제 하드웨어 없이 가상 로봇에 진짜 로봇 소프트웨어를 연결해 시험하는 방법. | [[02_SIL]] | 🌿 |
 | Sim-to-Real | 시뮬레이션→실제 전이 | 시뮬레이션에서 학습한 정책을 실제 로봇에 옮기는 것. | [[Sim-to-Real]] | 🌱 |
 | Synthetic Data | 합성 데이터 | 시뮬레이션·생성 모델로 만든 학습용 데이터. | [[Synthetic-Data]] | 🌱 |
 | System Identification | 시스템 식별 | 실제 데이터로 시뮬레이션 모델의 물리 파라미터를 추정하는 것. | [[System-Identification]] | 🌱 |
 | Teleoperation | 원격 조종 | 사람이 원격으로 로봇을 조종하는 것, 시연 데이터 수집에 많이 쓴다. | [[Teleoperation]] | 🌱 |
+| V-model | V 모델 | 설계 단계와 시험 단계를 짝지어 단계적으로 검증하는 개발 모델. | [[01_X-in-the-Loop]] | 🌿 |
 
 ## 8. 파운데이션 모델·최신 트렌드 (Foundation Models)
 
@@ -190,28 +195,37 @@ updated: 2026-11-28
 | 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
 |---|---|---|---|---|
 | Cosmos | 코스모스 | NVIDIA의 월드 파운데이션 모델 플랫폼. | [[NVIDIA-Cosmos]] | 🌱 |
+| DDS | DDS | ROS 2가 내부에서 쓰는 통신 표준. 같은 네트워크의 노드를 자동으로 찾아 연결한다. | [[01_ROS2-Basics]] | 🌿 |
+| Edge Computing | 에지 컴퓨팅 | 클라우드로 보내지 않고 로봇 안의 컴퓨터에서 바로 처리하는 방식. | [[03_HIL]] | 🌿 |
 | GR00T | 그루트 | NVIDIA의 휴머노이드용 로봇 파운데이션 모델·개발 플랫폼. | [[NVIDIA-GR00T]] | 🌱 |
 | Isaac Lab | 아이작 랩 | Isaac Sim 위에서 돌아가는 로봇 학습(RL/IL) 프레임워크. | [[Isaac-Lab]] | 🌱 |
 | Isaac ROS | 아이작 ROS | GPU 가속 ROS 2 패키지 모음. | [[Isaac-ROS]] | 🌱 |
 | Isaac Sim | 아이작 심 | Omniverse 기반 NVIDIA 로봇 시뮬레이터. | [[Isaac-Sim]] | 🌱 |
-| Jetson | 젯슨 | 로봇·엣지 기기에 탑재하는 NVIDIA 임베디드 컴퓨팅 보드. | [[Jetson]] | 🌱 |
+| Jetson | 젯슨 | 로봇·엣지 기기에 탑재하는 NVIDIA 임베디드 컴퓨팅 보드. | [[03_HIL]] | 🌿 |
+| Mesh (STL/OBJ/DAE) | 메시 | 로봇 모델이 참조하는 3D 형상 파일, 시각용(visual)과 충돌용(collision)으로 나뉜다. | [[Robot-Description-Formats]] | 🌱 |
 | MJCF | MJCF | MuJoCo의 XML 기반 모델 기술 형식. | [[Robot-Description-Formats]] | 🌱 |
+| mjlab | mjlab | MuJoCo Warp 기반 GPU 로봇 학습 프레임워크(Isaac Lab 스타일 API). | [[90_Using-Robot-Repos]] | 🌱 |
 | MuJoCo | 무조코 | 접촉 동역학에 강한 물리 시뮬레이터, 연구에서 널리 쓴다. | [[MuJoCo]] | 🌱 |
 | Newton | 뉴턴 | NVIDIA·Google DeepMind·Disney Research가 함께 개발한, Warp 기반 오픈소스 GPU 물리 엔진. | [[Newton]] | 🌱 |
+| Node / Topic / Message | 노드 / 토픽 / 메시지 | ROS 2의 프로그램 단위 / 이름 붙은 통신 통로 / 오가는 데이터 형식. | [[01_ROS2-Basics]] | 🌿 |
+| OmniGraph (Action Graph) | 옴니그래프 | Isaac Sim에서 블록을 선으로 이어 ROS 2·로봇을 연결하는 시각적 프로그래밍. | [[90_Isaac-SIL-HIL]] | 🌿 |
 | Omniverse | 옴니버스 | USD 기반 NVIDIA 3D 시뮬레이션·협업 플랫폼. | [[Omniverse]] | 🌱 |
+| ONNX | 오닉스 | 학습한 신경망을 프레임워크와 무관하게 배포하기 위한 모델 파일 형식. | [[Policy-Deployment]] | 🌱 |
 | PhysX | 피직스 | NVIDIA의 물리 엔진, Isaac Sim의 기본 물리 백엔드. | [[PhysX]] | 🌱 |
-| ROS 2 | 로스 2 | 로봇 소프트웨어용 미들웨어 및 도구 모음(노드, 토픽, 서비스). | [[ROS2]] | 🌱 |
+| RayCaster | 레이캐스터 | 광선을 쏴서 맞는 지점을 계산하는 Isaac Lab 센서. LiDAR·높이 스캐너를 흉내 낸다. | [[Isaac-Sensor-Setup]] | 🌿 |
+| Remapping | 리매핑 | 코드를 고치지 않고 실행할 때 토픽 이름을 바꿔 연결하는 것(`-r /a:=/b`). | [[04_Code-Explained]] | 🌿 |
+| ROS 2 | 로스 2 | 로봇 소프트웨어용 미들웨어 및 도구 모음(노드, 토픽, 서비스). | [[01_ROS2-Basics]] | 🌿 |
+| ROS_DOMAIN_ID | 도메인 ID | 같은 번호의 ROS 2 노드끼리만 통신하게 하는 채널 번호. | [[01_ROS2-Basics]] | 🌿 |
 | TF (Transform) | TF | ROS에서 좌표계 간 변환 관계를 관리하는 시스템. | [[ROS2-TF]] | 🌱 |
+| TiledCamera | 타일드 카메라 | 수천 개 병렬 환경의 카메라를 한 번에 렌더링하는 Isaac Lab 카메라. | [[Isaac-Sensor-Setup]] | 🌿 |
+| TOPS | 초당 조 단위 연산 | AI 처리 성능의 대략적 척도(Tera Operations Per Second). | [[03_HIL]] | 🌿 |
+| Twist | 트위스트 | 선속도·각속도를 담는 ROS 2 속도 명령 메시지(`geometry_msgs/Twist`). | [[01_ROS2-Basics]] | 🌿 |
 | URDF | URDF | ROS에서 쓰는 XML 기반 로봇 구조 기술 형식. | [[Robot-Description-Formats]] | 🌱 |
 | USD | 유니버설 씬 디스크립션 | Pixar가 만든 3D 장면 기술 형식, Omniverse의 기본 포맷. | [[USD]] | 🌱 |
-| RayCaster | 레이캐스터 | 광선을 쏴서 맞는 지점을 계산하는 Isaac Lab 센서. LiDAR·높이 스캐너를 흉내 낸다. | [[Isaac-Sensor-Setup]] | 🌿 |
-| TiledCamera | 타일드 카메라 | 수천 개 병렬 환경의 카메라를 한 번에 렌더링하는 Isaac Lab 카메라. | [[Isaac-Sensor-Setup]] | 🌿 |
+| use_sim_time | 시뮬레이션 시간 사용 | ROS 2 노드가 실제 시계 대신 시뮬레이터의 `/clock`을 따르게 하는 설정. | [[01_ROS2-Basics]] | 🌿 |
 | uv | uv | 빠른 파이썬 패키지·가상환경 관리 도구. Isaac Lab 3.0의 기본 실행 방식(`uv run`). | [[Isaac-Sensor-Setup]] | 🌿 |
 | Warp | 워프 | Python으로 GPU 시뮬레이션 커널을 작성하는 NVIDIA 프레임워크. | [[NVIDIA-Warp]] | 🌱 |
 | xacro | 재커로 | 매크로로 URDF를 생성하는 ROS용 XML 형식, 사용 전에 URDF로 변환해야 한다. | [[90_Using-Robot-Repos]] | 🌿 |
-| mjlab | mjlab | MuJoCo Warp 기반 GPU 로봇 학습 프레임워크(Isaac Lab 스타일 API). | [[90_Using-Robot-Repos]] | 🌱 |
-| Mesh (STL/OBJ/DAE) | 메시 | 로봇 모델이 참조하는 3D 형상 파일, 시각용(visual)과 충돌용(collision)으로 나뉜다. | [[Robot-Description-Formats]] | 🌱 |
-| ONNX | 오닉스 | 학습한 신경망을 프레임워크와 무관하게 배포하기 위한 모델 파일 형식. | [[Policy-Deployment]] | 🌱 |
 
 ## 10. 개발 도구: Git & GitHub
 
