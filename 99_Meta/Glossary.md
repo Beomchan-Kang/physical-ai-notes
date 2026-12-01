@@ -1,7 +1,7 @@
 ---
 title: Physical AI 용어집 (Glossary)
 status: growing
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # Physical AI 용어집
@@ -198,7 +198,12 @@ updated: 2026-11-28
 
 | 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
 |---|---|---|---|---|
-| Cosmos | 코스모스 | NVIDIA의 월드 파운데이션 모델 플랫폼. | [[NVIDIA-Cosmos]] | 🌱 |
+| Control Modality | 제어 입력 | Cosmos Transfer가 지켜야 할 구조를 알려주는 보조 영상(edge·depth·seg·vis)과 그 가중치. | [[03_Transfer-Control-Modalities]] | 🌿 |
+| Cosmos | 코스모스 | NVIDIA의 월드 파운데이션 모델 플랫폼. | [[01_Cosmos-Models]] | 🌿 |
+| Cosmos Cookbook | 코스모스 쿡북 | Cosmos 모델로 로봇·자율주행·비전 AI 문제를 푸는 단계별 레시피 모음(2026년 유지보수 모드, 후속은 Cosmos 3). | [[02_Cookbook-Map]] | 🌿 |
+| Cosmos Predict | 코스모스 프리딕트 | 텍스트·이미지·영상(+행동)으로부터 미래 영상을 생성하는 Cosmos 모델. | [[01_Cosmos-Models]] | 🌿 |
+| Cosmos Reason | 코스모스 리즌 | 영상을 보고 물리적 상식으로 질문에 답하는 Cosmos VLM, 생성 데이터 판정관으로도 쓴다. | [[01_Cosmos-Models]] | 🌿 |
+| Cosmos Transfer | 코스모스 트랜스퍼 | 제어 입력으로 구조를 유지한 채 영상의 겉모습(날씨·조명·실사)을 바꾸는 Cosmos 모델. | [[01_Cosmos-Models]] | 🌿 |
 | DDS | DDS | ROS 2가 내부에서 쓰는 통신 표준. 같은 네트워크의 노드를 자동으로 찾아 연결한다. | [[01_ROS2-Basics]] | 🌿 |
 | Docker Compose | 도커 컴포즈 | 여러 컨테이너를 YAML 파일 하나로 정의해 한 번에 실행·관리하는 도구. | [[05_Docker-Advanced]] | 🌿 |
 | Docker Container | 컨테이너 | 이미지를 실행한 것. 안에서 바꾼 내용은 그 컨테이너에만 남는다. | [[01_About-Docker]] | 🌿 |
