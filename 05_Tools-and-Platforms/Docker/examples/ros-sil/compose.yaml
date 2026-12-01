@@ -1,0 +1,32 @@
+# ROS 2 노드 두 개(가짜 로봇, 주행 노드)를 컨테이너 두 개로 한 번에 실행하는 Compose 파일
+#
+# 실행 (이 폴더에서):
+#   docker compose up            # 두 컨테이너 시작, 로그가 섞여서 나온다 (Ctrl+C로 종료)
+#   docker compose down          # 정리
+# 다른 터미널에서 호스트의 ROS 2로 들여다보기 (같은 ROS_DOMAIN_ID):
+#   source /opt/ros/jazzy/setup.bash && ros2 topic echo /cmd_vel
+#
+# 빌드 없이 공식 이미지(ros:jazzy)를 쓰고, 코드는 볼륨으로 연결한다
+# → 호스트에서 코드를 고치면 다시 빌드하지 않고 바로 반영된다 (개발할 때 편함)
+
+x-ros-common: &ros-common              # 두 서비스가 함께 쓰는 설정 (YAML 앵커)
+  image: ${ROS_IMAGE:-ros:jazzy}        # 기본 ros:jazzy, 작게 쓰려면 ROS_IMAGE=ros:jazzy-ros-core
+  network_mode: host                   # 호스트 네트워크 그대로 → DDS 자동 탐색이 잘 됨
+  ipc: host                            # 공유 메모리 공유 (ROS 2 같은 PC 통신)
+  environment:
+    - ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-0}    # 호스트에 설정된 값, 없으면 0
+  volumes:
+    - ../../../../04_Simulation-and-Data/SIL-HIL/code:/sil:ro   # 코드 폴더를 읽기 전용으로 연결
+  working_dir: /sil
+
+services:
+  fake_robot:                          # "가짜 로봇" 컨테이너
+    <<: *ros-common
+    container_name: sil_fake_robot
+    command: python3 fake_robot_sim.py --ros-args -p odom_noise:=0.0
+
+  square_driver:                       # "시험받는 소프트웨어" 컨테이너
+    <<: *ros-common
+    container_name: sil_square_driver
+    depends_on: [fake_robot]           # fake_robot 컨테이너를 먼저 시작
+    command: python3 square_driver.py

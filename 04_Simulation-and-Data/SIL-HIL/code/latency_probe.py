@@ -26,6 +26,7 @@ import sys
 import time
 
 import rclpy
+from rclpy.executors import ExternalShutdownException   # 밖에서 종료 신호(예: docker stop)를 받았을 때
 from rclpy.node import Node
 from std_msgs.msg import UInt8MultiArray       # 바이트 배열 메시지 (크기를 바꿔 가며 시험)
 
@@ -92,7 +93,7 @@ def main():
     node = Ping() if mode == "ping" else Pong()
     try:
         rclpy.spin(node)
-    except (KeyboardInterrupt, SystemExit):
+    except (KeyboardInterrupt, SystemExit, ExternalShutdownException):   # Ctrl+C, 정상 종료, 종료 신호
         pass
     node.destroy_node()
     rclpy.try_shutdown()

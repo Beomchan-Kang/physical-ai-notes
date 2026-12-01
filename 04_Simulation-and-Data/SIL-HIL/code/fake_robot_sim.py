@@ -19,6 +19,7 @@ fake_robot_sim.py  —  아주 작은 "가짜 로봇 시뮬레이터" (ROS 2 노
 import random
 
 import rclpy                                   # ROS 2의 파이썬 라이브러리
+from rclpy.executors import ExternalShutdownException   # 밖에서 종료 신호(예: docker stop)를 받았을 때
 from rclpy.node import Node                    # 모든 ROS 2 노드의 부모 클래스
 from geometry_msgs.msg import Twist            # 속도 명령 메시지 (linear, angular)
 from nav_msgs.msg import Odometry              # 위치·속도 메시지 (pose, twist)
@@ -93,7 +94,7 @@ def main():
     node = FakeRobotSim()
     try:
         rclpy.spin(node)          # 콜백(구독·타이머)이 계속 돌도록 대기. Ctrl+C로 종료
-    except KeyboardInterrupt:
+    except (KeyboardInterrupt, ExternalShutdownException):   # Ctrl+C 또는 종료 신호 → 조용히 끝내기
         pass
     node.destroy_node()
     rclpy.try_shutdown()          # ROS 2 통신 종료

@@ -77,6 +77,7 @@ Physical-AI/
 │   ├── NVIDIA-Stack/                 #   Omniverse, Isaac Sim/Lab/ROS, Newton, GR00T, Cosmos
 │   │   ├── Isaac-Sensor-Setup.md     #   ✅ Isaac Lab 3.0 설치·센서 설정 (Ubuntu 24.04)
 │   │   └── examples/                 #   run_isaaclab.sh + 센서(humanoid/amr), 제어(PD/LQR), 기구학(FK/IK)
+│   ├── Docker/                       #   ✅ Docker 개념·설치·이미지·GUI·Compose, 로봇용(ROS 2/GPU/Isaac)
 │   ├── ROS2/
 │   │   └── 01_ROS2-Basics.md         #   ✅ ROS 2 기초, Jazzy 설치
 │   └── Other-Simulators/             #   MuJoCo, mjlab, Genesis, Gazebo

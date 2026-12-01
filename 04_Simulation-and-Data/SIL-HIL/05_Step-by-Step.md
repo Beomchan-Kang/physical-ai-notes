@@ -132,12 +132,14 @@ python3 latency_probe.py ping
 ```bash
 python3 latency_probe.py ping --ros-args -p payload_kb:=900
 ```
-**③ 성공 화면** — 아래는 **출력 형식을 보여 주는 가상의 예**다. 실제 숫자는 PC·네트워크마다 다르니 직접 재서 기록한다.
+**③ 성공 화면** — 아래는 이 저장소에서 **실제로 잰 값**이다 (2026-12-01, 같은 PC 안의 Docker 컨테이너 두 개, ROS 2 Jazzy). 내 PC·네트워크에서는 숫자가 다르니 직접 재서 기록한다.
 ```
-received 100/100 | RTT ms: mean 0.9, median 0.8, p95 1.6, max 3.1 | one-way ~ 0.40 ms      ← 1 KB
-received 100/100 | RTT ms: mean 18.4, median 16.9, p95 29.0, max 41.2 | one-way ~ 8.45 ms  ← 900 KB
+received 50/50 | RTT ms: mean 1.37, median 1.36, p95 1.53, max 1.70 | one-way ~ 0.68 ms      ← 1 KB
+received 50/50 | RTT ms: mean 22.66, median 26.07, p95 26.82, max 28.66 | one-way ~ 13.03 ms  ← 900 KB
 ```
-**④ 의미**: 같은 PC에서는 거의 0이던 지연이, **네트워크를 건너고 데이터가 커지면** 수~수십 ms가 된다. 이 숫자를 단계 1의 "지연을 견디는 정도"와 비교하면 HIL에서 문제가 될지 미리 알 수 있다.
+> Docker로 같은 실험을 하는 방법: [Docker/90_Docker-for-Robotics.md](../../05_Tools-and-Platforms/Docker/90_Docker-for-Robotics.md) 4절
+
+**④ 의미**: 작은 메시지는 1 ms 남짓이지만, **영상 한 장 크기(900 KB)는 같은 PC 안에서도 왕복 26 ms**가 걸렸다. 네트워크를 건너 Jetson으로 보내면 더 커진다. 이 숫자를 단계 1의 "지연을 견디는 정도"와 비교하면 HIL에서 문제가 될지 미리 알 수 있다.
 **해 볼 것**: 유선 대신 Wi-Fi로 바꿔 같은 시험 → p95와 max가 어떻게 변하나?
 
 ---

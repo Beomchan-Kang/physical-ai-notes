@@ -126,6 +126,7 @@ yaw = math.atan2(math.sin(yaw), math.cos(yaw))   # 각도를 -π ~ +π 범위로
 | `on_odom` | `/odom`이 오면 위치를 꺼내 저장. 쿼터니언은 `quaternion_to_yaw`로 각도로 바꾼다 |
 | `control_loop` (20 Hz) | ① 위치를 모르면 **아무것도 안 함(안전)** → ② `SquareLogic.update`로 (v, w) 계산 → ③ `Twist`에 담아 `/cmd_vel`로 발행 |
 | `raise SystemExit` | 다 끝나면 노드를 종료하라는 신호 |
+| `except (..., ExternalShutdownException)` | `docker stop`·`docker compose down`처럼 **밖에서 종료 신호**를 보내면 rclpy가 이 예외를 낸다. 잡아서 조용히 끝낸다 (Docker로 실제 실행하다가 발견해서 추가함) |
 | `node.cmd_pub.publish(Twist())` | 종료 직전에 **속도 0 명령**을 꼭 보낸다. 안 그러면 로봇이 마지막 명령대로 계속 굴러갈 수 있다 (실제 로봇에서 매우 중요) |
 
 ### 실행 옵션 해석

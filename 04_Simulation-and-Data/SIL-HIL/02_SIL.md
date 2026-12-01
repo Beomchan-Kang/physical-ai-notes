@@ -150,6 +150,13 @@ python3 square_driver.py --ros-args -r /odom:=/chassis/odom -p use_sim_time:=tru
 ```
 → 자세한 Isaac Sim 설정: **[[90_Isaac-SIL-HIL]]**
 
+### ✅ 실제 ROS 2 Jazzy로 확인한 결과 (2026-12-01, Docker 컨테이너)
+| 조건 | 결과 |
+|---|---|
+| 기본 (`fake_robot_sim.py` + `square_driver.py`) | 약 28초 만에 완료, 끝 위치 (−0.05, 0.04) → 오프라인 시뮬레이션과 같음 |
+| 명령 지연 800 ms (`-p cmd_delay_steps:=40`) | 끝 위치 (0.47, −0.18) → **약 50 cm 빗나감** (4절 그래프의 결론과 같음) |
+→ 실행 방법(Docker로 노드 두 개 띄우기): [Docker/90_Docker-for-Robotics.md](../../05_Tools-and-Platforms/Docker/90_Docker-for-Robotics.md) 3절
+
 ## 6. Isaac Sim으로 SIL 하는 세 가지 방법
 | 방법 | 설명 | 언제 | 이 과정에서 |
 |---|---|---|---|

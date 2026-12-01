@@ -196,6 +196,12 @@ updated: 2026-11-28
 |---|---|---|---|---|
 | Cosmos | 코스모스 | NVIDIA의 월드 파운데이션 모델 플랫폼. | [[NVIDIA-Cosmos]] | 🌱 |
 | DDS | DDS | ROS 2가 내부에서 쓰는 통신 표준. 같은 네트워크의 노드를 자동으로 찾아 연결한다. | [[01_ROS2-Basics]] | 🌿 |
+| Docker Compose | 도커 컴포즈 | 여러 컨테이너를 YAML 파일 하나로 정의해 한 번에 실행·관리하는 도구. | [[05_Docker-Advanced]] | 🌿 |
+| Docker Container | 컨테이너 | 이미지를 실행한 것. 안에서 바꾼 내용은 그 컨테이너에만 남는다. | [[01_About-Docker]] | 🌿 |
+| Docker Image | 도커 이미지 | 실행 환경 전체를 담은 읽기 전용 묶음(여러 층으로 구성). | [[01_About-Docker]] | 🌿 |
+| Docker Registry / Tag | 레지스트리 / 태그 | 이미지를 저장·공유하는 서버(Docker Hub, NGC) / 같은 이미지의 버전 구분표. | [[03_Docker-Basics]] | 🌿 |
+| Docker | 도커 | 프로그램을 실행 환경(라이브러리·설정)과 함께 컨테이너로 묶어 어디서나 똑같이 실행하게 하는 플랫폼. | [[01_About-Docker]] | 🌿 |
+| Dockerfile | 도커파일 | 이미지를 만드는 순서를 적은 텍스트 파일(FROM, RUN, COPY, CMD …). | [[04_Building-Images]] | 🌿 |
 | Edge Computing | 에지 컴퓨팅 | 클라우드로 보내지 않고 로봇 안의 컴퓨터에서 바로 처리하는 방식. | [[03_HIL]] | 🌿 |
 | GR00T | 그루트 | NVIDIA의 휴머노이드용 로봇 파운데이션 모델·개발 플랫폼. | [[NVIDIA-GR00T]] | 🌱 |
 | Isaac Lab | 아이작 랩 | Isaac Sim 위에서 돌아가는 로봇 학습(RL/IL) 프레임워크. | [[Isaac-Lab]] | 🌱 |
@@ -208,6 +214,7 @@ updated: 2026-11-28
 | MuJoCo | 무조코 | 접촉 동역학에 강한 물리 시뮬레이터, 연구에서 널리 쓴다. | [[MuJoCo]] | 🌱 |
 | Newton | 뉴턴 | NVIDIA·Google DeepMind·Disney Research가 함께 개발한, Warp 기반 오픈소스 GPU 물리 엔진. | [[Newton]] | 🌱 |
 | Node / Topic / Message | 노드 / 토픽 / 메시지 | ROS 2의 프로그램 단위 / 이름 붙은 통신 통로 / 오가는 데이터 형식. | [[01_ROS2-Basics]] | 🌿 |
+| NVIDIA Container Toolkit | 엔비디아 컨테이너 툴킷 | 컨테이너에서 호스트 GPU를 쓰게 해 주는 도구(`--gpus all`). | [[02_Install-Docker]] | 🌿 |
 | OmniGraph (Action Graph) | 옴니그래프 | Isaac Sim에서 블록을 선으로 이어 ROS 2·로봇을 연결하는 시각적 프로그래밍. | [[90_Isaac-SIL-HIL]] | 🌿 |
 | Omniverse | 옴니버스 | USD 기반 NVIDIA 3D 시뮬레이션·협업 플랫폼. | [[Omniverse]] | 🌱 |
 | ONNX | 오닉스 | 학습한 신경망을 프레임워크와 무관하게 배포하기 위한 모델 파일 형식. | [[Policy-Deployment]] | 🌱 |
@@ -224,6 +231,7 @@ updated: 2026-11-28
 | USD | 유니버설 씬 디스크립션 | Pixar가 만든 3D 장면 기술 형식, Omniverse의 기본 포맷. | [[USD]] | 🌱 |
 | use_sim_time | 시뮬레이션 시간 사용 | ROS 2 노드가 실제 시계 대신 시뮬레이터의 `/clock`을 따르게 하는 설정. | [[01_ROS2-Basics]] | 🌿 |
 | uv | uv | 빠른 파이썬 패키지·가상환경 관리 도구. Isaac Lab 3.0의 기본 실행 방식(`uv run`). | [[Isaac-Sensor-Setup]] | 🌿 |
+| Volume (Bind mount) | 볼륨 (바인드 마운트) | 호스트 폴더나 Docker 관리 저장 공간을 컨테이너에 연결해 데이터를 보존·공유하는 것(`-v`). | [[05_Docker-Advanced]] | 🌿 |
 | Warp | 워프 | Python으로 GPU 시뮬레이션 커널을 작성하는 NVIDIA 프레임워크. | [[NVIDIA-Warp]] | 🌱 |
 | xacro | 재커로 | 매크로로 URDF를 생성하는 ROS용 XML 형식, 사용 전에 URDF로 변환해야 한다. | [[90_Using-Robot-Repos]] | 🌿 |
 

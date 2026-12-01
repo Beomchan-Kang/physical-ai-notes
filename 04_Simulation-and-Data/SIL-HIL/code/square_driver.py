@@ -23,6 +23,7 @@ square_driver.py  —  "시험받는 로봇 소프트웨어" (ROS 2 노드)
 """
 
 import rclpy
+from rclpy.executors import ExternalShutdownException   # 밖에서 종료 신호(예: docker stop)를 받았을 때
 from rclpy.node import Node
 from geometry_msgs.msg import Twist
 from nav_msgs.msg import Odometry
@@ -71,7 +72,7 @@ def main():
     node = SquareDriver()
     try:
         rclpy.spin(node)
-    except (KeyboardInterrupt, SystemExit):
+    except (KeyboardInterrupt, SystemExit, ExternalShutdownException):   # Ctrl+C, 정상 종료, 종료 신호
         pass
     node.cmd_pub.publish(Twist())                            # 마지막에 정지 명령(모두 0)을 꼭 보냄
     node.destroy_node()

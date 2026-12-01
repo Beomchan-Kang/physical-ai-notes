@@ -93,6 +93,7 @@ deactivate                                 # 가상환경 끄기
 | ↳ `humanoid_sensors.py` · `amr_sensors.py` · `pd_gain_sweep.py` · `cartpole_lqr.py` · `fk_check.py` · `ik_circle.py` | G1 센서 · AMR 센서+안전 필드 · PD 게인 비교 · 카트-폴 LQR · FK 검증 · IK 원 그리기 | 결과는 `examples/outputs/` |
 | `04_Simulation-and-Data/SIL-HIL/code/sil_offline_demo.py` | SIL 체험(ROS 없이) + 그림 | `.venv/bin/python <경로>` |
 | `04_Simulation-and-Data/SIL-HIL/code/*.py` (ROS 2 노드) | 가짜 로봇·정사각형 주행·지연 측정 | `source /opt/ros/jazzy/setup.bash` 후 `python3 <파일>` |
+| `05_Tools-and-Platforms/Docker/examples/ros-sil/compose.yaml` | SIL 노드 2개를 Docker 컨테이너로 | `docker compose up --abort-on-container-exit` |
 | `02_Robotics-Core/Kinematics/scripts/kinematics_demos.py` | 좌표계·FK·IK·자코비안·차동 구동 그림 생성 | `.venv/bin/python <경로>` |
 
 > 앞으로 추가하는 코드에는 **Ubuntu 24.04 터미널 실행 방법을 기본으로** 같이 적는다. Windows 방법은 필요할 때만 보충한다.
