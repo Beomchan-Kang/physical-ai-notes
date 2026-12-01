@@ -76,6 +76,7 @@ Physical-AI/
 │   │   └── 90_Using-Robot-Repos.md   #   URDF/MJCF → Isaac Sim/Lab (MicroDuck 예제)
 │   ├── NVIDIA-Stack/                 #   Omniverse, Isaac Sim/Lab/ROS, Newton, GR00T, Cosmos
 │   │   ├── Isaac-Sensor-Setup.md     #   ✅ Isaac Lab 3.0 설치·센서 설정 (Ubuntu 24.04)
+│   │   ├── Isaac-ROS-Segmentation/   #   ✅ Isaac ROS 영상 분할: 개념·NITROS·TensorRT·실습 6-2~6-5
 │   │   └── examples/                 #   run_isaaclab.sh + 센서(humanoid/amr), 제어(PD/LQR), 기구학(FK/IK)
 │   ├── Docker/                       #   ✅ Docker 개념·설치·이미지·GUI·Compose, 로봇용(ROS 2/GPU/Isaac)
 │   ├── ROS2/

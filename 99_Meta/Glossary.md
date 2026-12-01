@@ -105,14 +105,17 @@ updated: 2026-11-28
 | Force/Torque Sensor (F/T) | 힘/토크 센서 | 3축 힘과 3축 토크를 재는 6축 센서. 로봇 손목·발목에 단다. | [[Humanoid-Sensors]] | 🌿 |
 | Height Scan | 높이 스캔 | 로봇 주변 지면의 높이를 격자로 측정한 값. 지형을 보며 걷는 정책의 입력. | [[Isaac-Sensor-Setup]] | 🌿 |
 | IMU | 관성 측정 장치 | 가속도와 각속도를 측정하는 센서. | [[IMU]] | 🌱 |
-| Instance Segmentation | 인스턴스 분할 | 같은 클래스라도 개체마다 따로 구분해 픽셀을 나누는 작업. | [[Vision-Sensors]] | 🌿 |
+| Instance Segmentation | 인스턴스 분할 | 같은 클래스라도 개체마다 따로 구분해 픽셀을 나누는 작업. | [[01_Segmentation-Basics]] | 🌿 |
+| IoU / mIoU | 교집합 대 합집합 | 정답과 예측 영역이 겹친 넓이 / 합친 넓이. 분할 성능 지표(mIoU는 클래스 평균). | [[01_Segmentation-Basics]] | 🌿 |
 | Joint Encoder | 관절 엔코더 | 관절(모터)의 회전 각도를 재는 센서. 속도는 미분으로 구한다. | [[Humanoid-Sensors]] | 🌿 |
 | Kalman Filter | 칼만 필터 | 노이즈가 있는 측정과 모델 예측을 결합해 상태를 추정하는 필터. | [[Kalman-Filter]] | 🌱 |
 | LiDAR | 라이다 | 레이저를 쏘아 거리를 측정하고 3D 점군을 만드는 센서. | [[Vision-Sensors]] | 🌿 |
+| Mask (Segmentation) | 분할 마스크 | 픽셀 값이 클래스 번호인 이미지(예: 0 배경, 1 사람). | [[01_Segmentation-Basics]] | 🌿 |
+| PeopleSemSegNet | 피플셈세그넷 | NVIDIA의 사전 학습 사람 의미 분할 모델(입력 960×544, 0 배경/1 사람). | [[01_Segmentation-Basics]] | 🌿 |
 | Point Cloud | 점군 | 3D 공간상의 점들의 집합으로 표현한 형상 데이터. | [[Point-Cloud]] | 🌱 |
 | Proprioception | 고유 감각 | 관절 각도·속도·토크 등 로봇이 자기 몸 상태를 아는 감각. | [[Proprioception]] | 🌱 |
 | RGB-D Camera | RGB-D 카메라 | 컬러 영상과 픽셀별 깊이를 함께 주는 카메라. | [[Vision-Sensors]] | 🌿 |
-| Semantic Segmentation | 의미론적 분할 | 영상의 각 픽셀에 물체 클래스를 할당하는 작업. | [[Segmentation]] | 🌱 |
+| Semantic Segmentation | 의미론적 분할 | 영상의 각 픽셀에 물체 클래스를 할당하는 작업. | [[01_Segmentation-Basics]] | 🌿 |
 | Sensor Fusion | 센서 퓨전 | 여러 센서 데이터를 합쳐 각 센서의 약점을 보완하는 기술. | [[Vision-Sensors]] | 🌿 |
 | SLAM | 동시적 위치 추정 및 지도 작성 | 지도를 만들면서 동시에 그 지도 안에서 자기 위치를 추정하는 기술. | [[SLAM]] | 🌱 |
 | Stereo Camera | 스테레오 카메라 | 나란히 놓인 카메라 두 대의 시차로 거리를 계산하는 카메라. | [[Vision-Sensors]] | 🌿 |
@@ -120,6 +123,7 @@ updated: 2026-11-28
 | Tactile Sensing | 촉각 센싱 | 접촉 위치·힘·미끄러짐 등을 감지하는 센싱. | [[Tactile-Sensing]] | 🌱 |
 | Thermal Camera (LWIR) | 열화상 카메라 | 물체가 방출하는 장파장 적외선(열)을 영상화하는 카메라. | [[Vision-Sensors]] | 🌿 |
 | Time-of-Flight (ToF) | 비행시간 측정 | 빛이 왕복하는 시간(또는 위상차)으로 거리를 재는 방식. ToF 카메라·LiDAR의 원리. | [[Vision-Sensors]] | 🌿 |
+| U-Net | 유넷 | 줄이며 특징을 뽑고(인코더) 다시 키워(디코더) 픽셀 단위 답을 내는 분할 신경망 구조. | [[01_Segmentation-Basics]] | 🌿 |
 
 ## 5. 계획·조작·이동 (Planning, Manipulation, Locomotion)
 
@@ -205,7 +209,7 @@ updated: 2026-11-28
 | Edge Computing | 에지 컴퓨팅 | 클라우드로 보내지 않고 로봇 안의 컴퓨터에서 바로 처리하는 방식. | [[03_HIL]] | 🌿 |
 | GR00T | 그루트 | NVIDIA의 휴머노이드용 로봇 파운데이션 모델·개발 플랫폼. | [[NVIDIA-GR00T]] | 🌱 |
 | Isaac Lab | 아이작 랩 | Isaac Sim 위에서 돌아가는 로봇 학습(RL/IL) 프레임워크. | [[Isaac-Lab]] | 🌱 |
-| Isaac ROS | 아이작 ROS | GPU 가속 ROS 2 패키지 모음. | [[Isaac-ROS]] | 🌱 |
+| Isaac ROS | 아이작 ROS | GPU 가속 ROS 2 패키지 모음. | [[02_Isaac-ROS-and-Acceleration]] | 🌿 |
 | Isaac Sim | 아이작 심 | Omniverse 기반 NVIDIA 로봇 시뮬레이터. | [[Isaac-Sim]] | 🌱 |
 | Jetson | 젯슨 | 로봇·엣지 기기에 탑재하는 NVIDIA 임베디드 컴퓨팅 보드. | [[03_HIL]] | 🌿 |
 | Mesh (STL/OBJ/DAE) | 메시 | 로봇 모델이 참조하는 3D 형상 파일, 시각용(visual)과 충돌용(collision)으로 나뉜다. | [[Robot-Description-Formats]] | 🌱 |
@@ -213,16 +217,19 @@ updated: 2026-11-28
 | mjlab | mjlab | MuJoCo Warp 기반 GPU 로봇 학습 프레임워크(Isaac Lab 스타일 API). | [[90_Using-Robot-Repos]] | 🌱 |
 | MuJoCo | 무조코 | 접촉 동역학에 강한 물리 시뮬레이터, 연구에서 널리 쓴다. | [[MuJoCo]] | 🌱 |
 | Newton | 뉴턴 | NVIDIA·Google DeepMind·Disney Research가 함께 개발한, Warp 기반 오픈소스 GPU 물리 엔진. | [[Newton]] | 🌱 |
+| NITROS | 나이트로스 | Isaac ROS 노드끼리 데이터를 GPU 메모리에 둔 채 넘기는 전송 방식(type adaptation/negotiation). | [[02_Isaac-ROS-and-Acceleration]] | 🌿 |
 | Node / Topic / Message | 노드 / 토픽 / 메시지 | ROS 2의 프로그램 단위 / 이름 붙은 통신 통로 / 오가는 데이터 형식. | [[01_ROS2-Basics]] | 🌿 |
 | NVIDIA Container Toolkit | 엔비디아 컨테이너 툴킷 | 컨테이너에서 호스트 GPU를 쓰게 해 주는 도구(`--gpus all`). | [[02_Install-Docker]] | 🌿 |
 | OmniGraph (Action Graph) | 옴니그래프 | Isaac Sim에서 블록을 선으로 이어 ROS 2·로봇을 연결하는 시각적 프로그래밍. | [[90_Isaac-SIL-HIL]] | 🌿 |
 | Omniverse | 옴니버스 | USD 기반 NVIDIA 3D 시뮬레이션·협업 플랫폼. | [[Omniverse]] | 🌱 |
-| ONNX | 오닉스 | 학습한 신경망을 프레임워크와 무관하게 배포하기 위한 모델 파일 형식. | [[Policy-Deployment]] | 🌱 |
+| ONNX | 오닉스 | 학습한 신경망을 프레임워크와 무관하게 배포하기 위한 모델 파일 형식. | [[02_Isaac-ROS-and-Acceleration]] | 🌿 |
 | PhysX | 피직스 | NVIDIA의 물리 엔진, Isaac Sim의 기본 물리 백엔드. | [[PhysX]] | 🌱 |
 | RayCaster | 레이캐스터 | 광선을 쏴서 맞는 지점을 계산하는 Isaac Lab 센서. LiDAR·높이 스캐너를 흉내 낸다. | [[Isaac-Sensor-Setup]] | 🌿 |
 | Remapping | 리매핑 | 코드를 고치지 않고 실행할 때 토픽 이름을 바꿔 연결하는 것(`-r /a:=/b`). | [[04_Code-Explained]] | 🌿 |
 | ROS 2 | 로스 2 | 로봇 소프트웨어용 미들웨어 및 도구 모음(노드, 토픽, 서비스). | [[01_ROS2-Basics]] | 🌿 |
 | ROS_DOMAIN_ID | 도메인 ID | 같은 번호의 ROS 2 노드끼리만 통신하게 하는 채널 번호. | [[01_ROS2-Basics]] | 🌿 |
+| rosbag (ros2 bag) | 로스백 | ROS 2 토픽을 시간과 함께 녹화·재생하는 도구와 파일. | [[04_Lab-rosbag]] | 🌿 |
+| TensorRT | 텐서알티 | ONNX 모델을 내 GPU에 맞게 최적화한 엔진(.plan)으로 바꿔 빠르게 추론하는 NVIDIA 라이브러리. | [[02_Isaac-ROS-and-Acceleration]] | 🌿 |
 | TF (Transform) | TF | ROS에서 좌표계 간 변환 관계를 관리하는 시스템. | [[ROS2-TF]] | 🌱 |
 | TiledCamera | 타일드 카메라 | 수천 개 병렬 환경의 카메라를 한 번에 렌더링하는 Isaac Lab 카메라. | [[Isaac-Sensor-Setup]] | 🌿 |
 | TOPS | 초당 조 단위 연산 | AI 처리 성능의 대략적 척도(Tera Operations Per Second). | [[03_HIL]] | 🌿 |

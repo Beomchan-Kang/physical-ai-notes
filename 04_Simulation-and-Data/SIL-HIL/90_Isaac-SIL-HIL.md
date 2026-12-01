@@ -126,6 +126,9 @@ python3 square_driver.py --ros-args -r /odom:=/chassis/odom -p use_sim_time:=tru
    ```
 6. 같은 소프트웨어를 PC A 한 대에서 돌렸을 때(SIL)와 비교한다 → **차이가 HIL에서만 보이는 문제**다.
 
+## 4-1. 영상 분할로 SIL (6일차)
+Isaac ROS로 PeopleSemSegNet 사람 분할을 rosbag → Isaac Sim 카메라 순서로 시험하는 전체 과정: [Isaac-ROS-Segmentation](../../05_Tools-and-Platforms/NVIDIA-Stack/Isaac-ROS-Segmentation/README.md)
+
 ## 5. 자주 만나는 문제
 | 증상 | 원인 → 해결 |
 |---|---|

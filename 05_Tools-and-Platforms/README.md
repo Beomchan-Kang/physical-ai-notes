@@ -5,7 +5,7 @@
 | 폴더 | 내용 | 상태 |
 |---|---|---|
 | [Git-GitHub/](Git-GitHub/) | Git·GitHub 사용법, 오픈소스 로봇 저장소 활용법 | 🌿 |
-| [NVIDIA-Stack/](NVIDIA-Stack/) | [Isaac-Sensor-Setup.md](NVIDIA-Stack/Isaac-Sensor-Setup.md): Isaac Lab 3.0 설치(Ubuntu 24.04), 센서 설정 GUI·코드, G1 예제 / (예정) Omniverse, Newton, Isaac ROS, GR00T, Cosmos, Jetson | 🌿 |
+| [NVIDIA-Stack/](NVIDIA-Stack/) | [Isaac-ROS-Segmentation/](NVIDIA-Stack/Isaac-ROS-Segmentation/): Isaac ROS 4.0 영상 분할(PeopleSemSegNet, NITROS, TensorRT, rosbag → Isaac Sim SIL) / [Isaac-Sensor-Setup.md](NVIDIA-Stack/Isaac-Sensor-Setup.md): Isaac Lab 3.0 설치(Ubuntu 24.04), 센서 설정 GUI·코드, G1 예제 / (예정) Omniverse, Newton, Isaac ROS, GR00T, Cosmos, Jetson | 🌿 |
 | [ROS2/](ROS2/) | [01_ROS2-Basics.md](ROS2/01_ROS2-Basics.md): 노드·토픽·Twist·sim time, Jazzy 설치, 명령어 / (예정) TF, Nav2, MoveIt | 🌿 |
 | [Docker/](Docker/) | Docker 개념·설치·기본 명령·이미지 만들기·GUI/포트/VSCode/배포/Compose + **로봇 개발용(ROS 2, GPU, Isaac Sim·Isaac ROS)** | 🌿 |
 | Other-Simulators/ | MuJoCo, mjlab, Genesis, Gazebo, PyBullet | 예정 |

@@ -261,6 +261,7 @@ Isaac Sim/Lab은 위 센서들을 시뮬레이션하고, AI 학습용 **정답 �
 - 자율주행에서 빠질 수 없는 **레이더**를 보충 센서로 추가했다.
 
 ## 더 공부할 것 (꼬리 물기)
+- 실제로 분할 모델 돌리기 (Isaac ROS + PeopleSemSegNet): [Isaac-ROS-Segmentation](../../05_Tools-and-Platforms/NVIDIA-Stack/Isaac-ROS-Segmentation/README.md)
 - [[Humanoid-Sensors]]: 휴머노이드의 센서 구성 → [[Isaac-Sensor-Setup]]: Isaac Sim/Lab 센서 설정
 - [[Camera-Model]]: 핀홀 모델, Intrinsics/Extrinsics, 왜곡 보정
 - [[Point-Cloud]]: 포인트 클라우드 처리(다운샘플링, 지면 제거, 클러스터링)
