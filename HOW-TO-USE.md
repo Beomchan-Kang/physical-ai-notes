@@ -95,6 +95,7 @@ deactivate                                 # 가상환경 끄기
 | `04_Simulation-and-Data/SIL-HIL/code/*.py` (ROS 2 노드) | 가짜 로봇·정사각형 주행·지연 측정 | `source /opt/ros/jazzy/setup.bash` 후 `python3 <파일>` |
 | `05_Tools-and-Platforms/Docker/examples/ros-sil/compose.yaml` | SIL 노드 2개를 Docker 컨테이너로 | `docker compose up --abort-on-container-exit` |
 | `05_Tools-and-Platforms/NVIDIA-Stack/Isaac-ROS-Segmentation/code/*.py` | 분할 마스크 세기(SLOW/GO), GPU 없이 연습용 가짜 마스크 | `python3 <파일>` (ROS 2 Jazzy / Isaac ROS 컨테이너) |
+| `08_Projects-and-Labs/2026-12-01_Person-Aware-Speed-Control/code/*.py` | 사람 비율 → GO/SLOW/STOP → `/cmd_vel` 자동 감속·정지, GPU 없이 연습용 가짜 세계 | `python3 <파일>` (Isaac ROS 컨테이너 / ROS 2 Jazzy). 그림: `.venv/bin/python .../make_figures.py` |
 | `02_Robotics-Core/Kinematics/scripts/kinematics_demos.py` | 좌표계·FK·IK·자코비안·차동 구동 그림 생성 | `.venv/bin/python <경로>` |
 
 > 앞으로 추가하는 코드에는 **Ubuntu 24.04 터미널 실행 방법을 기본으로** 같이 적는다. Windows 방법은 필요할 때만 보충한다.

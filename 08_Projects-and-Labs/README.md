@@ -5,3 +5,4 @@
 | 날짜 | 실습 | 내용 |
 |---|---|---|
 | 2026-11-30 | [OmniGraph로 Nova Carter 구동하기](2026-11-30_Nova-Carter-OmniGraph-ROS2.md) | ROS 2 통신 개념, 터미널 명령, Action Graph 노드 11개·선 13개, teleop 운전, 문제 해결 |
+| 2026-12-01 | [사람을 보면 느려지고 멈추는 로봇](2026-12-01_Person-Aware-Speed-Control/README.md) | 교재 6-5 '해 볼 것': 사람 비율 → `/speed_hint`(GO/SLOW/STOP) → `/cmd_vel` 자동 감속·정지. 터미널 초보 가이드, 줄별 코드 설명, 히스테리시스·정지 거리 등 개념, GPU 없이 연습(가짜 세계), 실제 오류와 해결 |
