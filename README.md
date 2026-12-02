@@ -89,6 +89,7 @@ Physical-AI/
 │   ├── 2026-11-30_Nova-Carter-OmniGraph-ROS2.md  # ✅ OmniGraph + ROS 2로 Nova Carter 운전
 │   ├── 2026-12-01_Person-Aware-Speed-Control/    # ✅ 사람 보면 감속·정지 (분할 → /speed_hint → /cmd_vel)
 │   ├── 2026-12-02_Day07-HIL-and-SDG.md           # ✅ 7일차: PC 두 대 HIL · SDG(Replicator) · YOLO 미세조정
+│   ├── 2026-12-02_Day07-Terms.md                 # ✅ 7일차 용어 사전 (Jetson, SSH, Replicator, KITTI, SDG, mAP …)
 │   └── 2026-12-02_Day07-SDG-5000/                # 🌿 공식 5000장 SDG(Isaac Sim 5.1 포팅) + YOLO 비교
 │
 ├── tools/setup_linux.sh             # Ubuntu 24.04 파이썬 환경 준비
