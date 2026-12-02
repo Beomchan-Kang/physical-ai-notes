@@ -105,6 +105,8 @@ python3 square_driver.py --ros-args -r /odom:=/chassis/odom -p use_sim_time:=tru
 - 해 볼 것: Isaac Sim에서 바닥 재질의 마찰을 낮추거나(미끄러운 바닥) 경사로를 놓고 다시 시험 → **극단 상황 시험**
 
 ## 4. HIL 실습: PC 두 대 (7일차 방식)
+> 📒 7일차 수업 전체 정리(Isaac ROS UNet + 진단 노드 + CPU 제한 실험): [08_Projects-and-Labs/2026-12-02_Day07-HIL-and-SDG.md](../../08_Projects-and-Labs/2026-12-02_Day07-HIL-and-SDG.md)
+
 ```
  PC A (Isaac Sim) ── 유선 LAN, ROS 2 토픽 ──▶ PC B (로봇 컴퓨터 역할 / 실제로는 Jetson)
    카메라 영상 발행                               Isaac ROS 영상 분할 실행

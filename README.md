@@ -86,7 +86,8 @@ Physical-AI/
 ├── 06_Applications/                  # 휴머노이드, 매니퓰레이터, AMR, 자율주행   🌱
 ├── 07_Trends-and-Industry/           # 기업, 논문 로그, 학회, 트렌드 리포트      🌱
 ├── 08_Projects-and-Labs/             # 실습 기록                               🌿
-│   └── 2026-11-30_Nova-Carter-OmniGraph-ROS2.md  # ✅ OmniGraph + ROS 2로 Nova Carter 운전
+│   ├── 2026-11-30_Nova-Carter-OmniGraph-ROS2.md  # ✅ OmniGraph + ROS 2로 Nova Carter 운전
+│   └── 2026-12-02_Day07-HIL-and-SDG.md           # ✅ 7일차: PC 두 대 HIL · SDG(Replicator) · YOLO 미세조정
 │
 ├── tools/setup_linux.sh             # Ubuntu 24.04 파이썬 환경 준비
 ├── requirements.txt
