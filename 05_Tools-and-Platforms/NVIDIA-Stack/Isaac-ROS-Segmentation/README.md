@@ -17,6 +17,7 @@
 | 5 | [05_Lab-Isaac-Sim-SIL.md](05_Lab-Isaac-Sim-SIL.md) | [실습 6-4] Isaac Sim Nova Carter 카메라로 분할, 사람 옮기며 동적 시험 = **SIL** |
 | 6 | [06_Mask-Counter-and-sim-time.md](06_Mask-Counter-and-sim-time.md) | [실습 6-5] **mask_counter.py**(사람 비율·Hz·지연·SLOW/GO), **sim time과 지연**, shuffleseg 비교 |
 | 7 | [07_FAQ-and-Quiz.md](07_FAQ-and-Quiz.md) | 자주 묻는 질문 9개, 막힐 때 확인 표, 퀴즈 10문제(정답 포함) |
+| 8 | [08_Model-Comparison-vanilla-vs-shuffleseg.md](08_Model-Comparison-vanilla-vs-shuffleseg.md) | [6-5 해 볼 것 2] **vanilla U-Net vs ShuffleSeg**: 그룹 합성곱·depthwise·채널 셔플 이론, `use_planar_input`(NCHW/NHWC), 알려진 숫자, 터미널별 비교 방법(rosbag·Isaac Sim·trtexec), 정지 거리에 주는 영향 |
 
 ## 코드 ([code/](code/))
 | 파일 | 역할 | 실행 |
@@ -24,9 +25,11 @@
 | `mask_counter.py` | 분할 마스크 → 사람 비율·Hz·지연, `/speed_hint`(SLOW/GO) 발행 | Isaac ROS 컨테이너에서 `python3 mask_counter.py --ros-args -p use_sim_time:=true` |
 | `fake_mask_publisher.py` | **GPU 없이 연습**용 가짜 마스크 발행 | `python3 fake_mask_publisher.py` (ROS 2 Jazzy) |
 | `make_figures.py` | 이 폴더의 그림 2장 생성 | `.venv/bin/python <경로>` |
+| `make_model_figures.py` | 모델 비교 노트(08)의 그림 3장 생성 | `.venv/bin/python <경로>` |
 > ✅ `mask_counter.py` + `fake_mask_publisher.py`는 `ros:jazzy-ros-core` Docker 컨테이너에서 실제로 실행해 확인했다 (결과: [06](06_Mask-Counter-and-sim-time.md) 3절).
 
 ## 연결된 노트
+- **이어지는 실습**: [사람을 보면 느려지고 멈추는 로봇 (6-5 해 볼 것 확장)](../../../08_Projects-and-Labs/2026-12-01_Person-Aware-Speed-Control/README.md) — `/speed_hint` 를 `/cmd_vel` 로 이어 자동 감속·정지
 - SIL·HIL 개념: [../../../04_Simulation-and-Data/SIL-HIL/](../../../04_Simulation-and-Data/SIL-HIL/)
 - Docker: [../../Docker/](../../Docker/) · ROS 2 기초: [../../ROS2/01_ROS2-Basics.md](../../ROS2/01_ROS2-Basics.md)
 - 센서와 분할 출력 이미지: [../../../02_Robotics-Core/Perception/Vision-Sensors.md](../../../02_Robotics-Core/Perception/Vision-Sensors.md)

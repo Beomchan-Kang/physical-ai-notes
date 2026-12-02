@@ -140,7 +140,9 @@ ros2 launch isaac_ros_examples isaac_ros_examples.launch.py launch_fragments:=un
 ```
    - 강사 PC (같은 rosbag): 사람 비율 **vanilla 22.3% · shuffleseg 21.0%**, 둘 다 rosbag 재생 속도(약 7 Hz)를 그대로 따라간다.
    - 비교할 것: 마스크 **경계**(팔·다리·머리카락), 작은 사람, 처리 Hz, GPU 사용률(`nvidia-smi`)
+   - 이론(그룹 합성곱·채널 셔플)과 터미널별 비교 방법 → [08_Model-Comparison-vanilla-vs-shuffleseg.md](08_Model-Comparison-vanilla-vs-shuffleseg.md)
 3. **SLOW를 실제 속도에 연결**: `/speed_hint`를 구독해서 `/cmd_vel`의 `linear.x`를 줄이는 노드를 만들어 [[02_SIL]]의 `square_driver.py`와 합쳐 보기 (사람이 보이면 감속하는 SIL)
+   - ✅ 해 봄: GO/SLOW/**STOP** + 히스테리시스 + `speed_controller.py`(가감속 제한·워치독) → [사람을 보면 느려지고 멈추는 로봇](../../../08_Projects-and-Labs/2026-12-01_Person-Aware-Speed-Control/README.md)
 
 ## 6. 강사 메모 (문제 해결)
 - 컨테이너를 강제로 끈 뒤 **`component_container_mt`가 남아 있으면** 다음 launch의 노드 이름이 겹친다 (`ros2 node list`에 같은 이름이 둘씩).

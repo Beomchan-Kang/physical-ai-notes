@@ -1,7 +1,7 @@
 ---
 title: Physical AI 용어집 (Glossary)
 status: growing
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # Physical AI 용어집
@@ -74,6 +74,7 @@ updated: 2026-11-28
 | Damping Ratio (ζ) | 감쇠비 | 2차 시스템의 출렁임 정도. ζ=1이면 오버슈트 없이 가장 빠르다(임계 감쇠). | [[02_PID]] | 🌿 |
 | Decimation | 데시메이션 | 상위 제어기(정책)가 몇 물리 스텝마다 한 번 명령을 내는지 나타내는 값. | [[90_Isaac-Control]] | 🌿 |
 | Feedback Control | 피드백 제어 | 측정값과 목표값의 오차를 이용해 제어 입력을 계산하는 방식. | [[01_Control-Basics]] | 🌿 |
+| Hysteresis | 히스테리시스 | 켜지는 문턱과 꺼지는 문턱을 다르게 두어 경계 근처에서 상태가 깜빡이지 않게 하는 방법. | [[04_Must-Know-Concepts]] | 🌿 |
 | Impedance Control | 임피던스 제어 | 로봇이 가상의 스프링·댐퍼처럼 행동하도록 힘과 위치의 관계를 제어하는 방식. | [[Impedance-Admittance-Control]] | 🌱 |
 | LQR | 선형 2차 레귤레이터 | 선형 시스템에서 2차 비용을 최소화하는 최적 피드백 제어기. | [[04_LQR]] | 🌿 |
 | MPC | 모델 예측 제어 | 모델로 미래를 예측하며 매 순간 최적 제어 입력을 다시 계산하는 방식. | [[05_MPC]] | 🌿 |
@@ -82,12 +83,14 @@ updated: 2026-11-28
 | Overshoot | 오버슈트 | 응답이 목표값을 넘어서는 정도. | [[01_Control-Basics]] | 🌿 |
 | PD / PID Control | PD / PID 제어 | 비례(P)·적분(I)·미분(D) 항으로 오차를 줄이는 가장 기본적인 제어기. | [[02_PID]] | 🌿 |
 | Pole | 극점 | 시스템 행렬 A의 고유값. 실수부가 모두 음수면 선형 시스템은 안정하다. | [[03_Stability]] | 🌿 |
+| Rate Limiter (Ramp) | 변화율 제한 (램프) | 명령값이 한 번에 바뀌지 않도록 초당 변화량(예: 가속도)을 제한하는 것. | [[04_Must-Know-Concepts]] | 🌿 |
 | Receding Horizon | 이동 구간 | 미래 N스텝을 최적화하고 첫 입력만 실행한 뒤 다시 계산하는 MPC 방식. | [[05_MPC]] | 🌿 |
 | Riccati Equation | 리카티 방정식 | LQR의 최적 게인을 구할 때 푸는 행렬 방정식. | [[04_LQR]] | 🌿 |
 | Stability (Lyapunov) | 안정성 (리아푸노프) | 교란 후 평형으로 돌아오는 성질. 에너지 같은 함수가 줄어드는지로 판단한다. | [[03_Stability]] | 🌿 |
 | State Space | 상태공간 | 시스템을 상태 벡터와 ẋ = Ax + Bu 꼴의 식으로 표현하는 방법. | [[01_Control-Basics]] | 🌿 |
 | Steady-state Error | 정상상태 오차 | 충분히 시간이 지나도 남는 목표와 출력의 차이. I 항으로 없앤다. | [[02_PID]] | 🌿 |
 | Stiffness / Damping | 강성 / 감쇠 | PD 제어의 P 게인(스프링)과 D 게인(댐퍼)에 해당하는 값. | [[02_PID]] | 🌿 |
+| Watchdog / Fail-safe | 워치독 / 페일세이프 | 일정 시간 소식이 없거나 고장 나면 안전한 상태(예: 정지)로 가게 하는 감시 장치·설계. | [[04_Must-Know-Concepts]] | 🌿 |
 | Whole-Body Control (WBC) | 전신 제어 | 휴머노이드처럼 자유도가 많은 로봇의 여러 작업·제약을 동시에 만족시키는 제어. | [[Whole-Body-Control]] | 🌱 |
 
 ## 4. 인지·상태 추정 (Perception & Estimation)
@@ -98,8 +101,10 @@ updated: 2026-11-28
 | BEV (Bird's-Eye View) | 조감도 | 센서 데이터를 위에서 내려다본 2D 평면 좌표로 표현한 것. 자율주행 인식·퓨전에서 널리 쓴다. | [[Vision-Sensors]] | 🌿 |
 | Bounding Box | 바운딩 박스 | 검출한 물체를 감싸는 사각형(2D) 또는 직육면체(3D). | [[Vision-Sensors]] | 🌿 |
 | Camera Intrinsics / Extrinsics | 카메라 내부 / 외부 파라미터 | 렌즈·센서 특성(초점거리 등)과 카메라의 위치·자세. | [[Camera-Model]] | 🌱 |
+| Channel Shuffle | 채널 셔플 | 그룹 합성곱 뒤 채널 순서를 섞어 그룹끼리 정보가 오가게 하는 ShuffleNet의 연산. | [[08_Model-Comparison-vanilla-vs-shuffleseg]] | 🌿 |
 | 6D Pose Estimation | 6D 자세 추정 | 물체의 3D 위치와 3D 회전을 영상으로부터 추정하는 작업. | [[6D-Pose-Estimation]] | 🌱 |
 | Depth Image | 깊이 영상 | 각 픽셀에 카메라로부터의 거리 값을 담은 영상. | [[Vision-Sensors]] | 🌿 |
+| Depthwise Separable Convolution | 깊이별 분리 합성곱 | 채널별 공간 합성곱과 1×1 채널 합성곱으로 나눠 계산량을 크게 줄인 합성곱. | [[08_Model-Comparison-vanilla-vs-shuffleseg]] | 🌿 |
 | Disparity | 시차 | 스테레오 좌·우 영상에서 같은 점의 픽셀 위치 차이. 거리에 반비례한다(Z = fB/d). | [[Vision-Sensors]] | 🌿 |
 | Event Camera | 이벤트 카메라 | 밝기가 변한 픽셀만 µs 단위로 비동기 출력하는 뉴로모픽 센서. | [[Vision-Sensors]] | 🌿 |
 | Force/Torque Sensor (F/T) | 힘/토크 센서 | 3축 힘과 3축 토크를 재는 6축 센서. 로봇 손목·발목에 단다. | [[Humanoid-Sensors]] | 🌿 |
@@ -112,11 +117,13 @@ updated: 2026-11-28
 | LiDAR | 라이다 | 레이저를 쏘아 거리를 측정하고 3D 점군을 만드는 센서. | [[Vision-Sensors]] | 🌿 |
 | Mask (Segmentation) | 분할 마스크 | 픽셀 값이 클래스 번호인 이미지(예: 0 배경, 1 사람). | [[01_Segmentation-Basics]] | 🌿 |
 | PeopleSemSegNet | 피플셈세그넷 | NVIDIA의 사전 학습 사람 의미 분할 모델(입력 960×544, 0 배경/1 사람). | [[01_Segmentation-Basics]] | 🌿 |
+| Pinhole Camera Model | 핀홀 카메라 모델 | 화면 크기 = 초점거리 × 실제 크기 / 거리로 투영을 근사하는 가장 단순한 카메라 모델. | [[04_Must-Know-Concepts]] | 🌿 |
 | Point Cloud | 점군 | 3D 공간상의 점들의 집합으로 표현한 형상 데이터. | [[Point-Cloud]] | 🌱 |
 | Proprioception | 고유 감각 | 관절 각도·속도·토크 등 로봇이 자기 몸 상태를 아는 감각. | [[Proprioception]] | 🌱 |
 | RGB-D Camera | RGB-D 카메라 | 컬러 영상과 픽셀별 깊이를 함께 주는 카메라. | [[Vision-Sensors]] | 🌿 |
 | Semantic Segmentation | 의미론적 분할 | 영상의 각 픽셀에 물체 클래스를 할당하는 작업. | [[01_Segmentation-Basics]] | 🌿 |
 | Sensor Fusion | 센서 퓨전 | 여러 센서 데이터를 합쳐 각 센서의 약점을 보완하는 기술. | [[Vision-Sensors]] | 🌿 |
+| ShuffleSeg | 셔플세그 | ShuffleNet을 인코더로 쓰는 가벼운 실시간 의미 분할 구조(PeopleSemSegNet의 경량 변형). | [[08_Model-Comparison-vanilla-vs-shuffleseg]] | 🌿 |
 | SLAM | 동시적 위치 추정 및 지도 작성 | 지도를 만들면서 동시에 그 지도 안에서 자기 위치를 추정하는 기술. | [[SLAM]] | 🌱 |
 | Stereo Camera | 스테레오 카메라 | 나란히 놓인 카메라 두 대의 시차로 거리를 계산하는 카메라. | [[Vision-Sensors]] | 🌿 |
 | Structured Light | 구조광 | 알려진 적외선 패턴을 투사하고 그 왜곡으로 깊이를 계산하는 방식. | [[Vision-Sensors]] | 🌿 |

@@ -76,7 +76,7 @@ Physical-AI/
 │   │   └── 90_Using-Robot-Repos.md   #   URDF/MJCF → Isaac Sim/Lab (MicroDuck 예제)
 │   ├── NVIDIA-Stack/                 #   Omniverse, Isaac Sim/Lab/ROS, Newton, GR00T, Cosmos
 │   │   ├── Isaac-Sensor-Setup.md     #   ✅ Isaac Lab 3.0 설치·센서 설정 (Ubuntu 24.04)
-│   │   ├── Isaac-ROS-Segmentation/   #   ✅ Isaac ROS 영상 분할: 개념·NITROS·TensorRT·실습 6-2~6-5
+│   │   ├── Isaac-ROS-Segmentation/   #   ✅ Isaac ROS 영상 분할: 개념·NITROS·TensorRT·실습 6-2~6-5·모델 비교(vanilla vs shuffleseg)
 │   │   └── examples/                 #   run_isaaclab.sh + 센서(humanoid/amr), 제어(PD/LQR), 기구학(FK/IK)
 │   ├── Docker/                       #   ✅ Docker 개념·설치·이미지·GUI·Compose, 로봇용(ROS 2/GPU/Isaac)
 │   ├── ROS2/
@@ -87,6 +87,7 @@ Physical-AI/
 ├── 07_Trends-and-Industry/           # 기업, 논문 로그, 학회, 트렌드 리포트      🌱
 ├── 08_Projects-and-Labs/             # 실습 기록                               🌿
 │   ├── 2026-11-30_Nova-Carter-OmniGraph-ROS2.md  # ✅ OmniGraph + ROS 2로 Nova Carter 운전
+│   ├── 2026-12-01_Person-Aware-Speed-Control/    # ✅ 사람 보면 감속·정지 (분할 → /speed_hint → /cmd_vel)
 │   └── 2026-12-02_Day07-HIL-and-SDG.md           # ✅ 7일차: PC 두 대 HIL · SDG(Replicator) · YOLO 미세조정
 │
 ├── tools/setup_linux.sh             # Ubuntu 24.04 파이썬 환경 준비
