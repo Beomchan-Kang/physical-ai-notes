@@ -90,7 +90,9 @@ Physical-AI/
 │   ├── 2026-12-01_Person-Aware-Speed-Control/    # ✅ 사람 보면 감속·정지 (분할 → /speed_hint → /cmd_vel)
 │   ├── 2026-12-02_Day07-HIL-and-SDG.md           # ✅ 7일차: PC 두 대 HIL · SDG(Replicator) · YOLO 미세조정
 │   ├── 2026-12-02_Day07-Terms.md                 # ✅ 7일차 용어 사전 (Jetson, SSH, Replicator, KITTI, SDG, mAP …)
-│   └── 2026-12-02_Day07-SDG-5000/                # 🌿 공식 5000장 SDG(Isaac Sim 5.1 포팅) + YOLO 비교
+│   ├── 2026-12-02_Day07-SDG-5000/                # 🌿 공식 5000장 SDG(Isaac Sim 5.1 포팅) + YOLO 비교
+│   ├── 2026-12-03_Day08-Kit-App-Streaming.md     # ✅ 8일차: USD Viewer 앱 · 브라우저 스트리밍 · 웹↔Kit 메시지 · 컨테이너
+│   └── 2026-12-03_Day08-Terms.md                 # ✅ 8일차 용어 사전 (WebRTC, npm, React, 메시지 버스, Kubernetes …)
 │
 ├── tools/setup_linux.sh             # Ubuntu 24.04 파이썬 환경 준비
 ├── requirements.txt

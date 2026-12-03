@@ -813,6 +813,8 @@ python ~/nvidia_dli/day07/labs/kitti_to_yolo.py sdg/v2_warehouse sdg/v2_no_distr
 ```
 
 ## 17. 다음 시간 (8일차) 미리 보기 — Kit App Streaming
+> 📒 8일차 수업 정리: [2026-12-03_Day08-Kit-App-Streaming.md](2026-12-03_Day08-Kit-App-Streaming.md)
+
 > 7-6 원문 요지: Omniverse Kit 앱을 브라우저로 스트리밍하는 디지털 트윈 앱 만들기 · 배포, 그리고 DLI 2 통합 리뷰.
 
 - **Omniverse Kit**: Isaac Sim도 이 Kit 위에 만들어진 **앱 개발 틀**이다. 필요한 기능(확장, extension)만 골라 **나만의 앱**을 만들 수 있다.

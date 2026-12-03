@@ -222,6 +222,7 @@ updated: 2026-12-01
 
 | 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
 |---|---|---|---|---|
+| Container Entrypoint | 엔트리포인트 | 컨테이너가 켜지자마자 자동으로 실행하는 명령. | [[2026-12-03_Day08-Terms]] | 🌿 |
 | Cosmos | 코스모스 | NVIDIA의 월드 파운데이션 모델 플랫폼. | [[NVIDIA-Cosmos]] | 🌱 |
 | DDS | DDS | ROS 2가 내부에서 쓰는 통신 표준. 같은 네트워크의 노드를 자동으로 찾아 연결한다. | [[01_ROS2-Basics]] | 🌿 |
 | Diagnostics (/diagnostics) | 진단 토픽 | 기기·노드 상태를 DiagnosticArray(OK/WARN/ERROR/STALE)로 알리는 ROS 2 표준 토픽. | [[2026-12-02_Day07-Terms]] | 🌿 |
@@ -234,31 +235,43 @@ updated: 2026-12-01
 | Edge Computing | 에지 컴퓨팅 | 클라우드로 보내지 않고 로봇 안의 컴퓨터에서 바로 처리하는 방식. | [[03_HIL]] | 🌿 |
 | GR00T | 그루트 | NVIDIA의 휴머노이드용 로봇 파운데이션 모델·개발 플랫폼. | [[NVIDIA-GR00T]] | 🌱 |
 | Headless | 헤드리스 | 화면(창) 없이 프로그램을 실행하는 것(--headless). | [[2026-12-02_Day07-Terms]] | 🌿 |
+| Helm Chart | 헬름 차트 | Kubernetes에 프로그램을 한 번에 설치하는 설치 꾸러미. | [[2026-12-03_Day08-Terms]] | 🌿 |
 | Isaac Lab | 아이작 랩 | Isaac Sim 위에서 돌아가는 로봇 학습(RL/IL) 프레임워크. | [[Isaac-Lab]] | 🌱 |
 | Isaac ROS | 아이작 ROS | GPU 가속 ROS 2 패키지 모음. | [[02_Isaac-ROS-and-Acceleration]] | 🌿 |
 | Isaac Sim | 아이작 심 | Omniverse 기반 NVIDIA 로봇 시뮬레이터. | [[Isaac-Sim]] | 🌱 |
 | JetPack | 젯팩 | Jetson용 운영체제·드라이버·CUDA·TensorRT 묶음 설치판. | [[2026-12-02_Day07-Terms]] | 🌿 |
 | Jetson | 젯슨 | 로봇·엣지 기기에 탑재하는 NVIDIA 임베디드 컴퓨팅 보드. | [[03_HIL]] | 🌿 |
+| JSON | 제이슨 | {"이름": 값} 모양으로 데이터를 적는 글자 형식. 웹·앱 메시지에 널리 씀. | [[2026-12-03_Day08-Terms]] | 🌿 |
+| Kit App Streaming | 킷 앱 스트리밍 | Kit 앱을 GPU 서버에서 돌리고 화면을 WebRTC 영상으로 브라우저에 보내는 NVIDIA 방식. | [[2026-12-03_Day08-Terms]] | 🌿 |
+| Kit Extension | 킷 확장 | Kit 앱에 기능 하나를 더하는 부품(플러그인). .kit 파일에서 켜고 끔. | [[2026-12-03_Day08-Terms]] | 🌿 |
+| Kit SDK (.kit file) | 킷 SDK (.kit 파일) | Omniverse 앱을 만드는 틀 / 앱이 켤 확장과 설정을 적은 설계서. | [[2026-12-03_Day08-Terms]] | 🌿 |
+| Kubernetes (K8s) | 쿠버네티스 | 컨테이너를 여러 서버에 자동으로 배치·실행·복구·정리하는 관리 시스템. | [[2026-12-03_Day08-Terms]] | 🌿 |
 | Mesh (STL/OBJ/DAE) | 메시 | 로봇 모델이 참조하는 3D 형상 파일, 시각용(visual)과 충돌용(collision)으로 나뉜다. | [[Robot-Description-Formats]] | 🌱 |
+| Message Bus (Kit) | 메시지 버스 | Kit 안 확장들이 이벤트를 방송(dispatch)하고 구독(subscribe)하는 공용 통로. | [[2026-12-03_Day08-Terms]] | 🌿 |
 | MJCF | MJCF | MuJoCo의 XML 기반 모델 기술 형식. | [[Robot-Description-Formats]] | 🌱 |
 | mjlab | mjlab | MuJoCo Warp 기반 GPU 로봇 학습 프레임워크(Isaac Lab 스타일 API). | [[90_Using-Robot-Repos]] | 🌱 |
 | MuJoCo | 무조코 | 접촉 동역학에 강한 물리 시뮬레이터, 연구에서 널리 쓴다. | [[MuJoCo]] | 🌱 |
 | Newton | 뉴턴 | NVIDIA·Google DeepMind·Disney Research가 함께 개발한, Warp 기반 오픈소스 GPU 물리 엔진. | [[Newton]] | 🌱 |
 | NITROS | 나이트로스 | Isaac ROS 노드끼리 데이터를 GPU 메모리에 둔 채 넘기는 전송 방식(type adaptation/negotiation). | [[02_Isaac-ROS-and-Acceleration]] | 🌿 |
 | Node / Topic / Message | 노드 / 토픽 / 메시지 | ROS 2의 프로그램 단위 / 이름 붙은 통신 통로 / 오가는 데이터 형식. | [[01_ROS2-Basics]] | 🌿 |
+| Node.js / npm | 노드 / npm | 브라우저 밖에서 JavaScript를 실행하는 프로그램 / 그 패키지 관리자. | [[2026-12-03_Day08-Terms]] | 🌿 |
 | NVIDIA Container Toolkit | 엔비디아 컨테이너 툴킷 | 컨테이너에서 호스트 GPU를 쓰게 해 주는 도구(`--gpus all`). | [[02_Install-Docker]] | 🌿 |
 | NVML / pynvml | NVML | NVIDIA 드라이버의 GPU 상태(사용률·온도·전력) 조회 라이브러리 / 그 파이썬 바인딩. | [[2026-12-02_Day07-Terms]] | 🌿 |
+| OKAS | OKAS | Omniverse Kit App Streaming. Kubernetes에서 사용자마다 Kit 앱 컨테이너를 띄우고 정리하는 서비스. | [[2026-12-03_Day08-Terms]] | 🌿 |
 | OmniGraph (Action Graph) | 옴니그래프 | Isaac Sim에서 블록을 선으로 이어 ROS 2·로봇을 연결하는 시각적 프로그래밍. | [[90_Isaac-SIL-HIL]] | 🌿 |
 | Omniverse | 옴니버스 | USD 기반 NVIDIA 3D 시뮬레이션·협업 플랫폼. | [[Omniverse]] | 🌱 |
 | ONNX | 오닉스 | 학습한 신경망을 프레임워크와 무관하게 배포하기 위한 모델 파일 형식. | [[02_Isaac-ROS-and-Acceleration]] | 🌿 |
 | PhysX | 피직스 | NVIDIA의 물리 엔진, Isaac Sim의 기본 물리 백엔드. | [[PhysX]] | 🌱 |
+| Port | 포트 | 한 컴퓨터 안에서 어느 프로그램에 가는 통신인지 나누는 번호(예: 49100, 5173). | [[2026-12-03_Day08-Terms]] | 🌿 |
 | RayCaster | 레이캐스터 | 광선을 쏴서 맞는 지점을 계산하는 Isaac Lab 센서. LiDAR·높이 스캐너를 흉내 낸다. | [[Isaac-Sensor-Setup]] | 🌿 |
+| React | 리액트 | 화면을 컴포넌트로 나눠 만드는 JavaScript 라이브러리. state가 바뀌면 화면이 자동 갱신. | [[2026-12-03_Day08-Terms]] | 🌿 |
 | Remapping | 리매핑 | 코드를 고치지 않고 실행할 때 토픽 이름을 바꿔 연결하는 것(`-r /a:=/b`). | [[04_Code-Explained]] | 🌿 |
 | Replicator | 레플리케이터 | Isaac Sim에서 장면·랜덤화·렌더링·레이블 저장을 파이썬으로 자동화하는 합성 데이터 도구(omni.replicator.core). | [[2026-12-02_Day07-Terms]] | 🌿 |
 | RMW | RMW | ROS 2와 DDS 구현(Fast DDS 등)을 잇는 미들웨어 어댑터(RMW_IMPLEMENTATION). | [[2026-12-02_Day07-Terms]] | 🌿 |
 | ROS 2 | 로스 2 | 로봇 소프트웨어용 미들웨어 및 도구 모음(노드, 토픽, 서비스). | [[01_ROS2-Basics]] | 🌿 |
 | ROS_DOMAIN_ID | 도메인 ID | 같은 번호의 ROS 2 노드끼리만 통신하게 하는 채널 번호. | [[01_ROS2-Basics]] | 🌿 |
 | rosbag (ros2 bag) | 로스백 | ROS 2 토픽을 시간과 함께 녹화·재생하는 도구와 파일. | [[04_Lab-rosbag]] | 🌿 |
+| Shader Compile / Cache | 셰이더 컴파일 / 캐시 | GPU 그리기 프로그램을 내 GPU용으로 번역하는 것 / 번역 결과를 저장해 다음 실행을 빠르게 함. | [[2026-12-03_Day08-Terms]] | 🌿 |
 | SimReady Asset | 심레디 에셋 | 재질·물리 속성·의미 레이블이 붙어 시뮬레이션에 바로 쓸 수 있는 USD 모델. | [[2026-12-02_Day07-Terms]] | 🌿 |
 | SSH | 에스에스에이치 | 네트워크 너머 컴퓨터에 암호화된 원격 터미널로 접속하는 방법(ssh 사용자@IP). | [[2026-12-02_Day07-Terms]] | 🌿 |
 | Static IP / Subnet | 고정 IP / 서브넷 | 직접 정해 두는 기기 주소 / 넷마스크로 정한 같은 네트워크 범위. | [[2026-12-02_Day07-Terms]] | 🌿 |
@@ -273,8 +286,10 @@ updated: 2026-12-01
 | USD | 유니버설 씬 디스크립션 | Pixar가 만든 3D 장면 기술 형식, Omniverse의 기본 포맷. | [[USD]] | 🌱 |
 | use_sim_time | 시뮬레이션 시간 사용 | ROS 2 노드가 실제 시계 대신 시뮬레이터의 `/clock`을 따르게 하는 설정. | [[01_ROS2-Basics]] | 🌿 |
 | uv | uv | 빠른 파이썬 패키지·가상환경 관리 도구. Isaac Lab 3.0의 기본 실행 방식(`uv run`). | [[Isaac-Sensor-Setup]] | 🌿 |
+| Vite | 비트 | 웹 프로젝트를 빠르게 실행·빌드하는 도구. npm run dev로 개발 서버를 켬. | [[2026-12-03_Day08-Terms]] | 🌿 |
 | Volume (Bind mount) | 볼륨 (바인드 마운트) | 호스트 폴더나 Docker 관리 저장 공간을 컨테이너에 연결해 데이터를 보존·공유하는 것(`-v`). | [[05_Docker-Advanced]] | 🌿 |
 | Warp | 워프 | Python으로 GPU 시뮬레이션 커널을 작성하는 NVIDIA 프레임워크. | [[NVIDIA-Warp]] | 🌱 |
+| WebRTC | 웹알티씨 | 브라우저와 서버가 영상·소리·데이터를 실시간으로 주고받는 표준. 신호(signaling) 후 미디어 연결. | [[2026-12-03_Day08-Terms]] | 🌿 |
 | xacro | 재커로 | 매크로로 URDF를 생성하는 ROS용 XML 형식, 사용 전에 URDF로 변환해야 한다. | [[90_Using-Robot-Repos]] | 🌿 |
 
 ## 10. 개발 도구: Git & GitHub

@@ -9,3 +9,5 @@
 | 2026-12-02 | [7일차: HIL · 합성 데이터(SDG) · YOLO 미세조정](2026-12-02_Day07-HIL-and-SDG.md) | PC 두 대 HIL(진단 노드, CPU 제한 실험), Replicator 팔레트잭 데이터 생성, KITTI→YOLO, mAP·LOCO 검증, 공식 과정과 다른 점 (7-1~7-6) |
 | 2026-12-02 | [공식처럼 5000장으로 학습하기](2026-12-02_Day07-SDG-5000/README.md) | 공식 SDG 스크립트를 Isaac Sim 5.1용으로 옮김(병원·사무실 방해물, 바닥·벽 재질 랜덤화), 2000+2000+1000장 생성 → YOLO11n 학습 → 600장 모델과 교차 비교 · LOCO 오탐 확인 |
 | 2026-12-02 | [7일차 용어 사전](2026-12-02_Day07-Terms.md) | Jetson·SSH·네트워크·ROS 2 설정·/diagnostics·NITROS·Replicator·SDG·KITTI/YOLO 형식·미세조정·mAP·LOCO 등 약 100개, 헷갈리는 짝 정리 |
+| 2026-12-03 | [8일차: Kit App Streaming](2026-12-03_Day08-Kit-App-Streaming.md) | USD Viewer 앱 만들기·빌드·실행, 브라우저 스트리밍(WebRTC), 웹↔Kit 커스텀 메시지(색 바꾸기·센서 시뮬레이터), 컨테이너 패키징, OKAS(Kubernetes) 구조 (8-1~8-5) |
+| 2026-12-03 | [8일차 용어 사전](2026-12-03_Day08-Terms.md) | Kit·확장·.kit, WebRTC·포트, Node.js·npm·Vite·React, JSON·메시지 버스, 재질(MDL), 컨테이너, Kubernetes·OKAS 등 약 130개 |
