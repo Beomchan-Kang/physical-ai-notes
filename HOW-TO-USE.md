@@ -89,14 +89,16 @@ deactivate                                 # 가상환경 끄기
 | `02_Robotics-Core/Perception/scripts/render_vision_sensors.py` | 센서별 예시 이미지 생성 | `.venv/bin/python <경로>` |
 | `02_Robotics-Core/Perception/scripts/render_amr_sensors.py` | AMR 센서·안전 필드·지도 그림 생성 | `.venv/bin/python <경로>` |
 | `01_Foundations/Control-Theory/scripts/control_demos.py` | PID·안정성·LQR·MPC 그림 생성 | `.venv/bin/python <경로>` |
-| `05_Tools-and-Platforms/NVIDIA-Stack/examples/run_isaaclab.sh` | Isaac Lab 3.0 예제 실행기 (아래 6개) | `./run_isaaclab.sh <예제>.py [--headless]` |
-| ↳ `humanoid_sensors.py` · `amr_sensors.py` · `pd_gain_sweep.py` · `cartpole_lqr.py` · `fk_check.py` · `ik_circle.py` | G1 센서 · AMR 센서+안전 필드 · PD 게인 비교 · 카트-폴 LQR · FK 검증 · IK 원 그리기 | 결과는 `examples/outputs/` |
+| `05_Tools-and-Platforms/NVIDIA-Stack/examples/run_isaaclab.sh` | Isaac Lab 3.0 예제 실행기 (아래 7개) | `./run_isaaclab.sh <예제>.py [--headless]` |
+| ↳ `humanoid_sensors.py` · `amr_sensors.py` · `pd_gain_sweep.py` · `cartpole_lqr.py` · `fk_check.py` · `ik_circle.py` · `robot_anatomy_inspect.py` | G1 센서 · AMR 센서+안전 필드 · PD 게인 비교 · 카트-폴 LQR · FK 검증 · IK 원 그리기 · 로봇 3종 해부(관절·액추에이터·부하) | 결과는 `examples/outputs/` |
 | `04_Simulation-and-Data/SIL-HIL/code/sil_offline_demo.py` | SIL 체험(ROS 없이) + 그림 | `.venv/bin/python <경로>` |
 | `04_Simulation-and-Data/SIL-HIL/code/*.py` (ROS 2 노드) | 가짜 로봇·정사각형 주행·지연 측정 | `source /opt/ros/jazzy/setup.bash` 후 `python3 <파일>` |
 | `05_Tools-and-Platforms/Docker/examples/ros-sil/compose.yaml` | SIL 노드 2개를 Docker 컨테이너로 | `docker compose up --abort-on-container-exit` |
 | `05_Tools-and-Platforms/NVIDIA-Stack/Isaac-ROS-Segmentation/code/*.py` | 분할 마스크 세기(SLOW/GO), GPU 없이 연습용 가짜 마스크 | `python3 <파일>` (ROS 2 Jazzy / Isaac ROS 컨테이너) |
 | `08_Projects-and-Labs/2026-12-01_Person-Aware-Speed-Control/code/*.py` | 사람 비율 → GO/SLOW/STOP → `/cmd_vel` 자동 감속·정지, GPU 없이 연습용 가짜 세계 | `python3 <파일>` (Isaac ROS 컨테이너 / ROS 2 Jazzy). 그림: `.venv/bin/python .../make_figures.py` |
 | `02_Robotics-Core/Kinematics/scripts/kinematics_demos.py` | 좌표계·FK·IK·자코비안·차동 구동 그림 생성 | `.venv/bin/python <경로>` |
+| `02_Robotics-Core/Robot-Anatomy/scripts/robot_anatomy_figures.py` | 로봇 구성 그림 12장 (트리, 모터·감속기, 관절 토크, 전력 예산, BOM) | `.venv/bin/python <경로>` |
+| `02_Robotics-Core/Robot-Anatomy/scripts/usd_anatomy_tree.py` | 로봇 USD의 링크·관절·질량·드라이브 출력 (GPU 불필요) | `.venv/bin/python <경로> --demo` 또는 `<robot.usd>` |
 
 > 앞으로 추가하는 코드에는 **Ubuntu 24.04 터미널 실행 방법을 기본으로** 같이 적는다. Windows 방법은 필요할 때만 보충한다.
 

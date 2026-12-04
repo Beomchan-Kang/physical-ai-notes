@@ -1,7 +1,7 @@
 ---
 title: Physical AI 용어집 (Glossary)
 status: growing
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 # Physical AI 용어집
@@ -43,24 +43,35 @@ updated: 2026-12-01
 
 | 용어 (EN) | 한글 | 한 줄 정의 | 노트 | 상태 |
 |---|---|---|---|---|
-| Actuator | 액추에이터 | 전기·유압 등의 에너지를 움직임(힘·토크)으로 바꾸는 장치(모터 등). | [[Actuator]] | 🌱 |
+| Actuator | 액추에이터 | 전기·유압 등의 에너지를 움직임(힘·토크)으로 바꾸는 장치(모터 등). | [[03_Actuation]] | 🌿 |
 | Articulation | 관절체 | 링크와 조인트로 연결된 다관절 구조(로봇 팔, 휴머노이드 등). | [[Articulation]] | 🌱 |
+| Backdrivability | 역구동성 | 출력축을 밖에서 돌렸을 때 모터까지 쉽게 따라 돌아가는 성질(감속비가 클수록 나쁨). | [[03_Actuation]] | 🌿 |
+| Backlash | 백래시 | 기어 이 사이 틈 때문에 회전 방향을 바꿀 때 생기는 헛도는 각도(단위 arcmin). | [[03_Actuation]] | 🌿 |
+| Battery Management System (BMS) | 배터리 관리 시스템 | 배터리 셀의 전압·온도를 감시하고 과충전·과방전을 막으며 잔량을 계산하는 장치. | [[05_Compute-Power-Comms]] | 🌿 |
+| Bill of Materials (BOM) | 자재 명세서 | 제품 한 대를 만드는 데 들어가는 부품 목록과 수량·단가. | [[07_Design-Walkthrough-and-Business]] | 🌿 |
 | Damped Least Squares (DLS) | 감쇠 최소제곱 | 자코비안 역행렬에 감쇠 λ²I를 더해 특이점 근처에서도 안정적인 수치 IK 방법. | [[04_Inverse-Kinematics]] | 🌿 |
-| Degrees of Freedom (DoF) | 자유도 | 시스템이 독립적으로 움직일 수 있는 방향의 수. | [[DoF]] | 🌱 |
+| Degrees of Freedom (DoF) | 자유도 | 시스템이 독립적으로 움직일 수 있는 방향의 수. | [[02_Mechanism]] | 🌿 |
 | Denavit–Hartenberg (DH) | DH 파라미터 | 4개의 파라미터로 인접 링크 간 좌표 관계를 표현하는 규칙. | [[02_Forward-Kinematics]] | 🌿 |
 | Differential Drive | 차동 구동 | 좌우 바퀴 속도 차로 전진·회전하는 이동 로봇 구동 방식(옆으로 이동 불가). | [[05_Mobile-Robot-Kinematics]] | 🌿 |
-| End-Effector | 엔드 이펙터 | 로봇 팔 끝에 달려 작업을 수행하는 부분(그리퍼, 툴 등). | [[End-Effector]] | 🌱 |
+| End-Effector | 엔드 이펙터 | 로봇 팔 끝에 달려 작업을 수행하는 부분(그리퍼, 툴 등). | [[02_Mechanism]] | 🌿 |
+| EtherCAT | 이더캣 | 이더넷 케이블 한 줄로 여러 모터 드라이버를 1 ms 이하 주기로 동기화하는 산업용 실시간 통신. | [[05_Compute-Power-Comms]] | 🌿 |
+| Field-Oriented Control (FOC) | 벡터 제어 | BLDC/PMSM 모터 전류를 고속으로 제어해 원하는 토크를 정확히 만드는 방법. | [[03_Actuation]] | 🌿 |
+| Floating Base | 떠 있는 베이스 | 몸통이 땅에 고정되지 않아 모터 없이 6 자유도로 움직이는 베이스(휴머노이드·사족보행). | [[02_Mechanism]] | 🌿 |
 | Forward Kinematics (FK) | 정기구학 | 관절 각도로부터 엔드 이펙터의 포즈를 계산하는 것. | [[02_Forward-Kinematics]] | 🌿 |
+| Harmonic Drive (Strain Wave Gear) | 하모닉 감속기 | 탄성 기어를 이용해 작고 가볍게 큰 감속비와 거의 0의 백래시를 내는 감속기. | [[03_Actuation]] | 🌿 |
 | Inverse Dynamics | 역동역학 | 원하는 운동(가속도)을 내기 위해 필요한 관절 토크를 계산하는 것. | [[Robot-Dynamics]] | 🌱 |
 | Inverse Kinematics (IK) | 역기구학 | 원하는 엔드 이펙터 포즈를 만들기 위한 관절 각도를 구하는 것. | [[04_Inverse-Kinematics]] | 🌿 |
 | Jacobian | 자코비안 | 관절 속도와 엔드 이펙터 속도 사이의 선형 관계를 나타내는 행렬. | [[03_Jacobian]] | 🌿 |
-| Joint | 조인트 / 관절 | 링크를 연결하며 상대 운동을 허용하는 요소(revolute, prismatic 등). | [[Joint-Types]] | 🌱 |
+| Joint | 조인트 / 관절 | 링크를 연결하며 상대 운동을 허용하는 요소(revolute, prismatic 등). | [[02_Mechanism]] | 🌿 |
 | Link | 링크 | 조인트 사이를 잇는 로봇의 강체 부품. | [[Articulation]] | 🌱 |
 | Manipulability | 조작성 | 자세별로 손끝을 얼마나 자유롭게 움직일 수 있는지 나타내는 지수 √det(JJᵀ). | [[03_Jacobian]] | 🌿 |
 | Nonholonomic Constraint | 비홀로노믹 제약 | 속도에 걸리는 제약(예: 차동 구동 로봇은 옆으로 미끄러질 수 없음). | [[05_Mobile-Robot-Kinematics]] | 🌿 |
 | Null Space | 영공간 | 손끝은 움직이지 않는 관절 움직임의 집합. 여유 자유도를 부가 목표에 쓸 때 사용. | [[04_Inverse-Kinematics]] | 🌿 |
 | Pseudo-inverse | 의사역행렬 | 정사각이 아니거나 역행렬이 없는 행렬의 일반화된 역행렬 J⁺. | [[04_Inverse-Kinematics]] | 🌿 |
+| Quasi-Direct Drive (QDD) | 준직접구동 | 큰 모터에 낮은 감속비(약 6~10)를 붙여 충격 흡수와 역구동성을 높인 액추에이터. | [[03_Actuation]] | 🌿 |
 | Redundancy | 여유 자유도 | 작업에 필요한 자유도보다 관절이 많은 상태(7축 팔, 휴머노이드). | [[04_Inverse-Kinematics]] | 🌿 |
+| Robot Anatomy | 로봇 구성 | 로봇을 기구·구동·센서·컴퓨팅·전원·소프트웨어 6개 서브시스템으로 나눠 보는 틀. | [[00_Top-Down-Map]] | 🌿 |
+| Safe Torque Off (STO) | 안전 토크 차단 | 드라이버의 안전 입력으로 모터에 토크가 가지 않게 전력 경로를 끊는 기능. | [[05_Compute-Power-Comms]] | 🌿 |
 | Singularity | 특이점 | 자코비안이 특이(역행렬 불가)해져 특정 방향으로 움직일 수 없는 자세. | [[03_Jacobian]] | 🌿 |
 | Workspace | 작업 공간 | 엔드 이펙터가 도달할 수 있는 공간의 범위. | [[02_Forward-Kinematics]] | 🌿 |
 

@@ -30,7 +30,9 @@ Physical-AI/
 │   └── ML-DL-Basics/                 #   신경망, Transformer, 생성 모델
 │
 ├── 02_Robotics-Core/                 # 로봇 기본 지식                          🌿
-│   ├── Robot-Anatomy/                #   링크·조인트, DoF, 액추에이터, 센서
+│   ├── Robot-Anatomy/                #   ✅ 로봇 구성 탑다운: 6개 서브시스템 → 부품 → 사양, 설계 실습·사업 관점 (그림 12장)
+│   │   ├── 00_Top-Down-Map.md … 07_Design-Walkthrough-and-Business.md
+│   │   └── 90_Isaac-Robot-Anatomy.md #   ✅ USD 구조·관절·액추에이터 해부, 부하 시험 (robot_anatomy_inspect.py)
 │   ├── Kinematics/                   #   ✅ 좌표계·회전, FK(DH), 자코비안, IK, 이동 로봇
 │   │   ├── 01_Frames-and-Rotations.md … 05_Mobile-Robot-Kinematics.md  # (그림 6장)
 │   │   └── 90_Isaac-Kinematics.md    #   ✅ FK 검증·자코비안·IK 원 그리기·FrameTransformer
@@ -107,7 +109,7 @@ Physical-AI/
 > 폴더 안의 하위 폴더는 노트가 생길 때 만듭니다. (Git은 빈 폴더를 저장하지 않습니다.)
 
 ## 학습 순서 제안
-`00_Overview` → `01_Foundations` → `02_Robotics-Core` → `03_Robot-Learning` → `04_Simulation-and-Data`
+`00_Overview` → **`02_Robotics-Core/Robot-Anatomy` (로봇 전체 그림)** → `01_Foundations` → `02_Robotics-Core` → `03_Robot-Learning` → `04_Simulation-and-Data`
 툴(`05`)은 처음부터 병행: **Git-GitHub → Isaac Sim → Isaac Lab → ROS 2**
 
 ## 추천 도구
